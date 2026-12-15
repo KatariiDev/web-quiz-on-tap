@@ -94,12 +94,6 @@ button:focus-visible, a:focus-visible {
   padding: clamp(16px, 3.5vw, 36px) clamp(14px, 4vw, 40px) 48px;
 }
 
-.footer {
-  padding: 18px 16px 30px;
-  text-align: center;
-  color: var(--muted);
-  font-size: 13px;
-}
 
 /* ---------- Home ---------- */
 .hero {
@@ -439,9 +433,11 @@ button:focus-visible, a:focus-visible {
   gap: 7px;
   overflow-x: auto;
   padding: 3px 2px 8px;
-  scrollbar-width: thin;
+  scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
 }
+
+.nav-scroll::-webkit-scrollbar { display: none; }
 
 .nav-cell {
   flex: none;
