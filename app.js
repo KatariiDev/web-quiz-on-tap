@@ -207,6 +207,7 @@ function practiceStats(setId) {
 }
 
 function renderHome() {
+  appEl.classList.remove("quiz-mode");
   stopTimer();
   currentSession = null;
   renderTopbarBest();
@@ -453,6 +454,7 @@ function sessionStats(session) {
 }
 
 function renderQuiz() {
+  appEl.classList.add("quiz-mode");
   stopTimer();
   renderTopbarBest();
   const session = currentSession;
@@ -668,6 +670,7 @@ function submitExam(timeUp) {
 /* ---------------- Màn hình kết quả ---------------- */
 
 function renderResult(result) {
+  appEl.classList.remove("quiz-mode");
   currentSession = null;
   renderTopbarBest();
   const { session, stats, score, seconds, timeUp, showAll } = result;
