@@ -301,6 +301,10 @@ function renderHome() {
     </div>
 
     ${historyRows ? `<h2 class="section-title">Lịch sử thi thử</h2><div class="history-list">${historyRows}</div>` : ""}
+
+    <footer class="home-footer">
+      <p>© ${new Date().getFullYear()} Đinh Gia Phú. Bảo lưu mọi quyền.</p>
+    </footer>
   `;
 
   appEl.querySelectorAll("[data-practice]").forEach((btn) => {
