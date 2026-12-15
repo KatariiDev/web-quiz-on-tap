@@ -86,10 +86,30 @@ function normalizeQuestion(text) {
 }
 
 function markWrong(qid) {
-  if (!store.wrong.includes(qid)) {
+  // Một câu chỉ xuất hiện một lần trong danh sách câu sai, kể cả khi
+  // cùng nội dung nằm ở hai bộ đề khác nhau.
+  const key = normalizeQuestion(QUESTION_BY_ID.get(qid)?.question ?? "");
+  const exists = store.wrong.some(
+    (id) => id === qid || normalizeQuestion(QUESTION_BY_ID.get(id)?.question ?? "") === key,
+  );
+  if (!exists) {
     store.wrong.push(qid);
     saveStore();
   }
+}
+
+function dedupeWrong() {
+  const seenIds = new Set();
+  const seenTexts = new Set();
+  store.wrong = store.wrong.filter((id) => {
+    const question = QUESTION_BY_ID.get(id);
+    if (!question || seenIds.has(id)) return false;
+    const key = normalizeQuestion(question.question);
+    if (seenTexts.has(key)) return false;
+    seenIds.add(id);
+    seenTexts.add(key);
+    return true;
+  });
 }
 
 function clearWrong(qid) {
@@ -105,6 +125,39 @@ function renderTopbarBest() {
   }
   topbarBest.hidden = false;
   topbarBest.textContent = `Thi thử cao nhất: ${formatScore(store.best)}/10`;
+}
+
+/* ---------------- Âm thanh đúng / sai ---------------- */
+
+let audioCtx = null;
+
+function playTone(freq, startOffset, duration, type = "sine", volume = 0.16) {
+  const start = audioCtx.currentTime + startOffset;
+  const osc = audioCtx.createOscillator();
+  const gain = audioCtx.createGain();
+  osc.type = type;
+  osc.frequency.setValueAtTime(freq, start);
+  gain.gain.setValueAtTime(volume, start);
+  gain.gain.exponentialRampToValueAtTime(0.001, start + duration);
+  osc.connect(gain).connect(audioCtx.destination);
+  osc.start(start);
+  osc.stop(start + duration);
+}
+
+function playAnswerSound(isCorrect) {
+  try {
+    audioCtx ??= new (window.AudioContext || window.webkitAudioContext)();
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    if (isCorrect) {
+      playTone(659.25, 0, 0.14); // E5
+      playTone(987.77, 0.11, 0.22); // B5
+    } else {
+      playTone(220, 0, 0.2, "triangle", 0.2); // A3
+      playTone(164.81, 0.14, 0.3, "triangle", 0.2); // E3
+    }
+  } catch {
+    /* Trình duyệt không hỗ trợ âm thanh: bỏ qua, không chặn làm bài. */
+  }
 }
 
 /* ---------------- Hộp xác nhận ---------------- */
@@ -210,10 +263,10 @@ function renderHome() {
   appEl.innerHTML = `
     <section class="hero">
       <h1>Ôn thi Công nghệ thông tin<br>trong chuyển đổi số</h1>
-      <p>Ngân hàng đề Luyện tập 1–5 với đáp án và giải thích từng câu. Ôn từng bài để nhớ chắc, rồi thi thử 50 câu bấm giờ như bài thật.</p>
+      <p>Ngân hàng đề Luyện tập 1–5 và các đề bổ sung tích lũy thêm, kèm đáp án và giải thích từng câu. Ôn từng bộ để nhớ chắc, rồi thi thử 50 câu bấm giờ như bài thật.</p>
       <div class="hero-stats">
-        <span class="hero-stat">250 câu hỏi</span>
-        <span class="hero-stat">5 bài luyện tập</span>
+        <span class="hero-stat">${ALL_QUESTIONS.length} câu hỏi</span>
+        <span class="hero-stat">${QUIZ_DATA.sets.length} bộ đề</span>
         <span class="hero-stat">Thi thử 50 câu · 60 phút</span>
       </div>
     </section>
@@ -229,7 +282,7 @@ function renderHome() {
         </span>
         <div>
           <h3>Thi thử</h3>
-          <p>Random ${EXAM_QUESTIONS} câu từ cả 5 bài, trộn đáp án, đếm ngược ${EXAM_MINUTES} phút. Nộp bài mới chấm điểm và xem lại câu sai.</p>
+          <p>Random ${EXAM_QUESTIONS} câu từ toàn bộ ngân hàng, trộn đáp án, đếm ngược ${EXAM_MINUTES} phút. Nộp bài mới chấm điểm và xem lại câu sai.</p>
           <button type="button" class="btn btn-primary" id="start-exam">${examInProgress ? "Làm tiếp bài thi thử" : "Bắt đầu thi thử"}</button>
         </div>
       </article>
@@ -465,11 +518,14 @@ function renderQuiz() {
 
   appEl.innerHTML = `
     <div class="quiz-head">
-      <button type="button" class="btn btn-ghost" id="back-home">← Trang chủ</button>
       <h2>${escapeHtml(session.title)}</h2>
       <span class="spacer"></span>
       ${session.mode === "exam" ? `<span class="timer" id="exam-timer">${formatClock((session.deadline - Date.now()) / 1000)}</span>` : ""}
     </div>
+    <nav class="nav-strip" aria-label="Danh sách câu">
+      <div class="nav-scroll" id="nav-scroll">${navCells}</div>
+      <p class="nav-summary">${navSummary}</p>
+    </nav>
     <div class="quiz-layout">
       <section class="question-card">
         <div class="question-meta">
@@ -488,19 +544,8 @@ function renderQuiz() {
         </div>
         <p class="key-hint">Phím tắt: 1–4 hoặc A–D để chọn đáp án, Enter sang câu tiếp.</p>
       </section>
-      <aside class="navigator" id="navigator">
-        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false">
-          <span>Danh sách câu · ${stats.answered}/${stats.total}</span><span aria-hidden="true">▾</span>
-        </button>
-        <h3>Danh sách câu</h3>
-        <div class="nav-body">
-          <div class="nav-grid">${navCells}</div>
-          <p class="nav-summary">${navSummary}</p>
-        </div>
-      </aside>
     </div>`;
 
-  document.getElementById("back-home").addEventListener("click", renderHome);
   document.getElementById("prev-q").addEventListener("click", () => goTo(session.current - 1));
   document.getElementById("next-q").addEventListener("click", () => goTo(session.current + 1));
   appEl.querySelectorAll("[data-goto]").forEach((cell) => {
@@ -509,12 +554,10 @@ function renderQuiz() {
   appEl.querySelectorAll("[data-option]").forEach((btn) => {
     btn.addEventListener("click", () => chooseOption(Number(btn.dataset.option)));
   });
-  const navToggle = document.getElementById("nav-toggle");
-  navToggle.addEventListener("click", () => {
-    const nav = document.getElementById("navigator");
-    const open = nav.classList.toggle("open");
-    navToggle.setAttribute("aria-expanded", String(open));
-  });
+  const currentCell = appEl.querySelector(".nav-cell.current");
+  if (currentCell) {
+    currentCell.scrollIntoView({ block: "nearest", inline: "center" });
+  }
   const submitBtn = document.getElementById("submit-exam");
   if (submitBtn) submitBtn.addEventListener("click", askSubmitExam);
   const finishBtn = document.getElementById("finish-session");
@@ -538,6 +581,9 @@ function chooseOption(originalIndex) {
   if (session.mode !== "exam" && session.answers[qid] != null) return;
   session.answers[qid] = originalIndex;
 
+  if (session.mode !== "exam") {
+    playAnswerSound(originalIndex === QUESTION_BY_ID.get(qid).answer);
+  }
   if (session.mode === "practice") {
     if (originalIndex === QUESTION_BY_ID.get(qid).answer) clearWrong(qid);
     else markWrong(qid);
@@ -661,14 +707,12 @@ function renderResult(result) {
       <button type="button" class="btn btn-primary" id="exam-again">Thi thử lại</button>
       ${store.wrong.length > 0 ? `<button type="button" class="btn btn-ghost" id="review-wrong">Ôn ${store.wrong.length} câu sai</button>` : ""}
       <button type="button" class="btn btn-ghost" id="toggle-all">${showAll ? "Chỉ xem câu sai" : "Xem tất cả 50 câu"}</button>
-      <button type="button" class="btn btn-ghost" id="result-home">Về trang chủ</button>
     </div>
     <h2 class="section-title">${showAll ? "Xem lại toàn bộ bài thi" : "Các câu làm sai"}</h2>
     ${reviewItems || `<div class="empty-state"><h3>Đúng hết cả 50 câu</h3><p>Không có câu sai nào để xem lại. Giữ phong độ này vào phòng thi nhé.</p></div>`}
   `;
 
   document.getElementById("exam-again").addEventListener("click", startExam);
-  document.getElementById("result-home").addEventListener("click", renderHome);
   document.getElementById("toggle-all").addEventListener("click", () =>
     renderResult({ ...result, showAll: !showAll }),
   );
@@ -704,4 +748,6 @@ document.addEventListener("keydown", (event) => {
 
 document.getElementById("brand-home").addEventListener("click", renderHome);
 
+dedupeWrong();
+saveStore();
 renderHome();

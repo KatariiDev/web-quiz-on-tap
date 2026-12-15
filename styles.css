@@ -313,9 +313,7 @@ button:focus-visible, a:focus-visible {
 
 .quiz-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 248px;
-  gap: 18px;
-  align-items: start;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .question-card {
@@ -426,48 +424,49 @@ button:focus-visible, a:focus-visible {
 
 .key-hint { color: var(--muted); font-size: 13px; margin-top: 14px; }
 
-/* ---------- Navigator ---------- */
-.navigator {
+/* ---------- Dải số câu ngang ---------- */
+.nav-strip {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
-  padding: 16px;
-  position: sticky;
-  top: 76px;
+  padding: 12px 14px 10px;
+  margin-bottom: 16px;
 }
 
-.navigator h3 { margin: 0 0 12px; font-size: 15px; font-weight: 700; }
-
-.nav-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
+.nav-scroll {
+  display: flex;
   gap: 7px;
+  overflow-x: auto;
+  padding: 3px 2px 8px;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
 }
 
 .nav-cell {
-  min-height: 40px;
-  padding: 6px 0;
-  border-radius: 9px;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 10px;
   border: 1.5px solid var(--border);
   background: var(--surface);
   color: var(--muted);
-  font-size: 13.5px;
+  font-size: 14px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 
 .nav-cell:hover { border-color: var(--accent); color: var(--accent-dark); }
 .nav-cell.answered { background: var(--accent-soft); border-color: #b9cdf5; color: var(--accent-dark); }
-.nav-cell.correct { background: var(--green-soft); border-color: #a7dcb9; color: var(--green); }
-.nav-cell.wrong { background: var(--red-soft); border-color: #f0b4b4; color: var(--red); }
-.nav-cell.current { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(29, 78, 216, 0.35); color: var(--ink); }
+.nav-cell.correct { background: var(--green); border-color: var(--green); color: #fff; }
+.nav-cell.wrong { background: var(--red); border-color: var(--red); color: #fff; }
+.nav-cell.current { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(29, 78, 216, 0.45); }
+.nav-cell.current:not(.correct):not(.wrong) { color: var(--ink); }
 
-.nav-summary { margin: 13px 0 0; color: var(--muted); font-size: 13.5px; }
+.nav-summary { margin: 2px 0 2px; color: var(--muted); font-size: 13.5px; }
 .nav-summary .ok { color: var(--green); font-weight: 600; }
 .nav-summary .bad { color: var(--red); font-weight: 600; }
-
-.nav-toggle { display: none; }
 
 /* ---------- Result ---------- */
 .result-hero {
@@ -570,34 +569,6 @@ button:focus-visible, a:focus-visible {
 .modal-actions { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 860px) {
-  .quiz-layout { grid-template-columns: minmax(0, 1fr); }
-
-  .navigator {
-    position: static;
-    order: -1;
-    padding: 12px 14px;
-  }
-
-  .navigator h3 { display: none; }
-
-  .nav-toggle {
-    display: flex;
-    width: 100%;
-    align-items: center;
-    justify-content: space-between;
-    padding: 6px 2px;
-    border: 0;
-    background: none;
-    font-weight: 700;
-    font-size: 15px;
-    color: var(--ink);
-  }
-
-  .navigator .nav-body { display: none; margin-top: 12px; }
-  .navigator.open .nav-body { display: block; }
-  .nav-grid { grid-template-columns: repeat(6, 1fr); }
-}
 
 @media (max-width: 560px) {
   .brand-text small { display: none; }
@@ -607,6 +578,6 @@ button:focus-visible, a:focus-visible {
   .quiz-foot .btn { flex: 1; }
   .quiz-foot .spacer { display: none; }
   .key-hint { display: none; }
-  .nav-grid { grid-template-columns: repeat(5, 1fr); }
+  .nav-cell { width: 40px; height: 40px; }
   .result-actions .btn { flex: 1; }
 }
