@@ -18,7 +18,7 @@ const QUIZ_DATA = {
       "Chỉ bảo vệ dữ liệu của khách hàng VIP có giá trị cao."
      ],
      "answer": 0,
-     "explanation": "Dữ liệu cá nhân chỉ được thu thập, dùng đúng mục đích đã thông báo, có sự đồng ý của khách hàng và phải được bảo vệ an toàn. Mẹo: loại ngay phương án chia sẻ không báo, lưu vô thời hạn hay chỉ bảo vệ khách VIP.",
+     "explanation": "Dữ liệu cá nhân chỉ được thu thập, dùng đúng mục đích đã thông báo, có sự đồng ý của khách hàng và phải được bảo vệ an toàn. Mẹo: loại ngay phương án chia sẻ không báo, lưu vô thời hạn hay chỉ bảo vệ khách VIP (Very Important Person).",
      "set": 1
     },
     {
@@ -33,7 +33,7 @@ const QUIZ_DATA = {
       "Máy tính cá nhân, Internet và thương mại điện tử sơ khai"
      ],
      "answer": 2,
-     "explanation": "Công nghiệp 4.0 là giai đoạn kết nối thông minh với AI, IoT, dữ liệu lớn và điện toán đám mây. Máy hơi nước thuộc 1.0, điện và dây chuyền thuộc 2.0, máy tính và Internet thuộc 3.0.",
+     "explanation": "Công nghiệp 4.0 là giai đoạn kết nối thông minh với AI (Artificial Intelligence), IoT (Internet of Things), dữ liệu lớn và điện toán đám mây. Máy hơi nước thuộc 1.0, điện và dây chuyền thuộc 2.0, máy tính và Internet thuộc 3.0.",
      "set": 1
     },
     {
@@ -93,7 +93,7 @@ const QUIZ_DATA = {
       "Giảm nhu cầu bảo mật hệ thống thông tin doanh nghiệp."
      ],
      "answer": 1,
-     "explanation": "AI giúp tự động hóa quy trình, phân tích dữ liệu và hỗ trợ ra quyết định thông minh. Phương án nói thay thế hoàn toàn nhân viên hay giảm bảo mật đều là cực đoan sai.",
+     "explanation": "AI (Artificial Intelligence) giúp tự động hóa quy trình, phân tích dữ liệu và hỗ trợ ra quyết định thông minh. Phương án nói thay thế hoàn toàn nhân viên hay giảm bảo mật đều là cực đoan sai.",
      "set": 1
     },
     {
@@ -123,7 +123,7 @@ const QUIZ_DATA = {
       "Quảng cáo sản phẩm trên màn hình LED ngoài trời."
      ],
      "answer": 1,
-     "explanation": "IoT trong thành phố thông minh giám sát giao thông, môi trường, năng lượng và an ninh theo thời gian thực. Phương án có chữ 'chỉ' thường thu hẹp quá mức nên hay sai.",
+     "explanation": "IoT (Internet of Things) trong thành phố thông minh giám sát giao thông, môi trường, năng lượng và an ninh theo thời gian thực. Phương án có chữ 'chỉ' thường thu hẹp quá mức nên hay sai.",
      "set": 1
     },
     {
@@ -243,7 +243,7 @@ const QUIZ_DATA = {
       "Công nghệ truyền hình qua giao thức Internet."
      ],
      "answer": 1,
-     "explanation": "IoT là mạng lưới thiết bị vật lý gắn cảm biến, kết nối Internet để thu thập và trao đổi dữ liệu. Phân biệt với mạng xã hội kết nối con người.",
+     "explanation": "IoT (Internet of Things) là mạng lưới thiết bị vật lý gắn cảm biến, kết nối Internet để thu thập và trao đổi dữ liệu. Phân biệt với mạng xã hội kết nối con người.",
      "set": 1
     },
     {
@@ -273,7 +273,7 @@ const QUIZ_DATA = {
       "Cung cấp dịch vụ lưu trữ dữ liệu ngoại tuyến"
      ],
      "answer": 2,
-     "explanation": "SaaS là phần mềm ứng dụng cung cấp qua Internet, dùng qua trình duyệt như Gmail hay Google Docs. Hạ tầng máy chủ ảo là IaaS, nền tảng phát triển là PaaS.",
+     "explanation": "SaaS (Software as a Service) là phần mềm ứng dụng cung cấp qua Internet, dùng qua trình duyệt như Gmail hay Google Docs. Hạ tầng máy chủ ảo là IaaS (Infrastructure as a Service), nền tảng phát triển là PaaS (Platform as a Service).",
      "set": 1
     },
     {
@@ -288,7 +288,7 @@ const QUIZ_DATA = {
       "Hệ thống mạng máy tính toàn cầu kết nối thiết bị điện tử"
      ],
      "answer": 0,
-     "explanation": "Theo Luật CNTT Việt Nam, CNTT là tập hợp phương pháp, công nghệ và công cụ để sản xuất, truyền đưa, thu thập, xử lý, lưu trữ và trao đổi thông tin số. Phương án đúng thường dài và đầy đủ nhất.",
+     "explanation": "Theo Luật CNTT (Công nghệ thông tin) Việt Nam, CNTT là tập hợp phương pháp, công nghệ và công cụ để sản xuất, truyền đưa, thu thập, xử lý, lưu trữ và trao đổi thông tin số. Phương án đúng thường dài và đầy đủ nhất.",
      "set": 1
     },
     {
@@ -348,7 +348,7 @@ const QUIZ_DATA = {
       "Chỉ phục vụ bộ phận kế toán tài chính"
      ],
      "answer": 1,
-     "explanation": "MIS cung cấp thông tin kịp thời, chính xác để nhà quản lý ra quyết định. Nó hỗ trợ chứ không thay thế hoàn toàn nhà quản lý.",
+     "explanation": "MIS (Management Information System) cung cấp thông tin kịp thời, chính xác để nhà quản lý ra quyết định. Nó hỗ trợ chứ không thay thế hoàn toàn nhà quản lý.",
      "set": 1
     },
     {
@@ -363,7 +363,7 @@ const QUIZ_DATA = {
       "Chỉ phần mềm thiết kế sản phẩm công nghiệp"
      ],
      "answer": 1,
-     "explanation": "ERP tích hợp các quy trình cốt lõi như tài chính, nhân sự, sản xuất, chuỗi cung ứng trên một nền tảng thống nhất. Chỉ một mảng như CRM hay kế toán thì chưa phải ERP.",
+     "explanation": "ERP (Enterprise Resource Planning) tích hợp các quy trình cốt lõi như tài chính, nhân sự, sản xuất, chuỗi cung ứng trên một nền tảng thống nhất. Chỉ một mảng như CRM (Customer Relationship Management) hay kế toán thì chưa phải ERP.",
      "set": 1
     },
     {
@@ -393,7 +393,7 @@ const QUIZ_DATA = {
       "Quản lý nhân sự và tiền lương nhân viên."
      ],
      "answer": 1,
-     "explanation": "CRM quản lý và phân tích tương tác khách hàng để tăng hài lòng và doanh số. Nhớ chữ C là Customer, khác ERP quản trị nguồn lực và hệ thống nhân sự, kế toán.",
+     "explanation": "CRM (Customer Relationship Management) quản lý và phân tích tương tác khách hàng để tăng hài lòng và doanh số. Nhớ chữ C là Customer, khác ERP (Enterprise Resource Planning) quản trị nguồn lực và hệ thống nhân sự, kế toán.",
      "set": 1
     },
     {
@@ -513,7 +513,7 @@ const QUIZ_DATA = {
       "Chỉ áp dụng cho bộ phận công nghệ thông tin."
      ],
      "answer": 1,
-     "explanation": "COBIT đảm bảo CNTT hỗ trợ mục tiêu kinh doanh, quản lý rủi ro và tối ưu nguồn lực. Nó không thay quản trị doanh nghiệp tổng thể.",
+     "explanation": "COBIT (Control Objectives for Information and Related Technologies) đảm bảo CNTT (Công nghệ thông tin) hỗ trợ mục tiêu kinh doanh, quản lý rủi ro và tối ưu nguồn lực. Nó không thay quản trị doanh nghiệp tổng thể.",
      "set": 1
     },
     {
@@ -588,7 +588,7 @@ const QUIZ_DATA = {
       "LAN không cần biện pháp bảo mật nào"
      ],
      "answer": 1,
-     "explanation": "LAN phạm vi địa lý nhỏ như văn phòng, WAN phạm vi rộng như thành phố, quốc gia. Khác biệt cốt lõi là phạm vi, không phải cáp hay sóng vô tuyến.",
+     "explanation": "LAN (Local Area Network) phạm vi địa lý nhỏ như văn phòng, WAN (Wide Area Network) phạm vi rộng như thành phố, quốc gia. Khác biệt cốt lõi là phạm vi, không phải cáp hay sóng vô tuyến.",
      "set": 1
     },
     {
@@ -603,7 +603,7 @@ const QUIZ_DATA = {
       "Chỉ quan tâm rủi ro khi sự cố đã xảy ra."
      ],
      "answer": 1,
-     "explanation": "Quản lý rủi ro theo COBIT là nhận diện, đánh giá và xử lý rủi ro ở mức chấp nhận được, cân bằng với lợi ích kinh doanh. Không thể loại bỏ hoàn toàn mọi rủi ro.",
+     "explanation": "Quản lý rủi ro theo COBIT (Control Objectives for Information and Related Technologies) là nhận diện, đánh giá và xử lý rủi ro ở mức chấp nhận được, cân bằng với lợi ích kinh doanh. Không thể loại bỏ hoàn toàn mọi rủi ro.",
      "set": 1
     },
     {
@@ -618,7 +618,7 @@ const QUIZ_DATA = {
       "Kiểm toán nội bộ doanh nghiệp"
      ],
      "answer": 1,
-     "explanation": "EDM (Evaluate, Direct, Monitor) thuộc chức năng quản trị (Governance) trong COBIT. Nhớ: EDM là miền quản trị duy nhất, các miền còn lại thuộc quản lý.",
+     "explanation": "EDM (Evaluate, Direct, Monitor) thuộc chức năng quản trị (Governance) trong COBIT (Control Objectives for Information and Related Technologies). Nhớ: EDM là miền quản trị duy nhất, các miền còn lại thuộc quản lý.",
      "set": 1
     },
     {
@@ -633,7 +633,7 @@ const QUIZ_DATA = {
       "Dịch vụ tư vấn chuyển đổi số toàn diện"
      ],
      "answer": 1,
-     "explanation": "IaaS cung cấp hạ tầng máy chủ ảo, lưu trữ và mạng để doanh nghiệp tự quản lý hệ điều hành, ứng dụng. Phần mềm hoàn chỉnh qua trình duyệt là SaaS.",
+     "explanation": "IaaS (Infrastructure as a Service) cung cấp hạ tầng máy chủ ảo, lưu trữ và mạng để doanh nghiệp tự quản lý hệ điều hành, ứng dụng. Phần mềm hoàn chỉnh qua trình duyệt là SaaS (Software as a Service).",
      "set": 1
     },
     {
@@ -693,7 +693,7 @@ const QUIZ_DATA = {
       "Chỉ dùng cho nhân viên vận hành cấp thấp"
      ],
      "answer": 1,
-     "explanation": "DSS cung cấp công cụ phân tích giúp nhà quản lý đánh giá phương án và ra quyết định, nó hỗ trợ chứ không tự quyết thay con người.",
+     "explanation": "DSS (Decision Support System) cung cấp công cụ phân tích giúp nhà quản lý đánh giá phương án và ra quyết định, nó hỗ trợ chứ không tự quyết thay con người.",
      "set": 1
     },
     {
@@ -753,7 +753,7 @@ const QUIZ_DATA = {
       "Biến các hệ thống máy tính cá nhân trong mạng LAN trở thành những công cụ vô dụng hoàn toàn và không thể khắc phục được bằng phần mềm."
      ],
      "answer": 0,
-     "explanation": "Đưa khối lượng công việc lên đám mây làm lưu lượng qua WAN tăng vọt, gây áp lực băng thông và đòi hỏi cách quản lý mạng mới. Các phương án còn lại phóng đại vô lý.",
+     "explanation": "Đưa khối lượng công việc lên đám mây làm lưu lượng qua WAN (Wide Area Network) tăng vọt, gây áp lực băng thông và đòi hỏi cách quản lý mạng mới. Các phương án còn lại phóng đại vô lý.",
      "set": 1
     }
    ]
@@ -805,7 +805,7 @@ const QUIZ_DATA = {
       "Dữ liệu trong hệ thống luôn được sao lưu dự phòng tại nhiều địa điểm khác nhau để đảm bảo an toàn tuyệt đối trước mọi sự cố thiên tai."
      ],
      "answer": 0,
-     "explanation": "Tính sẵn sàng (Availability) nghĩa là hệ thống luôn hoạt động và cung cấp dịch vụ khi người dùng hợp lệ cần truy cập. Đây là chữ A trong bộ ba CIA.",
+     "explanation": "Tính sẵn sàng (Availability) nghĩa là hệ thống luôn hoạt động và cung cấp dịch vụ khi người dùng hợp lệ cần truy cập. Đây là chữ A trong bộ ba CIA (Confidentiality, Integrity, Availability).",
      "set": 2
     },
     {
@@ -850,7 +850,7 @@ const QUIZ_DATA = {
       "AI hoàn toàn không cần dữ liệu đầu vào để hoạt động, trong khi tự động hóa truyền thống bắt buộc phải có dữ liệu lớn mới có thể vận hành được hệ thống."
      ],
      "answer": 0,
-     "explanation": "AI học từ dữ liệu, tự cải thiện và quyết định trong tình huống mới; tự động hóa truyền thống chỉ chạy quy tắc cố định đã lập trình sẵn. Khác biệt cốt lõi là khả năng học.",
+     "explanation": "AI (Artificial Intelligence) học từ dữ liệu, tự cải thiện và quyết định trong tình huống mới; tự động hóa truyền thống chỉ chạy quy tắc cố định đã lập trình sẵn. Khác biệt cốt lõi là khả năng học.",
      "set": 2
     },
     {
@@ -865,7 +865,7 @@ const QUIZ_DATA = {
       "Mạng lưới phân phối nội dung (CDN) giúp tăng tốc độ truy cập website bằng cách lưu trữ bản sao nội dung tại các máy chủ đặt gần người dùng cuối nhất."
      ],
      "answer": 2,
-     "explanation": "Thuê hạ tầng máy chủ, lưu trữ, mạng rồi tự quản lý hệ điều hành và ứng dụng là IaaS. SaaS dùng phần mềm sẵn, PaaS thuê nền tảng phát triển.",
+     "explanation": "Thuê hạ tầng máy chủ, lưu trữ, mạng rồi tự quản lý hệ điều hành và ứng dụng là IaaS (Infrastructure as a Service). SaaS (Software as a Service) dùng phần mềm sẵn, PaaS (Platform as a Service) thuê nền tảng phát triển.",
      "set": 2
     },
     {
@@ -880,7 +880,7 @@ const QUIZ_DATA = {
       "Chiến lược marketing và quảng cáo sản phẩm trên các phương tiện truyền thông đại chúng nhằm tăng doanh số bán hàng cho doanh nghiệp trên thị trường."
      ],
      "answer": 3,
-     "explanation": "Thành phần của MIS là phần cứng, phần mềm, con người, dữ liệu và quy trình; chiến lược marketing quảng cáo không phải thành phần cấu tạo hệ thống. Câu hỏi phủ định nên chọn yếu tố nằm ngoài hệ thống.",
+     "explanation": "Thành phần của MIS (Management Information System) là phần cứng, phần mềm, con người, dữ liệu và quy trình; chiến lược marketing quảng cáo không phải thành phần cấu tạo hệ thống. Câu hỏi phủ định nên chọn yếu tố nằm ngoài hệ thống.",
      "set": 2
     },
     {
@@ -895,7 +895,7 @@ const QUIZ_DATA = {
       "Mạng xã hội trực tuyến nơi mọi người có thể kết nối, chia sẻ thông tin và tương tác với nhau thông qua các nền tảng số trên Internet toàn cầu."
      ],
      "answer": 0,
-     "explanation": "IoT là mạng lưới thiết bị vật lý gắn cảm biến, phần mềm để thu thập và trao đổi dữ liệu qua Internet, hạn chế can thiệp con người.",
+     "explanation": "IoT (Internet of Things) là mạng lưới thiết bị vật lý gắn cảm biến, phần mềm để thu thập và trao đổi dữ liệu qua Internet, hạn chế can thiệp con người.",
      "set": 2
     },
     {
@@ -910,7 +910,7 @@ const QUIZ_DATA = {
       "Kẻ tấn công xâm nhập trực tiếp vào hệ thống mạng nội bộ của doanh nghiệp thông qua các lỗ hổng bảo mật chưa được vá trên máy chủ dữ liệu."
      ],
      "answer": 1,
-     "explanation": "Phishing là gửi email, tin nhắn giả mạo tổ chức uy tín để dụ cung cấp mật khẩu, thông tin thẻ. Mã hóa đòi tiền chuộc là ransomware, làm quá tải là DDoS.",
+     "explanation": "Phishing là gửi email, tin nhắn giả mạo tổ chức uy tín để dụ cung cấp mật khẩu, thông tin thẻ. Mã hóa đòi tiền chuộc là ransomware, làm quá tải là DDoS (Distributed Denial of Service).",
      "set": 2
     },
     {
@@ -925,7 +925,7 @@ const QUIZ_DATA = {
       "Chủ yếu phục vụ cho việc thiết kế và phát triển các sản phẩm công nghệ mới của doanh nghiệp trong quá trình chuyển đổi số toàn diện hiện nay."
      ],
      "answer": 2,
-     "explanation": "ERP tích hợp tập trung các quy trình cốt lõi như tài chính, nhân sự, sản xuất, chuỗi cung ứng trên nền dữ liệu thống nhất, không chỉ riêng kế toán.",
+     "explanation": "ERP (Enterprise Resource Planning) tích hợp tập trung các quy trình cốt lõi như tài chính, nhân sự, sản xuất, chuỗi cung ứng trên nền dữ liệu thống nhất, không chỉ riêng kế toán.",
      "set": 2
     },
     {
@@ -970,7 +970,7 @@ const QUIZ_DATA = {
       "Chỉ đơn thuần lưu trữ danh sách tên và số điện thoại của khách hàng để phục vụ cho các chiến dịch quảng cáo đại trà của doanh nghiệp trên thị trường."
      ],
      "answer": 1,
-     "explanation": "CRM thu thập, phân tích thông tin khách hàng để cá nhân hóa trải nghiệm, tăng hài lòng và lòng trung thành. Quản lý kho, sản xuất là việc của ERP.",
+     "explanation": "CRM (Customer Relationship Management) thu thập, phân tích thông tin khách hàng để cá nhân hóa trải nghiệm, tăng hài lòng và lòng trung thành. Quản lý kho, sản xuất là việc của ERP (Enterprise Resource Planning).",
      "set": 2
     },
     {
@@ -985,7 +985,7 @@ const QUIZ_DATA = {
       "AR và VR hoàn toàn giống nhau về bản chất công nghệ, chỉ khác nhau ở tên gọi thương mại do các nhà sản xuất thiết bị đặt ra để thu hút khách hàng."
      ],
      "answer": 0,
-     "explanation": "AR phủ thông tin số lên thế giới thực, còn VR tạo môi trường ảo hoàn toàn thay thế thế giới thực. Mẹo: AR còn nhìn thấy thật, VR chìm hẳn vào ảo.",
+     "explanation": "AR (Augmented Reality) phủ thông tin số lên thế giới thực, còn VR (Virtual Reality) tạo môi trường ảo hoàn toàn thay thế thế giới thực. Mẹo: AR còn nhìn thấy thật, VR chìm hẳn vào ảo.",
      "set": 2
     },
     {
@@ -1015,7 +1015,7 @@ const QUIZ_DATA = {
       "Chỉ cho phép đăng nhập từ hai thiết bị cố định đã đăng ký trước với hệ thống, mọi thiết bị khác đều bị từ chối truy cập một cách tuyệt đối hoàn toàn."
      ],
      "answer": 1,
-     "explanation": "2FA kết hợp hai loại bằng chứng khác nhau, ví dụ mật khẩu (thứ bạn biết) và mã OTP trên điện thoại (thứ bạn có). Nhập mật khẩu hai lần không phải hai yếu tố.",
+     "explanation": "2FA (Two-Factor Authentication) kết hợp hai loại bằng chứng khác nhau, ví dụ mật khẩu (thứ bạn biết) và mã OTP (One-Time Password) trên điện thoại (thứ bạn có). Nhập mật khẩu hai lần không phải hai yếu tố.",
      "set": 2
     },
     {
@@ -1030,7 +1030,7 @@ const QUIZ_DATA = {
       "Đảm bảo mọi dữ liệu đều được mã hóa tuyệt đối an toàn và không bao giờ có thể bị tấn công bởi bất kỳ hình thức tội phạm mạng nào trên thế giới."
      ],
      "answer": 0,
-     "explanation": "Điện toán biên xử lý ngay tại thiết bị hoặc gần nguồn dữ liệu nên giảm độ trễ cho ứng dụng IoT thời gian thực, thay vì gửi hết lên đám mây xa.",
+     "explanation": "Điện toán biên xử lý ngay tại thiết bị hoặc gần nguồn dữ liệu nên giảm độ trễ cho ứng dụng IoT (Internet of Things) thời gian thực, thay vì gửi hết lên đám mây xa.",
      "set": 2
     },
     {
@@ -1105,7 +1105,7 @@ const QUIZ_DATA = {
       "Là hệ thống mạng máy tính toàn cầu kết nối các thiết bị điện tử."
      ],
      "answer": 0,
-     "explanation": "Luật CNTT Việt Nam định nghĩa CNTT là tập hợp phương pháp, công nghệ, công cụ để sản xuất, truyền đưa, thu thập, xử lý, lưu trữ và trao đổi thông tin số.",
+     "explanation": "Luật CNTT (Công nghệ thông tin) Việt Nam định nghĩa CNTT là tập hợp phương pháp, công nghệ, công cụ để sản xuất, truyền đưa, thu thập, xử lý, lưu trữ và trao đổi thông tin số.",
      "set": 2
     },
     {
@@ -1120,7 +1120,7 @@ const QUIZ_DATA = {
       "Là mô hình bán phần mềm đóng gói truyền thống."
      ],
      "answer": 1,
-     "explanation": "TaaS là thuê công nghệ theo nhu cầu, trả phí theo mức sử dụng thực tế thay vì mua đứt thiết bị. Tư duy chuyển từ sở hữu sang sử dụng dịch vụ.",
+     "explanation": "TaaS (Technology as a Service) là thuê công nghệ theo nhu cầu, trả phí theo mức sử dụng thực tế thay vì mua đứt thiết bị. Tư duy chuyển từ sở hữu sang sử dụng dịch vụ.",
      "set": 2
     },
     {
@@ -1150,7 +1150,7 @@ const QUIZ_DATA = {
       "Chỉ phục vụ bộ phận kế toán."
      ],
      "answer": 1,
-     "explanation": "MIS cung cấp thông tin kịp thời, chính xác hỗ trợ nhà quản lý ra quyết định, phục vụ nhiều bộ phận chứ không riêng kế toán.",
+     "explanation": "MIS (Management Information System) cung cấp thông tin kịp thời, chính xác hỗ trợ nhà quản lý ra quyết định, phục vụ nhiều bộ phận chứ không riêng kế toán.",
      "set": 2
     },
     {
@@ -1180,7 +1180,7 @@ const QUIZ_DATA = {
       "Control (Kiểm soát), Integration (Tích hợp), Analysis (Phân tích)."
      ],
      "answer": 0,
-     "explanation": "CIA là bảo mật, toàn vẹn, sẵn sàng. Các bộ ba còn lại ghép chữ cho giống nhưng không thuộc an toàn thông tin.",
+     "explanation": "CIA (Confidentiality, Integrity, Availability) là bảo mật, toàn vẹn, sẵn sàng. Các bộ ba còn lại ghép chữ cho giống nhưng không thuộc an toàn thông tin.",
      "set": 2
     },
     {
@@ -1195,7 +1195,7 @@ const QUIZ_DATA = {
       "Máy tính cá nhân và Internet."
      ],
      "answer": 2,
-     "explanation": "Công nghiệp 4.0 đặc trưng bởi IoT, AI, Big Data và điện toán đám mây. Máy hơi nước, điện, máy tính cá nhân thuộc các cuộc cách mạng trước.",
+     "explanation": "Công nghiệp 4.0 đặc trưng bởi IoT (Internet of Things), AI (Artificial Intelligence), Big Data và điện toán đám mây. Máy hơi nước, điện, máy tính cá nhân thuộc các cuộc cách mạng trước.",
      "set": 2
     },
     {
@@ -1225,7 +1225,7 @@ const QUIZ_DATA = {
       "Hệ thống phân tích dữ liệu kinh doanh."
      ],
      "answer": 1,
-     "explanation": "ERP là hệ thống hoạch định nguồn lực doanh nghiệp, tích hợp các quy trình kinh doanh cốt lõi. CRM là khách hàng, SCM là chuỗi cung ứng, đừng nhầm tên viết tắt.",
+     "explanation": "ERP (Enterprise Resource Planning) là hệ thống hoạch định nguồn lực doanh nghiệp, tích hợp các quy trình kinh doanh cốt lõi. CRM (Customer Relationship Management) là khách hàng, SCM (Supply Chain Management) là chuỗi cung ứng, đừng nhầm tên viết tắt.",
      "set": 2
     },
     {
@@ -1240,7 +1240,7 @@ const QUIZ_DATA = {
       "Cung cấp dịch vụ lưu trữ dữ liệu."
      ],
      "answer": 2,
-     "explanation": "SaaS cung cấp phần mềm ứng dụng qua Internet, truy cập bằng trình duyệt. Hạ tầng máy chủ ảo là IaaS, nền tảng phát triển là PaaS.",
+     "explanation": "SaaS (Software as a Service) cung cấp phần mềm ứng dụng qua Internet, truy cập bằng trình duyệt. Hạ tầng máy chủ ảo là IaaS (Infrastructure as a Service), nền tảng phát triển là PaaS (Platform as a Service).",
      "set": 2
     },
     {
@@ -1255,7 +1255,7 @@ const QUIZ_DATA = {
       "Chính phủ với doanh nghiệp."
      ],
      "answer": 1,
-     "explanation": "B2B là doanh nghiệp giao dịch với doanh nghiệp. B2C mới là doanh nghiệp với người tiêu dùng, C2C là người tiêu dùng với nhau.",
+     "explanation": "B2B (Business-to-Business) là doanh nghiệp giao dịch với doanh nghiệp. B2C (Business-to-Consumer) mới là doanh nghiệp với người tiêu dùng, C2C (Consumer-to-Consumer) là người tiêu dùng với nhau.",
      "set": 2
     },
     {
@@ -1300,7 +1300,7 @@ const QUIZ_DATA = {
       "Chỉ áp dụng cho bộ phận IT."
      ],
      "answer": 1,
-     "explanation": "COBIT đảm bảo CNTT hỗ trợ mục tiêu kinh doanh, quản lý rủi ro và tối ưu nguồn lực, áp dụng cho toàn tổ chức chứ không riêng bộ phận IT.",
+     "explanation": "COBIT (Control Objectives for Information and Related Technologies) đảm bảo CNTT (Công nghệ thông tin) hỗ trợ mục tiêu kinh doanh, quản lý rủi ro và tối ưu nguồn lực, áp dụng cho toàn tổ chức chứ không riêng bộ phận IT (Information Technology).",
      "set": 2
     },
     {
@@ -1315,7 +1315,7 @@ const QUIZ_DATA = {
       "Tách biệt CNTT khỏi mục tiêu kinh doanh."
      ],
      "answer": 0,
-     "explanation": "Cung cấp giá trị nghĩa là CNTT tạo giá trị thực tế, cân bằng lợi ích, rủi ro và nguồn lực. Chỉ cắt chi phí hay mua công nghệ mới nhất đều lệch nguyên tắc.",
+     "explanation": "Cung cấp giá trị nghĩa là CNTT (Công nghệ thông tin) tạo giá trị thực tế, cân bằng lợi ích, rủi ro và nguồn lực. Chỉ cắt chi phí hay mua công nghệ mới nhất đều lệch nguyên tắc.",
      "set": 2
     },
     {
@@ -1330,7 +1330,7 @@ const QUIZ_DATA = {
       "10 nguyên tắc."
      ],
      "answer": 1,
-     "explanation": "COBIT 2019 có 6 nguyên tắc hệ thống quản trị. Con số 5 là của COBIT 5, đây là bẫy hay gặp.",
+     "explanation": "COBIT (Control Objectives for Information and Related Technologies) 2019 có 6 nguyên tắc hệ thống quản trị. Con số 5 là của COBIT 5, đây là bẫy hay gặp.",
      "set": 2
     },
     {
@@ -1375,7 +1375,7 @@ const QUIZ_DATA = {
       "Chỉ quan tâm rủi ro khi sự cố đã xảy ra."
      ],
      "answer": 1,
-     "explanation": "Quản lý rủi ro theo COBIT là nhận diện, đánh giá, xử lý rủi ro ở mức chấp nhận được, cân bằng lợi ích kinh doanh, không loại bỏ tuyệt đối.",
+     "explanation": "Quản lý rủi ro theo COBIT (Control Objectives for Information and Related Technologies) là nhận diện, đánh giá, xử lý rủi ro ở mức chấp nhận được, cân bằng lợi ích kinh doanh, không loại bỏ tuyệt đối.",
      "set": 2
     },
     {
@@ -1405,7 +1405,7 @@ const QUIZ_DATA = {
       "Quản lý nhân sự và tiền lương."
      ],
      "answer": 1,
-     "explanation": "CRM quản lý và phân tích tương tác khách hàng để cải thiện quan hệ và tăng doanh số. Sản xuất, kho hàng, kế toán, nhân sự là mảng khác.",
+     "explanation": "CRM (Customer Relationship Management) quản lý và phân tích tương tác khách hàng để cải thiện quan hệ và tăng doanh số. Sản xuất, kho hàng, kế toán, nhân sự là mảng khác.",
      "set": 2
     },
     {
@@ -1420,7 +1420,7 @@ const QUIZ_DATA = {
       "Quản trị chỉ dành cho bộ phận IT."
      ],
      "answer": 1,
-     "explanation": "Trong COBIT, quản trị định hướng, đánh giá, giám sát; quản lý lập kế hoạch, xây dựng, vận hành, theo dõi. Quản trị ở tầng cao hơn, đặt hướng cho quản lý thực thi.",
+     "explanation": "Trong COBIT (Control Objectives for Information and Related Technologies), quản trị định hướng, đánh giá, giám sát; quản lý lập kế hoạch, xây dựng, vận hành, theo dõi. Quản trị ở tầng cao hơn, đặt hướng cho quản lý thực thi.",
      "set": 2
     },
     {
@@ -1450,7 +1450,7 @@ const QUIZ_DATA = {
       "Chỉ dùng cho cấp nhân viên vận hành."
      ],
      "answer": 1,
-     "explanation": "DSS cung cấp công cụ phân tích giúp nhà quản lý đánh giá phương án và ra quyết định, không tự quyết thay và không chỉ lưu báo cáo tài chính.",
+     "explanation": "DSS (Decision Support System) cung cấp công cụ phân tích giúp nhà quản lý đánh giá phương án và ra quyết định, không tự quyết thay và không chỉ lưu báo cáo tài chính.",
      "set": 2
     },
     {
@@ -1495,7 +1495,7 @@ const QUIZ_DATA = {
       "Tách biệt hoàn toàn hoạt động của bộ phận CNTT khỏi sự can thiệp của phòng ban kinh doanh."
      ],
      "answer": 2,
-     "explanation": "Định hướng mục tiêu kinh doanh nghĩa là đầu tư CNTT và bảo mật phải tạo giá trị và gắn với hướng kinh doanh. Tách IT khỏi kinh doanh là sai nguyên tắc.",
+     "explanation": "Định hướng mục tiêu kinh doanh nghĩa là đầu tư CNTT (Công nghệ thông tin) và bảo mật phải tạo giá trị và gắn với hướng kinh doanh. Tách IT (Information Technology) khỏi kinh doanh là sai nguyên tắc.",
      "set": 2
     },
     {
@@ -1510,7 +1510,7 @@ const QUIZ_DATA = {
       "Chỉ cung cấp không gian máy chủ lưu trữ dữ liệu thô cho những doanh nghiệp có quy mô hoạt động nhỏ bé và ngân sách cực kỳ eo hẹp."
      ],
      "answer": 1,
-     "explanation": "TSaaS kết hợp phần cứng, phần mềm, mạng viễn thông thành một dịch vụ công nghệ tối ưu, linh hoạt cho doanh nghiệp. Phương án 'tất cả đều đúng' sai vì có phương án bán đứt thiết bị không hỗ trợ.",
+     "explanation": "TSaaS (Technology Solutions as a Service) kết hợp phần cứng, phần mềm, mạng viễn thông thành một dịch vụ công nghệ tối ưu, linh hoạt cho doanh nghiệp. Phương án 'tất cả đều đúng' sai vì có phương án bán đứt thiết bị không hỗ trợ.",
      "set": 2
     }
    ]
@@ -1532,7 +1532,7 @@ const QUIZ_DATA = {
       "Chỉ phụ trách mua sắm thiết bị phần cứng."
      ],
      "answer": 1,
-     "explanation": "CIO hoạch định chiến lược CNTT gắn với chiến lược kinh doanh, quản lý nguồn lực và rủi ro công nghệ. Vai trò này ở tầm lãnh đạo, không chỉ sửa máy hay mua thiết bị.",
+     "explanation": "CIO (Chief Information Officer) hoạch định chiến lược CNTT (Công nghệ thông tin) gắn với chiến lược kinh doanh, quản lý nguồn lực và rủi ro công nghệ. Vai trò này ở tầm lãnh đạo, không chỉ sửa máy hay mua thiết bị.",
      "set": 3
     },
     {
@@ -1547,7 +1547,7 @@ const QUIZ_DATA = {
       "Bộ phận kỹ thuật bảo trì hệ thống."
      ],
      "answer": 1,
-     "explanation": "EIS phục vụ ban lãnh đạo cấp cao với thông tin tổng hợp, trực quan cho quyết định chiến lược. Cấp vận hành dùng TPS, cấp trung gian dùng MIS.",
+     "explanation": "EIS (Executive Information System) phục vụ ban lãnh đạo cấp cao với thông tin tổng hợp, trực quan cho quyết định chiến lược. Cấp vận hành dùng TPS (Transaction Processing System), cấp trung gian dùng MIS (Management Information System).",
      "set": 3
     },
     {
@@ -1562,7 +1562,7 @@ const QUIZ_DATA = {
       "Xây dựng và triển khai ứng dụng mới."
      ],
      "answer": 1,
-     "explanation": "APO là Align, Plan, Organise: điều chỉnh, lập kế hoạch, tổ chức chiến lược CNTT, nhân lực, ngân sách và rủi ro. Vận hành hằng ngày thuộc DSS.",
+     "explanation": "APO là Align, Plan, Organise: điều chỉnh, lập kế hoạch, tổ chức chiến lược CNTT (Công nghệ thông tin), nhân lực, ngân sách và rủi ro. Vận hành hằng ngày thuộc DSS (Deliver, Service and Support).",
      "set": 3
     },
     {
@@ -1592,7 +1592,7 @@ const QUIZ_DATA = {
       "Giảm chi phí điện năng tiêu thụ."
      ],
      "answer": 1,
-     "explanation": "5G cho tốc độ cao, độ trễ thấp và kết nối nhiều thiết bị IoT, hỗ trợ ứng dụng thời gian thực như xe tự lái, nhà máy thông minh.",
+     "explanation": "5G (Fifth Generation) cho tốc độ cao, độ trễ thấp và kết nối nhiều thiết bị IoT (Internet of Things), hỗ trợ ứng dụng thời gian thực như xe tự lái, nhà máy thông minh.",
      "set": 3
     },
     {
@@ -1607,7 +1607,7 @@ const QUIZ_DATA = {
       "Đào tạo nhân viên sử dụng phần mềm mới."
      ],
      "answer": 1,
-     "explanation": "Kiểm toán CNTT đánh giá hiệu quả, an toàn và tuân thủ của hệ thống so với chính sách, quy định. Nó kiểm tra, đánh giá chứ không sửa lỗi hay đào tạo.",
+     "explanation": "Kiểm toán CNTT (Công nghệ thông tin) đánh giá hiệu quả, an toàn và tuân thủ của hệ thống so với chính sách, quy định. Nó kiểm tra, đánh giá chứ không sửa lỗi hay đào tạo.",
      "set": 3
     },
     {
@@ -1622,7 +1622,7 @@ const QUIZ_DATA = {
       "Không cần bảo mật giữa các dịch vụ."
      ],
      "answer": 1,
-     "explanation": "SOA chia hệ thống thành các dịch vụ độc lập, tái sử dụng được, dễ tích hợp và mở rộng. Ngược lại hệ đơn khối khó thay đổi.",
+     "explanation": "SOA (Service-Oriented Architecture) chia hệ thống thành các dịch vụ độc lập, tái sử dụng được, dễ tích hợp và mở rộng. Ngược lại hệ đơn khối khó thay đổi.",
      "set": 3
     },
     {
@@ -1637,7 +1637,7 @@ const QUIZ_DATA = {
       "Xây dựng ứng dụng mới."
      ],
      "answer": 1,
-     "explanation": "DSS là Deliver, Service, Support: cung cấp dịch vụ, vận hành, hỗ trợ người dùng, quản lý sự cố và bảo mật vận hành. Lập kế hoạch thuộc APO, xây dựng thuộc BAI.",
+     "explanation": "DSS là Deliver, Service, Support: cung cấp dịch vụ, vận hành, hỗ trợ người dùng, quản lý sự cố và bảo mật vận hành. Lập kế hoạch thuộc APO (Align, Plan and Organise), xây dựng thuộc BAI (Build, Acquire and Implement).",
      "set": 3
     },
     {
@@ -1682,7 +1682,7 @@ const QUIZ_DATA = {
       "Chặn quảng cáo trên trình duyệt."
      ],
      "answer": 1,
-     "explanation": "VPN tạo kết nối an toàn, mã hóa qua mạng công cộng để truy cập tài nguyên nội bộ từ xa. Nó bảo mật đường truyền chứ không tăng tốc Internet.",
+     "explanation": "VPN (Virtual Private Network) tạo kết nối an toàn, mã hóa qua mạng công cộng để truy cập tài nguyên nội bộ từ xa. Nó bảo mật đường truyền chứ không tăng tốc Internet.",
      "set": 3
     },
     {
@@ -1712,7 +1712,7 @@ const QUIZ_DATA = {
       "Lập kế hoạch ngân sách CNTT."
      ],
      "answer": 1,
-     "explanation": "BAI là Build, Acquire, Implement: xây dựng, mua sắm, triển khai giải pháp CNTT, quản lý thay đổi và dự án. Vận hành hằng ngày thuộc DSS.",
+     "explanation": "BAI là Build, Acquire, Implement: xây dựng, mua sắm, triển khai giải pháp CNTT (Công nghệ thông tin), quản lý thay đổi và dự án. Vận hành hằng ngày thuộc DSS (Deliver, Service and Support).",
      "set": 3
     },
     {
@@ -1727,7 +1727,7 @@ const QUIZ_DATA = {
       "Quản lý nhà cung cấp dịch vụ."
      ],
      "answer": 1,
-     "explanation": "MEA là Monitor, Evaluate, Assess: giám sát, đánh giá, thẩm định hiệu quả, tuân thủ và kiểm soát nội bộ của CNTT.",
+     "explanation": "MEA là Monitor, Evaluate, Assess: giám sát, đánh giá, thẩm định hiệu quả, tuân thủ và kiểm soát nội bộ của CNTT (Công nghệ thông tin).",
      "set": 3
     },
     {
@@ -1742,7 +1742,7 @@ const QUIZ_DATA = {
       "Tăng ngân sách IT không giới hạn."
      ],
      "answer": 1,
-     "explanation": "Quản lý danh mục đầu tư CNTT đánh giá, ưu tiên, cân bằng các khoản đầu tư để tối đa giá trị và giảm rủi ro, không chỉ theo dõi chi phí mua máy.",
+     "explanation": "Quản lý danh mục đầu tư CNTT (Công nghệ thông tin) đánh giá, ưu tiên, cân bằng các khoản đầu tư để tối đa giá trị và giảm rủi ro, không chỉ theo dõi chi phí mua máy.",
      "set": 3
     },
     {
@@ -1757,7 +1757,7 @@ const QUIZ_DATA = {
       "Tăng giá bán sản phẩm."
      ],
      "answer": 1,
-     "explanation": "SIS tạo lợi thế cạnh tranh bằng thay đổi cách cạnh tranh, tạo sản phẩm, dịch vụ mới và gắn chặt khách hàng, nhà cung cấp. Tự động hóa văn phòng chỉ là hiệu quả vận hành.",
+     "explanation": "SIS (Strategic Information System) tạo lợi thế cạnh tranh bằng thay đổi cách cạnh tranh, tạo sản phẩm, dịch vụ mới và gắn chặt khách hàng, nhà cung cấp. Tự động hóa văn phòng chỉ là hiệu quả vận hành.",
      "set": 3
     },
     {
@@ -1787,7 +1787,7 @@ const QUIZ_DATA = {
       "Quản lý địa chỉ IP tự động."
      ],
      "answer": 1,
-     "explanation": "Tường lửa kiểm soát lưu lượng mạng ra vào theo quy tắc bảo mật, ngăn truy cập trái phép. Cấp địa chỉ IP tự động là việc của DHCP.",
+     "explanation": "Tường lửa kiểm soát lưu lượng mạng ra vào theo quy tắc bảo mật, ngăn truy cập trái phép. Cấp địa chỉ IP (Internet Protocol) tự động là việc của DHCP (Dynamic Host Configuration Protocol).",
      "set": 3
     },
     {
@@ -1802,7 +1802,7 @@ const QUIZ_DATA = {
       "LAN không cần bảo mật."
      ],
      "answer": 1,
-     "explanation": "LAN phạm vi nhỏ như văn phòng, tòa nhà; WAN phạm vi rộng như thành phố, quốc gia, toàn cầu. Khác biệt chính là phạm vi địa lý.",
+     "explanation": "LAN (Local Area Network) phạm vi nhỏ như văn phòng, tòa nhà; WAN (Wide Area Network) phạm vi rộng như thành phố, quốc gia, toàn cầu. Khác biệt chính là phạm vi địa lý.",
      "set": 3
     },
     {
@@ -1817,7 +1817,7 @@ const QUIZ_DATA = {
       "Loại bỏ hoàn toàn thẻ ngân hàng."
      ],
      "answer": 1,
-     "explanation": "Ngân hàng chuyển đổi số qua ngân hàng số, thanh toán di động, eKYC và AI chăm sóc khách hàng, giảm phụ thuộc chi nhánh và tiền mặt.",
+     "explanation": "Ngân hàng chuyển đổi số qua ngân hàng số, thanh toán di động, eKYC (electronic Know Your Customer) và AI (Artificial Intelligence) chăm sóc khách hàng, giảm phụ thuộc chi nhánh và tiền mặt.",
      "set": 3
     },
     {
@@ -1937,7 +1937,7 @@ const QUIZ_DATA = {
       "Không cần tham gia."
      ],
      "answer": 1,
-     "explanation": "Lãnh đạo định hướng tầm nhìn, cam kết, dẫn dắt thay đổi văn hóa và phân bổ nguồn lực cho chuyển đổi số. Giao hết cho bộ phận IT là nguyên nhân thất bại phổ biến.",
+     "explanation": "Lãnh đạo định hướng tầm nhìn, cam kết, dẫn dắt thay đổi văn hóa và phân bổ nguồn lực cho chuyển đổi số. Giao hết cho bộ phận IT (Information Technology) là nguyên nhân thất bại phổ biến.",
      "set": 3
     },
     {
@@ -2132,7 +2132,7 @@ const QUIZ_DATA = {
       "BI không cần dữ liệu."
      ],
      "answer": 1,
-     "explanation": "BI tập trung báo cáo mô tả quá khứ, hiện tại; phân tích nâng cao dự báo và đề xuất hành động tương lai. Mẹo: BI nhìn lại, analytics nâng cao nhìn tới.",
+     "explanation": "BI (Business Intelligence) tập trung báo cáo mô tả quá khứ, hiện tại; phân tích nâng cao dự báo và đề xuất hành động tương lai. Mẹo: BI nhìn lại, analytics nâng cao nhìn tới.",
      "set": 3
     },
     {
@@ -2147,7 +2147,7 @@ const QUIZ_DATA = {
       "Giáo dục trực tuyến."
      ],
      "answer": 1,
-     "explanation": "Insurtech ứng dụng công nghệ vào phân phối, thẩm định, bồi thường bảo hiểm bằng dữ liệu lớn, AI và kênh số.",
+     "explanation": "Insurtech ứng dụng công nghệ vào phân phối, thẩm định, bồi thường bảo hiểm bằng dữ liệu lớn, AI (Artificial Intelligence) và kênh số.",
      "set": 3
     },
     {
@@ -2252,7 +2252,7 @@ const QUIZ_DATA = {
       "Là mạng cung cấp khả năng duyệt web không tốn kém chỉ dành riêng cho nhân viên làm việc bên trong một công ty."
      ],
      "answer": 1,
-     "explanation": "WAN trải rộng khu vực địa lý lớn và thường do nhà cung cấp dịch vụ Internet quản lý, khác LAN nhỏ trong một văn phòng do một tổ chức quản lý.",
+     "explanation": "WAN (Wide Area Network) trải rộng khu vực địa lý lớn và thường do nhà cung cấp dịch vụ Internet quản lý, khác LAN (Local Area Network) nhỏ trong một văn phòng do một tổ chức quản lý.",
      "set": 3
     },
     {
@@ -2304,7 +2304,7 @@ const QUIZ_DATA = {
       "SMTP"
      ],
      "answer": 2,
-     "explanation": "HTTPS là HTTP kèm mã hóa TLS, dùng truyền tải trang web an toàn. FTP truyền file, SMTP gửi thư, HTTP thường không mã hóa.",
+     "explanation": "HTTPS (HyperText Transfer Protocol Secure) là HTTP (HyperText Transfer Protocol) kèm mã hóa TLS (Transport Layer Security), dùng truyền tải trang web an toàn. FTP (File Transfer Protocol) truyền file, SMTP (Simple Mail Transfer Protocol) gửi thư, HTTP thường không mã hóa.",
      "set": 4
     },
     {
@@ -2319,7 +2319,7 @@ const QUIZ_DATA = {
       "256 bit"
      ],
      "answer": 2,
-     "explanation": "IPv6 dài 128 bit, còn IPv4 là 32 bit. Nhớ cặp số 32 - 128, IPv6 gấp bốn lần để đủ địa chỉ cho IoT.",
+     "explanation": "IPv6 (Internet Protocol version 6) dài 128 bit, còn IPv4 (Internet Protocol version 4) là 32 bit. Nhớ cặp số 32 - 128, IPv6 gấp bốn lần để đủ địa chỉ cho IoT (Internet of Things).",
      "set": 4
     },
     {
@@ -2364,7 +2364,7 @@ const QUIZ_DATA = {
       "Chính phủ với người dân"
      ],
      "answer": 1,
-     "explanation": "B2C là doanh nghiệp bán cho người tiêu dùng. Chữ cuối C là Consumer, phân biệt B2B doanh nghiệp với doanh nghiệp và C2C người tiêu dùng với nhau.",
+     "explanation": "B2C (Business-to-Consumer) là doanh nghiệp bán cho người tiêu dùng. Chữ cuối C là Consumer, phân biệt B2B (Business-to-Business) doanh nghiệp với doanh nghiệp và C2C (Consumer-to-Consumer) người tiêu dùng với nhau.",
      "set": 4
     },
     {
@@ -2379,7 +2379,7 @@ const QUIZ_DATA = {
       "PAN"
      ],
      "answer": 2,
-     "explanation": "WAN có phạm vi lớn nhất, từ thành phố đến toàn cầu. Thứ tự tăng dần: PAN cá nhân, LAN cục bộ, MAN đô thị, WAN diện rộng.",
+     "explanation": "WAN (Wide Area Network) có phạm vi lớn nhất, từ thành phố đến toàn cầu. Thứ tự tăng dần: PAN (Personal Area Network) cá nhân, LAN (Local Area Network) cục bộ, MAN (Metropolitan Area Network) đô thị, WAN diện rộng.",
      "set": 4
     },
     {
@@ -2424,7 +2424,7 @@ const QUIZ_DATA = {
       "Tự động hóa hoàn toàn mọi hoạt động"
      ],
      "answer": 1,
-     "explanation": "Lộ trình chuyển đổi số bắt đầu bằng số hóa quy trình, dữ liệu cơ bản và xây nền tảng công nghệ, sau mới tối ưu bằng AI và mở rộng hệ sinh thái.",
+     "explanation": "Lộ trình chuyển đổi số bắt đầu bằng số hóa quy trình, dữ liệu cơ bản và xây nền tảng công nghệ, sau mới tối ưu bằng AI (Artificial Intelligence) và mở rộng hệ sinh thái.",
      "set": 4
     },
     {
@@ -2439,7 +2439,7 @@ const QUIZ_DATA = {
       "Số nhân viên bộ phận IT"
      ],
      "answer": 1,
-     "explanation": "KPI trải nghiệm khách hàng đo mức hài lòng, tỷ lệ dùng kênh số và thời gian xử lý yêu cầu. Số máy tính hay diện tích văn phòng không phản ánh trải nghiệm.",
+     "explanation": "KPI (Key Performance Indicator) trải nghiệm khách hàng đo mức hài lòng, tỷ lệ dùng kênh số và thời gian xử lý yêu cầu. Số máy tính hay diện tích văn phòng không phản ánh trải nghiệm.",
      "set": 4
     },
     {
@@ -2559,7 +2559,7 @@ const QUIZ_DATA = {
       "Chỉ thương mại điện tử"
      ],
      "answer": 1,
-     "explanation": "ERP tích hợp tài chính, nhân sự, sản xuất, bán hàng, kho vận trên một cơ sở dữ liệu thống nhất. Chỉ một phân hệ thì chưa phải ERP.",
+     "explanation": "ERP (Enterprise Resource Planning) tích hợp tài chính, nhân sự, sản xuất, bán hàng, kho vận trên một cơ sở dữ liệu thống nhất. Chỉ một phân hệ thì chưa phải ERP.",
      "set": 4
     },
     {
@@ -2619,7 +2619,7 @@ const QUIZ_DATA = {
       "Khách hàng bên ngoài"
      ],
      "answer": 1,
-     "explanation": "MIS chủ yếu phục vụ cấp quản lý trung gian với báo cáo định kỳ về hoạt động. Cấp chiến lược dùng EIS, cấp vận hành dùng TPS.",
+     "explanation": "MIS (Management Information System) chủ yếu phục vụ cấp quản lý trung gian với báo cáo định kỳ về hoạt động. Cấp chiến lược dùng EIS (Executive Information System), cấp vận hành dùng TPS (Transaction Processing System).",
      "set": 4
     },
     {
@@ -2634,7 +2634,7 @@ const QUIZ_DATA = {
       "Phân tích dữ liệu thị trường tương lai"
      ],
      "answer": 1,
-     "explanation": "TPS xử lý khối lượng lớn giao dịch thường nhật như bán hàng, đặt hàng, thanh toán nhanh và chính xác. Nó phục vụ vận hành, không phải quyết định chiến lược.",
+     "explanation": "TPS (Transaction Processing System) xử lý khối lượng lớn giao dịch thường nhật như bán hàng, đặt hàng, thanh toán nhanh và chính xác. Nó phục vụ vận hành, không phải quyết định chiến lược.",
      "set": 4
     },
     {
@@ -2739,7 +2739,7 @@ const QUIZ_DATA = {
       "Modem quay số"
      ],
      "answer": 2,
-     "explanation": "Router kết nối các mạng LAN khác nhau và định tuyến gói tin giữa chúng. Switch nối thiết bị trong cùng mạng, hub chỉ phát tín hiệu đơn giản.",
+     "explanation": "Router kết nối các mạng LAN (Local Area Network) khác nhau và định tuyến gói tin giữa chúng. Switch nối thiết bị trong cùng mạng, hub chỉ phát tín hiệu đơn giản.",
      "set": 4
     },
     {
@@ -2754,7 +2754,7 @@ const QUIZ_DATA = {
       "Ngôn ngữ lập trình web"
      ],
      "answer": 1,
-     "explanation": "TCP/IP là bộ giao thức nền tảng cho truyền thông dữ liệu trên Internet và hầu hết mạng máy tính, không phải phần mềm diệt virus hay ngôn ngữ lập trình.",
+     "explanation": "TCP/IP (Transmission Control Protocol/Internet Protocol) là bộ giao thức nền tảng cho truyền thông dữ liệu trên Internet và hầu hết mạng máy tính, không phải phần mềm diệt virus hay ngôn ngữ lập trình.",
      "set": 4
     },
     {
@@ -2769,7 +2769,7 @@ const QUIZ_DATA = {
       "Trả phí theo dung lượng ổ cứng"
      ],
      "answer": 1,
-     "explanation": "SaaS thường thu phí thuê bao định kỳ theo người dùng mỗi tháng hoặc năm, thay vì mua đứt bản quyền vĩnh viễn như phần mềm truyền thống.",
+     "explanation": "SaaS (Software as a Service) thường thu phí thuê bao định kỳ theo người dùng mỗi tháng hoặc năm, thay vì mua đứt bản quyền vĩnh viễn như phần mềm truyền thống.",
      "set": 4
     },
     {
@@ -2829,7 +2829,7 @@ const QUIZ_DATA = {
       "Quảng cáo ngoài trời kỹ thuật số"
      ],
      "answer": 1,
-     "explanation": "Thành phố thông minh ứng dụng dữ liệu và IoT vào giao thông, năng lượng, môi trường, an ninh, dịch vụ công. Chỉ giao thông là quá hẹp.",
+     "explanation": "Thành phố thông minh ứng dụng dữ liệu và IoT (Internet of Things) vào giao thông, năng lượng, môi trường, an ninh, dịch vụ công. Chỉ giao thông là quá hẹp.",
      "set": 4
     },
     {
@@ -2859,7 +2859,7 @@ const QUIZ_DATA = {
       "Mạng quay số Dial-up"
      ],
      "answer": 1,
-     "explanation": "Xu hướng tác động mạnh sắp tới là AI tạo sinh, điện toán lượng tử, IoT và công nghệ xanh. Máy đánh chữ, đĩa mềm, dial-up là công nghệ lỗi thời.",
+     "explanation": "Xu hướng tác động mạnh sắp tới là AI (Artificial Intelligence) tạo sinh, điện toán lượng tử, IoT (Internet of Things) và công nghệ xanh. Máy đánh chữ, đĩa mềm, dial-up là công nghệ lỗi thời.",
      "set": 4
     },
     {
@@ -2904,7 +2904,7 @@ const QUIZ_DATA = {
       "Chỉ hoạt động khi không có Internet"
      ],
      "answer": 1,
-     "explanation": "Thanh toán QR nhanh, chi phí thấp, không cần máy POS đắt tiền nên hợp cả tiểu thương. Nó cần điện thoại thông minh và kết nối mạng.",
+     "explanation": "Thanh toán QR (Quick Response) nhanh, chi phí thấp, không cần máy POS (Point of Sale) đắt tiền nên hợp cả tiểu thương. Nó cần điện thoại thông minh và kết nối mạng.",
      "set": 4
     },
     {
@@ -3009,7 +3009,7 @@ const QUIZ_DATA = {
       "Khuyến khích người quản lý tạo báo cáo với sự hỗ trợ CNTT danh nghĩa."
      ],
      "answer": 3,
-     "explanation": "Phân tích tự phục vụ khuyến khích nhà quản lý tự tạo báo cáo, tự đặt câu hỏi với dữ liệu, chỉ cần hỗ trợ CNTT ở mức danh nghĩa. Đòi lập trình chuyên sâu là ngược tinh thần tự phục vụ.",
+     "explanation": "Phân tích tự phục vụ khuyến khích nhà quản lý tự tạo báo cáo, tự đặt câu hỏi với dữ liệu, chỉ cần hỗ trợ CNTT (Công nghệ thông tin) ở mức danh nghĩa. Đòi lập trình chuyên sâu là ngược tinh thần tự phục vụ.",
      "set": 4
     },
     {
@@ -3046,7 +3046,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều là những yếu tố cần thiết phải đi kèm."
      ],
      "answer": 3,
-     "explanation": "Ứng dụng AI cần đi kèm bảo mật, quản trị dữ liệu, thay đổi tổ chức, văn hóa và đào tạo lại kỹ năng nhân viên, nên phương án gộp tất cả yếu tố là đúng.",
+     "explanation": "Ứng dụng AI (Artificial Intelligence) cần đi kèm bảo mật, quản trị dữ liệu, thay đổi tổ chức, văn hóa và đào tạo lại kỹ năng nhân viên, nên phương án gộp tất cả yếu tố là đúng.",
      "set": 5
     },
     {
@@ -3061,7 +3061,7 @@ const QUIZ_DATA = {
       "50% GDP"
      ],
      "answer": 1,
-     "explanation": "Chương trình chuyển đổi số quốc gia đặt mục tiêu kinh tế số chiếm 20% GDP vào năm 2025. Đây là con số mốc cần nhớ.",
+     "explanation": "Chương trình chuyển đổi số quốc gia đặt mục tiêu kinh tế số chiếm 20% GDP (Gross Domestic Product) vào năm 2025. Đây là con số mốc cần nhớ.",
      "set": 5
     },
     {
@@ -3121,7 +3121,7 @@ const QUIZ_DATA = {
       "Dữ liệu mạng xã hội của khách du lịch quốc tế đến thành phố."
      ],
      "answer": 0,
-     "explanation": "Thành phố thông minh chủ yếu dùng dữ liệu cảm biến IoT, camera và hệ thống thông tin đô thị kết nối liên tục, cho dữ liệu thời gian thực.",
+     "explanation": "Thành phố thông minh chủ yếu dùng dữ liệu cảm biến IoT (Internet of Things), camera và hệ thống thông tin đô thị kết nối liên tục, cho dữ liệu thời gian thực.",
      "set": 5
     },
     {
@@ -3181,7 +3181,7 @@ const QUIZ_DATA = {
       "Giảm chi phí đầu tư hệ thống công nghệ thông tin."
      ],
      "answer": 2,
-     "explanation": "Kiểm soát nội bộ CNTT đảm bảo thông tin chính xác, bảo mật và tuân thủ quy định, không chỉ để đối phó kiểm toán bên ngoài.",
+     "explanation": "Kiểm soát nội bộ CNTT (Công nghệ thông tin) đảm bảo thông tin chính xác, bảo mật và tuân thủ quy định, không chỉ để đối phó kiểm toán bên ngoài.",
      "set": 5
     },
     {
@@ -3226,7 +3226,7 @@ const QUIZ_DATA = {
       "Tuyển dụng nhân viên kế toán không có bằng cấp chuyên môn."
      ],
      "answer": 1,
-     "explanation": "Gian lận báo cáo tài chính trong môi trường số thường chỉnh sửa dữ liệu gốc trong ERP để che giấu tình hình tài chính thực tế.",
+     "explanation": "Gian lận báo cáo tài chính trong môi trường số thường chỉnh sửa dữ liệu gốc trong ERP (Enterprise Resource Planning) để che giấu tình hình tài chính thực tế.",
      "set": 5
     },
     {
@@ -3241,7 +3241,7 @@ const QUIZ_DATA = {
       "Cài đặt phần mềm cho máy tính của nhân viên mới."
      ],
      "answer": 1,
-     "explanation": "Kiểm toán CNTT đánh giá kiểm soát hệ thống, phát hiện lỗ hổng và dấu hiệu gian lận. Nó độc lập kiểm tra, không thay kế toán lập báo cáo.",
+     "explanation": "Kiểm toán CNTT (Công nghệ thông tin) đánh giá kiểm soát hệ thống, phát hiện lỗ hổng và dấu hiệu gian lận. Nó độc lập kiểm tra, không thay kế toán lập báo cáo.",
      "set": 5
     },
     {
@@ -3316,7 +3316,7 @@ const QUIZ_DATA = {
       "Chuyển giao toàn bộ rủi ro cho nhà cung cấp dịch vụ."
      ],
      "answer": 1,
-     "explanation": "Quản trị rủi ro CNTT theo COBIT là nhận diện, đánh giá, xử lý rủi ro phù hợp khẩu vị rủi ro của tổ chức, không loại bỏ hay chuyển giao toàn bộ.",
+     "explanation": "Quản trị rủi ro CNTT (Công nghệ thông tin) theo COBIT (Control Objectives for Information and Related Technologies) là nhận diện, đánh giá, xử lý rủi ro phù hợp khẩu vị rủi ro của tổ chức, không loại bỏ hay chuyển giao toàn bộ.",
      "set": 5
     },
     {
@@ -3331,7 +3331,7 @@ const QUIZ_DATA = {
       "Phân bổ nguồn lực CNTT hợp lý để tạo giá trị cao nhất với chi phí và rủi ro chấp nhận được."
      ],
      "answer": 3,
-     "explanation": "Tối ưu hóa nguồn lực là phân bổ nguồn lực CNTT hợp lý để tạo giá trị cao nhất với chi phí và rủi ro chấp nhận được, không phải tiêu hết ngân sách hay cắt nhân sự tối đa.",
+     "explanation": "Tối ưu hóa nguồn lực là phân bổ nguồn lực CNTT (Công nghệ thông tin) hợp lý để tạo giá trị cao nhất với chi phí và rủi ro chấp nhận được, không phải tiêu hết ngân sách hay cắt nhân sự tối đa.",
      "set": 5
     },
     {
@@ -3361,7 +3361,7 @@ const QUIZ_DATA = {
       "Mạng quay số Dial-up"
      ],
      "answer": 1,
-     "explanation": "AI tạo sinh, điện toán lượng tử, IoT và công nghệ xanh là xu hướng tác động mạnh đến chuyển đổi số thời gian tới.",
+     "explanation": "AI (Artificial Intelligence) tạo sinh, điện toán lượng tử, IoT (Internet of Things) và công nghệ xanh là xu hướng tác động mạnh đến chuyển đổi số thời gian tới.",
      "set": 5
     },
     {
@@ -3376,7 +3376,7 @@ const QUIZ_DATA = {
       "Số nhân viên bộ phận IT"
      ],
      "answer": 1,
-     "explanation": "KPI trải nghiệm khách hàng gồm mức hài lòng, tỷ lệ dùng kênh số và thời gian xử lý yêu cầu, không phải số máy tính mua mới.",
+     "explanation": "KPI (Key Performance Indicator) trải nghiệm khách hàng gồm mức hài lòng, tỷ lệ dùng kênh số và thời gian xử lý yêu cầu, không phải số máy tính mua mới.",
      "set": 5
     },
     {
@@ -3421,7 +3421,7 @@ const QUIZ_DATA = {
       "Chi phí quảng cáo sản phẩm mới"
      ],
      "answer": 1,
-     "explanation": "BIA xác định quy trình, hệ thống quan trọng và hậu quả khi chúng bị gián đoạn, làm căn cứ ưu tiên khôi phục.",
+     "explanation": "BIA (Business Impact Analysis) xác định quy trình, hệ thống quan trọng và hậu quả khi chúng bị gián đoạn, làm căn cứ ưu tiên khôi phục.",
      "set": 5
     },
     {
@@ -3451,7 +3451,7 @@ const QUIZ_DATA = {
       "Tách biệt CNTT khỏi mục tiêu kinh doanh."
      ],
      "answer": 0,
-     "explanation": "Cung cấp giá trị nghĩa là CNTT tạo giá trị thực tế, cân bằng lợi ích, rủi ro và nguồn lực. Chỉ giảm chi phí hay mua công nghệ mới nhất đều sai lệch.",
+     "explanation": "Cung cấp giá trị nghĩa là CNTT (Công nghệ thông tin) tạo giá trị thực tế, cân bằng lợi ích, rủi ro và nguồn lực. Chỉ giảm chi phí hay mua công nghệ mới nhất đều sai lệch.",
      "set": 5
     },
     {
@@ -3466,7 +3466,7 @@ const QUIZ_DATA = {
       "Quyền truy cập được cấp ngẫu nhiên theo yêu cầu của nhân viên."
      ],
      "answer": 0,
-     "explanation": "RBAC cấp quyền theo chức danh, vai trò công việc của người dùng. Gán quyền theo vai trò dễ quản lý hơn cấp riêng từng người.",
+     "explanation": "RBAC (Role-Based Access Control) cấp quyền theo chức danh, vai trò công việc của người dùng. Gán quyền theo vai trò dễ quản lý hơn cấp riêng từng người.",
      "set": 5
     },
     {
@@ -3616,7 +3616,7 @@ const QUIZ_DATA = {
       "Cảnh báo sớm mức độ rủi ro đang tăng lên vượt ngưỡng chấp nhận."
      ],
      "answer": 3,
-     "explanation": "KRI là chỉ số cảnh báo sớm mức rủi ro đang tăng vượt ngưỡng chấp nhận, giúp can thiệp trước khi sự cố xảy ra.",
+     "explanation": "KRI (Key Risk Indicator) là chỉ số cảnh báo sớm mức rủi ro đang tăng vượt ngưỡng chấp nhận, giúp can thiệp trước khi sự cố xảy ra.",
      "set": 5
     },
     {
@@ -3691,7 +3691,7 @@ const QUIZ_DATA = {
       "Thu thập, xử lý dữ liệu đúng mục đích, có đồng ý và bảo đảm quyền của chủ thể dữ liệu."
      ],
      "answer": 3,
-     "explanation": "Tuân thủ bảo vệ dữ liệu cá nhân yêu cầu thu thập, xử lý đúng mục đích, có đồng ý và bảo đảm quyền của chủ thể dữ liệu. Lưu vĩnh viễn hay chỉ bảo vệ khách VIP đều sai.",
+     "explanation": "Tuân thủ bảo vệ dữ liệu cá nhân yêu cầu thu thập, xử lý đúng mục đích, có đồng ý và bảo đảm quyền của chủ thể dữ liệu. Lưu vĩnh viễn hay chỉ bảo vệ khách VIP (Very Important Person) đều sai.",
      "set": 5
     },
     {
@@ -3781,7 +3781,7 @@ const QUIZ_DATA = {
       "Giám sát các chỉ số hiệu suất KPI chính một cách thường xuyên liên tục."
      ],
      "answer": 1,
-     "explanation": "Giai đoạn mô hình hóa dữ liệu là chọn thuật toán phù hợp và đánh giá mức độ vừa vặn của mô hình. Giám sát KPI thuộc giai đoạn sau khi triển khai.",
+     "explanation": "Giai đoạn mô hình hóa dữ liệu là chọn thuật toán phù hợp và đánh giá mức độ vừa vặn của mô hình. Giám sát KPI (Key Performance Indicator) thuộc giai đoạn sau khi triển khai.",
      "set": 5
     }
    ]
@@ -3803,7 +3803,7 @@ const QUIZ_DATA = {
       "Gây ra sự khó khăn rất lớn trong việc kiểm soát mức độ chất lượng dữ liệu được lưu trữ tập trung."
      ],
      "answer": 0,
-     "explanation": "CSDL tập trung dồn mọi xử lý vào một máy chủ nên khó mở rộng khi dung lượng và số yêu cầu tăng, dễ thành điểm nghẽn. Mẹo: tập trung thì nhất quán tốt nhưng khả năng mở rộng kém.",
+     "explanation": "CSDL (Cơ sở dữ liệu) tập trung dồn mọi xử lý vào một máy chủ nên khó mở rộng khi dung lượng và số yêu cầu tăng, dễ thành điểm nghẽn. Mẹo: tập trung thì nhất quán tốt nhưng khả năng mở rộng kém.",
      "set": 6
     },
     {
@@ -3833,7 +3833,7 @@ const QUIZ_DATA = {
       "Các rào cản về kết nối mạng diện rộng (WAN) ngày càng trở nên quan trọng hơn vì nếu thiếu băng thông đủ mạnh thì mọi truy cập đám mây đều bị gián đoạn."
      ],
      "answer": 3,
-     "explanation": "Đưa khối lượng công việc lên đám mây khiến lưu lượng qua mạng diện rộng tăng vọt, thiếu băng thông là truy cập bị gián đoạn. Mẹo: nhắc đám mây và rào cản mạng thì nghĩ ngay băng thông WAN.",
+     "explanation": "Đưa khối lượng công việc lên đám mây khiến lưu lượng qua mạng diện rộng tăng vọt, thiếu băng thông là truy cập bị gián đoạn. Mẹo: nhắc đám mây và rào cản mạng thì nghĩ ngay băng thông WAN (Wide Area Network).",
      "set": 6
     },
     {
@@ -3908,7 +3908,7 @@ const QUIZ_DATA = {
       "Hỗ trợ quy trình bán hàng nhanh chóng, giúp theo dõi khắc phục sự cố máy móc từ xa một cách tự động và vô cùng chính xá"
      ],
      "answer": 1,
-     "explanation": "IoT mở rộng bề mặt tấn công nên rủi ro an ninh mạng, quyền riêng tư và khối lượng dữ liệu khổng lồ là nhược điểm chính. Các ý còn lại mô tả lợi ích nên không thể gộp thành tất cả đều là rủi ro.",
+     "explanation": "IoT (Internet of Things) mở rộng bề mặt tấn công nên rủi ro an ninh mạng, quyền riêng tư và khối lượng dữ liệu khổng lồ là nhược điểm chính. Các ý còn lại mô tả lợi ích nên không thể gộp thành tất cả đều là rủi ro.",
      "set": 6
     },
     {
@@ -3923,7 +3923,7 @@ const QUIZ_DATA = {
       "Các nhân viên bộ phận kế toán cần sử dụng phần mềm quản lý sổ sách và xuất hóa đơn trong mỗi ngày làm việc."
      ],
      "answer": 1,
-     "explanation": "PaaS cung cấp nền tảng để lập trình, kiểm thử và triển khai nên phù hợp nhất với nhà phát triển phần mềm. Người dùng cuối dùng phần mềm sẵn có thì thuộc SaaS.",
+     "explanation": "PaaS (Platform as a Service) cung cấp nền tảng để lập trình, kiểm thử và triển khai nên phù hợp nhất với nhà phát triển phần mềm. Người dùng cuối dùng phần mềm sẵn có thì thuộc SaaS (Software as a Service).",
      "set": 6
     },
     {
@@ -3938,7 +3938,7 @@ const QUIZ_DATA = {
       "Chúng hoàn toàn không đóng bất kỳ vai trò nào trong việc vận hành trung tâm dữ liệu"
      ],
      "answer": 1,
-     "explanation": "Tài nguyên phi máy tính là hạ tầng phụ trợ như bộ lưu điện UPS và hệ thống làm mát, không trực tiếp xử lý dữ liệu nhưng vẫn thiết yếu cho trung tâm dữ liệu vận hành.",
+     "explanation": "Tài nguyên phi máy tính là hạ tầng phụ trợ như bộ lưu điện UPS (Uninterruptible Power Supply) và hệ thống làm mát, không trực tiếp xử lý dữ liệu nhưng vẫn thiết yếu cho trung tâm dữ liệu vận hành.",
      "set": 6
     },
     {
@@ -3998,7 +3998,7 @@ const QUIZ_DATA = {
       "Bằng cách yêu cầu người dùng phải cập nhật mật khẩu mạng."
      ],
      "answer": 2,
-     "explanation": "Shadow IT nằm ngoài kiểm soát của bộ phận CNTT nên phá vỡ các biện pháp bảo mật đã thiết lập, tạo lỗ hổng trong hạ tầng mạng.",
+     "explanation": "Shadow IT (Information Technology) nằm ngoài kiểm soát của bộ phận CNTT (Công nghệ thông tin) nên phá vỡ các biện pháp bảo mật đã thiết lập, tạo lỗ hổng trong hạ tầng mạng.",
      "set": 6
     },
     {
@@ -4013,7 +4013,7 @@ const QUIZ_DATA = {
       "Lưu trữ, phân tích và xử lý dữ liệu truyền đến."
      ],
      "answer": 3,
-     "explanation": "Lớp trung gian/xử lý trong kiến trúc IoT nhận dữ liệu từ lớp cảm biến rồi lưu trữ, phân tích và xử lý trước khi đưa lên ứng dụng. Giao diện thuộc lớp ứng dụng phía trên.",
+     "explanation": "Lớp trung gian/xử lý trong kiến trúc IoT (Internet of Things) nhận dữ liệu từ lớp cảm biến rồi lưu trữ, phân tích và xử lý trước khi đưa lên ứng dụng. Giao diện thuộc lớp ứng dụng phía trên.",
      "set": 6
     },
     {
@@ -4028,7 +4028,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều cung cấp thông tin sai."
      ],
      "answer": 2,
-     "explanation": "Shadow IT nguy hiểm vì là phần cứng, phần mềm không được bộ phận IT biết đến nên không được kiểm soát, vá lỗi hay bảo vệ. Mẹo: bóng tối nghĩa là IT không nhìn thấy.",
+     "explanation": "Shadow IT (Information Technology) nguy hiểm vì là phần cứng, phần mềm không được bộ phận IT biết đến nên không được kiểm soát, vá lỗi hay bảo vệ. Mẹo: bóng tối nghĩa là IT không nhìn thấy.",
      "set": 6
     },
     {
@@ -4043,7 +4043,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều là những nhận định hoàn toàn chính xác về hạ tầng công nghệ thông tin."
      ],
      "answer": 0,
-     "explanation": "Hạ tầng CNTT là toàn bộ thiết bị vật lý, trung tâm dữ liệu và phần mềm tổ chức đang có để vận hành hệ thống thông tin. Nó là tài sản hiện hữu, không phải quy tắc đạo đức hay kế hoạch mua sắm.",
+     "explanation": "Hạ tầng CNTT (Công nghệ thông tin) là toàn bộ thiết bị vật lý, trung tâm dữ liệu và phần mềm tổ chức đang có để vận hành hệ thống thông tin. Nó là tài sản hiện hữu, không phải quy tắc đạo đức hay kế hoạch mua sắm.",
      "set": 6
     },
     {
@@ -4058,7 +4058,7 @@ const QUIZ_DATA = {
       "Làm gia tăng cường độ không nhất quán của dữ liệu nhằm mục đích ẩn giấu các lỗi sai sót cơ bản trong các báo cáo tài chính của doanh nghiệp."
      ],
      "answer": 1,
-     "explanation": "EIS cần số liệu tổng hợp đáng tin cậy, nên quản trị dữ liệu chuẩn hóa định dạng dữ liệu phân tán toàn công ty để báo cáo quản trị chính xác và dễ tùy chỉnh.",
+     "explanation": "EIS (Executive Information System) cần số liệu tổng hợp đáng tin cậy, nên quản trị dữ liệu chuẩn hóa định dạng dữ liệu phân tán toàn công ty để báo cáo quản trị chính xác và dễ tùy chỉnh.",
      "set": 6
     },
     {
@@ -4088,7 +4088,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều cung cấp mô tả hoàn toàn sai lệch về các hệ thống công nghệ thông tin này."
      ],
      "answer": 2,
-     "explanation": "Data Lakehouse, Data Fabric và Data Mesh đều là kiến trúc lưu trữ, quản trị dữ liệu hiện đại được nhắc bên cạnh kho dữ liệu truyền thống, không phải CSDL quan hệ thay thế SQL.",
+     "explanation": "Data Lakehouse, Data Fabric và Data Mesh đều là kiến trúc lưu trữ, quản trị dữ liệu hiện đại được nhắc bên cạnh kho dữ liệu truyền thống, không phải CSDL (Cơ sở dữ liệu) quan hệ thay thế SQL (Structured Query Language).",
      "set": 6
     },
     {
@@ -4103,7 +4103,7 @@ const QUIZ_DATA = {
       "Tập hợp các tầng phần cứng, phần mềm và mạng."
      ],
      "answer": 2,
-     "explanation": "Kiến trúc IT theo tài liệu là quá trình lập kế hoạch, mua lại, xây dựng, điều chỉnh và kết nối các nguồn lực IT được triển khai trong tổ chức. Đây là định nghĩa thiên về quản trị, không chỉ là các tầng kỹ thuật.",
+     "explanation": "Kiến trúc IT (Information Technology) theo tài liệu là quá trình lập kế hoạch, mua lại, xây dựng, điều chỉnh và kết nối các nguồn lực IT được triển khai trong tổ chức. Đây là định nghĩa thiên về quản trị, không chỉ là các tầng kỹ thuật.",
      "set": 6
     },
     {
@@ -4133,7 +4133,7 @@ const QUIZ_DATA = {
       "Xử lý chính xác dữ liệu chấm công hàng ngày của từng nhân viên làm việc trong các văn phòng chi nhánh."
      ],
      "answer": 0,
-     "explanation": "EIS phục vụ lãnh đạo cấp cao bằng bảng điều khiển kết hợp dữ liệu nội bộ và bên ngoài để nhận diện xu hướng dài hạn, hỗ trợ quyết định chiến lược.",
+     "explanation": "EIS (Executive Information System) phục vụ lãnh đạo cấp cao bằng bảng điều khiển kết hợp dữ liệu nội bộ và bên ngoài để nhận diện xu hướng dài hạn, hỗ trợ quyết định chiến lược.",
      "set": 6
     },
     {
@@ -4148,7 +4148,7 @@ const QUIZ_DATA = {
       "Đòi hỏi kỹ năng đàm phán hợp đồng khắt khe, giám sát các điều khoản đảm bảo mức chất lượng dịch vụ (SLA) và đảm bảo năng lực tuân thủ pháp lý."
      ],
      "answer": 3,
-     "explanation": "Quản lý nhà cung cấp đám mây đòi hỏi đàm phán hợp đồng, giám sát cam kết mức dịch vụ SLA và đảm bảo tuân thủ pháp lý, thay vì tự bảo trì máy chủ vật lý.",
+     "explanation": "Quản lý nhà cung cấp đám mây đòi hỏi đàm phán hợp đồng, giám sát cam kết mức dịch vụ SLA (Service Level Agreement) và đảm bảo tuân thủ pháp lý, thay vì tự bảo trì máy chủ vật lý.",
      "set": 6
     },
     {
@@ -4178,7 +4178,7 @@ const QUIZ_DATA = {
       "Snowflake, Oracle Autonomous Database, Kintone"
      ],
      "answer": 3,
-     "explanation": "Snowflake và Oracle Autonomous Database là các kho dữ liệu đám mây tiêu biểu trên thị trường. Các nhóm còn lại là CSDL đồ thị, CSDL nhỏ hoặc CSDL giao dịch truyền thống.",
+     "explanation": "Snowflake và Oracle Autonomous Database là các kho dữ liệu đám mây tiêu biểu trên thị trường. Các nhóm còn lại là CSDL (Cơ sở dữ liệu) đồ thị, CSDL nhỏ hoặc CSDL giao dịch truyền thống.",
      "set": 6
     },
     {
@@ -4238,7 +4238,7 @@ const QUIZ_DATA = {
       "Tiến hành việc chia sẻ tất cả các tệp tài liệu bản nháp chưa hoàn thiện giữa các nhân viên công ty trong khoảng thời gian thực"
      ],
      "answer": 0,
-     "explanation": "ERMS tập trung lưu trữ, bảo quản hồ sơ điện tử để đáp ứng yêu cầu tuân thủ và pháp lý về lưu trữ hồ sơ của cơ quan chức năng.",
+     "explanation": "ERMS (Electronic Records Management System) tập trung lưu trữ, bảo quản hồ sơ điện tử để đáp ứng yêu cầu tuân thủ và pháp lý về lưu trữ hồ sơ của cơ quan chức năng.",
      "set": 6
     },
     {
@@ -4283,7 +4283,7 @@ const QUIZ_DATA = {
       "Đóng vai trò thay thế một cách hoàn toàn cho các hệ thống phần mềm xử lý giao dịch trực tuyến của công ty."
      ],
      "answer": 1,
-     "explanation": "EDW là kho trung tâm tập hợp, tích hợp dữ liệu từ nhiều nguồn trên toàn tổ chức, cho góc nhìn thống nhất phục vụ phân tích và ra quyết định.",
+     "explanation": "EDW (Enterprise Data Warehouse) là kho trung tâm tập hợp, tích hợp dữ liệu từ nhiều nguồn trên toàn tổ chức, cho góc nhìn thống nhất phục vụ phân tích và ra quyết định.",
      "set": 6
     },
     {
@@ -4298,7 +4298,7 @@ const QUIZ_DATA = {
       "Tự động hóa toàn bộ quy trình bán hàng của doanh nghiệp."
      ],
      "answer": 1,
-     "explanation": "ETL là trích xuất dữ liệu từ hệ thống nguồn, chuyển đổi cho sạch và thống nhất, rồi tải vào kho dữ liệu. Nhớ đúng thứ tự Extract – Transform – Load.",
+     "explanation": "ETL (Extract, Transform, Load) là trích xuất dữ liệu từ hệ thống nguồn, chuyển đổi cho sạch và thống nhất, rồi tải vào kho dữ liệu. Nhớ đúng thứ tự Extract – Transform – Load.",
      "set": 6
     },
     {
@@ -4328,7 +4328,7 @@ const QUIZ_DATA = {
       "Tự động hóa toàn bộ các quy trình sản xuất vật lý trong nhà máy mà không cần sự can thiệp của con người."
      ],
      "answer": 2,
-     "explanation": "Kiến trúc doanh nghiệp căn chỉnh chiến lược kinh doanh với hạ tầng CNTT để hệ thống phục vụ đúng mục tiêu và tối ưu hiệu quả hoạt động toàn tổ chức.",
+     "explanation": "Kiến trúc doanh nghiệp căn chỉnh chiến lược kinh doanh với hạ tầng CNTT (Công nghệ thông tin) để hệ thống phục vụ đúng mục tiêu và tối ưu hiệu quả hoạt động toàn tổ chức.",
      "set": 6
     },
     {
@@ -4433,7 +4433,7 @@ const QUIZ_DATA = {
       "Loại bỏ nhu cầu đào tạo nhân viên về an toàn thông tin."
      ],
      "answer": 1,
-     "explanation": "Trong ERM, thông tin và giao tiếp đảm bảo thông tin về rủi ro được xác định, thu thập và truyền đạt tới đúng người để xử lý kịp thời.",
+     "explanation": "Trong ERM (Enterprise Risk Management), thông tin và giao tiếp đảm bảo thông tin về rủi ro được xác định, thu thập và truyền đạt tới đúng người để xử lý kịp thời.",
      "set": 6
     },
     {
@@ -4463,7 +4463,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều chỉ ra sai lầm của công nghệ chuyển tệp P2P so với hệ thống đám mây quản lý dữ liệu lưu trữ truyền thống."
      ],
      "answer": 0,
-     "explanation": "Truyền tệp truyền thống tải từ một máy chủ trung tâm, còn BitTorrent là chia sẻ ngang hàng P2P, máy của người tải đồng thời là máy chủ cho người khác.",
+     "explanation": "Truyền tệp truyền thống tải từ một máy chủ trung tâm, còn BitTorrent là chia sẻ ngang hàng P2P (Peer-to-Peer), máy của người tải đồng thời là máy chủ cho người khác.",
      "set": 6
     },
     {
@@ -4478,7 +4478,7 @@ const QUIZ_DATA = {
       "Khi một khối dữ liệu thông tin hoàn toàn mới được người dùng tạo ra và đưa vào trong chuỗi Blockchain"
      ],
      "answer": 2,
-     "explanation": "Commit xảy ra khi các thay đổi trong giao dịch được thực hiện thành công và ghi vĩnh viễn vào CSDL. Chưa commit thì thay đổi vẫn có thể hoàn tác.",
+     "explanation": "Commit xảy ra khi các thay đổi trong giao dịch được thực hiện thành công và ghi vĩnh viễn vào CSDL (Cơ sở dữ liệu). Chưa commit thì thay đổi vẫn có thể hoàn tác.",
      "set": 6
     },
     {
@@ -4620,7 +4620,7 @@ const QUIZ_DATA = {
       "Tổng số tiền doanh nghiệp tiết kiệm được khi chia sẻ tài nguyên tính toán thông qua các dịch vụ web kết nối với mạng internet bên ngoài."
      ],
      "answer": 1,
-     "explanation": "KPI dự án của kiến trúc doanh nghiệp đo hiệu quả triển khai dự án: giảm thời gian, chi phí phát triển ứng dụng và tỷ lệ dự án đi theo định hướng kiến trúc.",
+     "explanation": "KPI (Key Performance Indicator) dự án của kiến trúc doanh nghiệp đo hiệu quả triển khai dự án: giảm thời gian, chi phí phát triển ứng dụng và tỷ lệ dự án đi theo định hướng kiến trúc.",
      "set": 7
     },
     {
@@ -4635,7 +4635,7 @@ const QUIZ_DATA = {
       "Chỉ bao gồm các ngôn ngữ lập trình phần mềm cấp cao và các cơ chế sao lưu dữ liệu tự động"
      ],
      "answer": 1,
-     "explanation": "DBMS gồm cấu trúc dữ liệu, ngôn ngữ mô hình hóa, ngôn ngữ truy vấn và cơ chế giao dịch để định nghĩa, truy xuất và bảo toàn dữ liệu.",
+     "explanation": "DBMS (Database Management System) gồm cấu trúc dữ liệu, ngôn ngữ mô hình hóa, ngôn ngữ truy vấn và cơ chế giao dịch để định nghĩa, truy xuất và bảo toàn dữ liệu.",
      "set": 7
     },
     {
@@ -4650,7 +4650,7 @@ const QUIZ_DATA = {
       "Dữ liệu bắt buộc phải được cập nhật thường xuyên, dễ dàng tiến hành truy cập sử dụng và luôn có chất lượng cao"
      ],
      "answer": 3,
-     "explanation": "CRM và SCM vận hành trên dữ liệu khách hàng, đơn hàng, tồn kho nên dữ liệu phải cập nhật thường xuyên, dễ truy cập và chất lượng cao; dữ liệu cũ hoặc thô chưa chuẩn hóa sẽ làm sai quyết định.",
+     "explanation": "CRM (Customer Relationship Management) và SCM (Supply Chain Management) vận hành trên dữ liệu khách hàng, đơn hàng, tồn kho nên dữ liệu phải cập nhật thường xuyên, dễ truy cập và chất lượng cao; dữ liệu cũ hoặc thô chưa chuẩn hóa sẽ làm sai quyết định.",
      "set": 7
     },
     {
@@ -4680,7 +4680,7 @@ const QUIZ_DATA = {
       "*Để đánh giá mức độ rủi ro tiềm ẩn do cấu trúc bảo mật không nhất quán."
      ],
      "answer": 3,
-     "explanation": "Số giải pháp bảo mật lệch khỏi kế hoạch cho thấy cấu trúc bảo mật thiếu nhất quán, từ đó đánh giá mức rủi ro tiềm ẩn theo COBIT 2019.",
+     "explanation": "Số giải pháp bảo mật lệch khỏi kế hoạch cho thấy cấu trúc bảo mật thiếu nhất quán, từ đó đánh giá mức rủi ro tiềm ẩn theo COBIT (Control Objectives for Information and Related Technologies) 2019.",
      "set": 7
     },
     {
@@ -4755,7 +4755,7 @@ const QUIZ_DATA = {
       "Chỉ được khuyến nghị sử dụng một cách giới hạn bên trong môi trường của các doanh nghiệp có quy mô hoạt động cực kỳ nhỏ."
      ],
      "answer": 0,
-     "explanation": "ECMS nắm bắt, lưu giữ và quản lý lượng lớn tài sản số cả có cấu trúc lẫn phi cấu trúc như văn bản, hình ảnh, video trong doanh nghiệp.",
+     "explanation": "ECMS (Enterprise Content Management System) nắm bắt, lưu giữ và quản lý lượng lớn tài sản số cả có cấu trúc lẫn phi cấu trúc như văn bản, hình ảnh, video trong doanh nghiệp.",
      "set": 7
     },
     {
@@ -4830,7 +4830,7 @@ const QUIZ_DATA = {
       "Hồ sơ y tế và thông tin chăm sóc sức khỏe cá nhân."
      ],
      "answer": 3,
-     "explanation": "HIPAA là đạo luật Hoa Kỳ bảo vệ hồ sơ y tế và thông tin chăm sóc sức khỏe cá nhân. Mẹo: HIPAA đi với y tế, PCI DSS đi với thẻ thanh toán.",
+     "explanation": "HIPAA (Health Insurance Portability and Accountability Act) là đạo luật Hoa Kỳ bảo vệ hồ sơ y tế và thông tin chăm sóc sức khỏe cá nhân. Mẹo: HIPAA đi với y tế, PCI DSS (Payment Card Industry Data Security Standard) đi với thẻ thanh toán.",
      "set": 7
     },
     {
@@ -4905,7 +4905,7 @@ const QUIZ_DATA = {
       "Vì chúng tiêu thụ điện năng quá lớn gây sập nguồn mạng máy tính của nhân viên."
      ],
      "answer": 1,
-     "explanation": "Thiết bị IoT tại nhà thường bảo mật yếu, dễ nhiễm mã độc rồi lây lan vào mạng công ty qua kết nối làm việc từ xa như VPN.",
+     "explanation": "Thiết bị IoT (Internet of Things) tại nhà thường bảo mật yếu, dễ nhiễm mã độc rồi lây lan vào mạng công ty qua kết nối làm việc từ xa như VPN (Virtual Private Network).",
      "set": 7
     },
     {
@@ -4965,7 +4965,7 @@ const QUIZ_DATA = {
       "Hệ thống cơ sở dữ liệu NewSQL thế hệ mới cung cấp khả năng mở rộng và tính sẵn sàng"
      ],
      "answer": 3,
-     "explanation": "CockroachDB là cơ sở dữ liệu NewSQL: giữ tính nhất quán kiểu SQL nhưng mở rộng ngang và sẵn sàng cao như hệ phân tán hiện đại.",
+     "explanation": "CockroachDB là cơ sở dữ liệu NewSQL: giữ tính nhất quán kiểu SQL (Structured Query Language) nhưng mở rộng ngang và sẵn sàng cao như hệ phân tán hiện đại.",
      "set": 7
     },
     {
@@ -5025,7 +5025,7 @@ const QUIZ_DATA = {
       "Tăng cường khả năng tiếp cận thị trường toàn cầu."
      ],
      "answer": 0,
-     "explanation": "Hiệu quả chi phí của IT đến từ giảm chi phí giao dịch và thực hiện, chẳng hạn thay thư giấy, xử lý thủ công bằng giao dịch điện tử rẻ và nhanh hơn.",
+     "explanation": "Hiệu quả chi phí của IT (Information Technology) đến từ giảm chi phí giao dịch và thực hiện, chẳng hạn thay thư giấy, xử lý thủ công bằng giao dịch điện tử rẻ và nhanh hơn.",
      "set": 7
     },
     {
@@ -5070,7 +5070,7 @@ const QUIZ_DATA = {
       "Đảm bảo tốc độ truyền tải nhanh gấp hàng nghìn lần so với cáp quang."
      ],
      "answer": 1,
-     "explanation": "IPv6 ra đời để mở rộng không gian địa chỉ khổng lồ, đáp ứng số lượng thiết bị kết nối Internet tăng mạnh mà IPv4 không còn đủ địa chỉ.",
+     "explanation": "IPv6 (Internet Protocol version 6) ra đời để mở rộng không gian địa chỉ khổng lồ, đáp ứng số lượng thiết bị kết nối Internet tăng mạnh mà IPv4 (Internet Protocol version 4) không còn đủ địa chỉ.",
      "set": 7
     },
     {
@@ -5085,7 +5085,7 @@ const QUIZ_DATA = {
       "Chúng âm thầm bòn rút tài nguyên xử lý (CPU) máy tính và năng lượng của hệ thống."
      ],
      "answer": 3,
-     "explanation": "Cryptojacking âm thầm chiếm tài nguyên CPU và điện năng của máy nạn nhân để đào tiền điện tử cho kẻ tấn công, làm hệ thống chậm và tốn điện.",
+     "explanation": "Cryptojacking âm thầm chiếm tài nguyên CPU (Central Processing Unit) và điện năng của máy nạn nhân để đào tiền điện tử cho kẻ tấn công, làm hệ thống chậm và tốn điện.",
      "set": 7
     },
     {
@@ -5100,7 +5100,7 @@ const QUIZ_DATA = {
       "Bắt buộc người dùng phải tải xuống toàn bộ khối lượng dữ liệu khổng lồ về ổ cứng nội bộ để sử dụng."
      ],
      "answer": 2,
-     "explanation": "SaaS cho người dùng cuối truy cập phần mềm qua trình duyệt từ bất kỳ thiết bị nào, không phải cài đặt hay tự vận hành máy chủ.",
+     "explanation": "SaaS (Software as a Service) cho người dùng cuối truy cập phần mềm qua trình duyệt từ bất kỳ thiết bị nào, không phải cài đặt hay tự vận hành máy chủ.",
      "set": 7
     },
     {
@@ -5130,7 +5130,7 @@ const QUIZ_DATA = {
       "Thiết lập mạng LAN cục bộ dùng cáp đồng trục để nối trực tiếp tất cả các trụ sở lại với nhau nhằm đảm bảo băng thông."
      ],
      "answer": 1,
-     "explanation": "VPN tạo đường hầm an toàn qua Internet công cộng để nối mạng LAN các chi nhánh xa nhau, rẻ hơn nhiều so với kéo đường truyền riêng.",
+     "explanation": "VPN (Virtual Private Network) tạo đường hầm an toàn qua Internet công cộng để nối mạng LAN (Local Area Network) các chi nhánh xa nhau, rẻ hơn nhiều so với kéo đường truyền riêng.",
      "set": 7
     },
     {
@@ -5145,7 +5145,7 @@ const QUIZ_DATA = {
       "Hệ thống định vị vệ tinh toàn cầu (GPS) quân sự chuyên dụng."
      ],
      "answer": 2,
-     "explanation": "LTE phát triển từ họ công nghệ di động GSM/UMTS, là bước tiến hóa lên mạng di động băng rộng thế hệ thứ tư.",
+     "explanation": "LTE (Long-Term Evolution) phát triển từ họ công nghệ di động GSM (Global System for Mobile Communications)/UMTS (Universal Mobile Telecommunications System), là bước tiến hóa lên mạng di động băng rộng thế hệ thứ tư.",
      "set": 7
     },
     {
@@ -5175,7 +5175,7 @@ const QUIZ_DATA = {
       "IPv4 chỉ có thể định tuyến được lưu lượng văn bản tĩnh, trong khi IPv6 chuyên xử lý tín hiệu video trực tiếp thời gian thự"
      ],
      "answer": 2,
-     "explanation": "Khác biệt cốt lõi là độ dài địa chỉ: IPv4 dùng 32 bit nên không gian địa chỉ giới hạn, IPv6 dùng địa chỉ dài hơn rất nhiều để mở rộng không gian địa chỉ. Lưu ý đề ghi chưa đúng số bit của IPv6 nhưng đây vẫn là phương án gần đúng nhất.",
+     "explanation": "Khác biệt cốt lõi là độ dài địa chỉ: IPv4 (Internet Protocol version 4) dùng 32 bit nên không gian địa chỉ giới hạn, IPv6 (Internet Protocol version 6) dùng địa chỉ dài hơn rất nhiều để mở rộng không gian địa chỉ. Lưu ý đề ghi chưa đúng số bit của IPv6 nhưng đây vẫn là phương án gần đúng nhất.",
      "set": 7
     },
     {
@@ -5235,7 +5235,7 @@ const QUIZ_DATA = {
       "Chủ yếu phân tích các dữ liệu văn bản hoàn toàn phi cấu trú"
      ],
      "answer": 0,
-     "explanation": "BI truyền thống dựa trên dữ liệu có cấu trúc, tương đối tĩnh, thường lấy từ kho dữ liệu của doanh nghiệp để làm báo cáo. Phân tích dữ liệu phi cấu trúc, thời gian thực là hướng của phân tích dữ liệu lớn.",
+     "explanation": "BI (Business Intelligence) truyền thống dựa trên dữ liệu có cấu trúc, tương đối tĩnh, thường lấy từ kho dữ liệu của doanh nghiệp để làm báo cáo. Phân tích dữ liệu phi cấu trúc, thời gian thực là hướng của phân tích dữ liệu lớn.",
      "set": 7
     },
     {
@@ -5362,7 +5362,7 @@ const QUIZ_DATA = {
       "Mạng cá nhân (PAN)"
      ],
      "answer": 1,
-     "explanation": "Mạng kết nối thiết bị trong phạm vi nhỏ như một văn phòng hay tòa nhà là mạng cục bộ LAN. Phạm vi càng rộng lần lượt là MAN rồi WAN, còn PAN chỉ quanh một cá nhân.",
+     "explanation": "Mạng kết nối thiết bị trong phạm vi nhỏ như một văn phòng hay tòa nhà là mạng cục bộ LAN (Local Area Network). Phạm vi càng rộng lần lượt là MAN (Metropolitan Area Network) rồi WAN (Wide Area Network), còn PAN (Personal Area Network) chỉ quanh một cá nhân.",
      "set": 8
     },
     {
@@ -5377,7 +5377,7 @@ const QUIZ_DATA = {
       "Lớp Vận chuyển (Transport Layer)"
      ],
      "answer": 0,
-     "explanation": "Định tuyến gói tin giữa các mạng khác nhau là việc của lớp mạng, nơi địa chỉ IP và router hoạt động. Lớp liên kết dữ liệu chỉ lo truyền trong cùng một mạng cục bộ.",
+     "explanation": "Định tuyến gói tin giữa các mạng khác nhau là việc của lớp mạng, nơi địa chỉ IP (Internet Protocol) và router hoạt động. Lớp liên kết dữ liệu chỉ lo truyền trong cùng một mạng cục bộ.",
      "set": 8
     },
     {
@@ -5422,7 +5422,7 @@ const QUIZ_DATA = {
       "Giao thức mạng đơn giản (SNMP)"
      ],
      "answer": 2,
-     "explanation": "HTTP là giao thức truyền siêu văn bản dùng để tải trang web. FTP để truyền tập tin, SMTP để gửi thư điện tử.",
+     "explanation": "HTTP (HyperText Transfer Protocol) là giao thức truyền siêu văn bản dùng để tải trang web. FTP (File Transfer Protocol) để truyền tập tin, SMTP (Simple Mail Transfer Protocol) để gửi thư điện tử.",
      "set": 8
     },
     {
@@ -5512,7 +5512,7 @@ const QUIZ_DATA = {
       "Mô hình doanh nghiệp với chính phủ (B2G)"
      ],
      "answer": 1,
-     "explanation": "Bán trực tiếp từ doanh nghiệp tới người tiêu dùng cuối là mô hình B2C, như các sàn bán lẻ trực tuyến. B2B là giữa hai doanh nghiệp, C2C là giữa người tiêu dùng với nhau.",
+     "explanation": "Bán trực tiếp từ doanh nghiệp tới người tiêu dùng cuối là mô hình B2C (Business-to-Consumer), như các sàn bán lẻ trực tuyến. B2B (Business-to-Business) là giữa hai doanh nghiệp, C2C (Consumer-to-Consumer) là giữa người tiêu dùng với nhau.",
      "set": 8
     },
     {
@@ -5542,7 +5542,7 @@ const QUIZ_DATA = {
       "Thực hiện việc lập kế hoạch chiến lược dài hạn cho toàn bộ doanh nghiệp."
      ],
      "answer": 0,
-     "explanation": "DSS hỗ trợ nhà quản lý giải quyết bài toán bán cấu trúc và phi cấu trúc bằng mô hình, dữ liệu và công cụ phân tích. Báo cáo định kỳ là việc của MIS, hoạch định chiến lược tổng thể thuộc hệ thống cấp điều hành.",
+     "explanation": "DSS (Decision Support System) hỗ trợ nhà quản lý giải quyết bài toán bán cấu trúc và phi cấu trúc bằng mô hình, dữ liệu và công cụ phân tích. Báo cáo định kỳ là việc của MIS (Management Information System), hoạch định chiến lược tổng thể thuộc hệ thống cấp điều hành.",
      "set": 8
     },
     {
@@ -5572,7 +5572,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều hoàn toàn không chính xác."
      ],
      "answer": 1,
-     "explanation": "WAN kết nối các mạng cục bộ ở những vị trí địa lý xa nhau, như các chi nhánh ở nhiều tỉnh hay quốc gia. Trong một tòa nhà là phạm vi của LAN.",
+     "explanation": "WAN (Wide Area Network) kết nối các mạng cục bộ ở những vị trí địa lý xa nhau, như các chi nhánh ở nhiều tỉnh hay quốc gia. Trong một tòa nhà là phạm vi của LAN (Local Area Network).",
      "set": 8
     },
     {
@@ -5617,7 +5617,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều hoàn toàn không chính xác."
      ],
      "answer": 0,
-     "explanation": "BI là quá trình thu thập, phân tích và trình bày thông tin kinh doanh để hỗ trợ ra quyết định. CRM quản lý khách hàng, SCM quản lý chuỗi cung ứng là hệ thống khác.",
+     "explanation": "BI (Business Intelligence) là quá trình thu thập, phân tích và trình bày thông tin kinh doanh để hỗ trợ ra quyết định. CRM (Customer Relationship Management) quản lý khách hàng, SCM (Supply Chain Management) quản lý chuỗi cung ứng là hệ thống khác.",
      "set": 8
     },
     {
@@ -5632,7 +5632,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều hoàn toàn không chính xác."
      ],
      "answer": 0,
-     "explanation": "Ba mô hình dịch vụ đám mây là hạ tầng, nền tảng và phần mềm dạng dịch vụ. LAN/WAN là loại mạng, HTTP/FTP là giao thức, không phải mô hình dịch vụ đám mây.",
+     "explanation": "Ba mô hình dịch vụ đám mây là hạ tầng, nền tảng và phần mềm dạng dịch vụ. LAN (Local Area Network)/WAN (Wide Area Network) là loại mạng, HTTP (HyperText Transfer Protocol)/FTP (File Transfer Protocol) là giao thức, không phải mô hình dịch vụ đám mây.",
      "set": 8
     },
     {
@@ -5662,7 +5662,7 @@ const QUIZ_DATA = {
       "Các nhà quản lý cấp cao và ban giám đốc."
      ],
      "answer": 0,
-     "explanation": "MIS chủ yếu phục vụ nhà quản lý cấp trung bằng báo cáo tổng hợp, định kỳ về hoạt động của bộ phận. Cấp vận hành dùng hệ xử lý giao dịch, cấp cao dùng hệ thông tin điều hành.",
+     "explanation": "MIS (Management Information System) chủ yếu phục vụ nhà quản lý cấp trung bằng báo cáo tổng hợp, định kỳ về hoạt động của bộ phận. Cấp vận hành dùng hệ xử lý giao dịch, cấp cao dùng hệ thông tin điều hành.",
      "set": 8
     },
     {
@@ -5752,7 +5752,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều hoàn toàn không chính xác."
      ],
      "answer": 0,
-     "explanation": "Địa chỉ IP định danh duy nhất mỗi thiết bị trên mạng để gói tin gửi đúng đích. Mã hóa và tăng tốc truyền là chức năng của cơ chế khác.",
+     "explanation": "Địa chỉ IP (Internet Protocol) định danh duy nhất mỗi thiết bị trên mạng để gói tin gửi đúng đích. Mã hóa và tăng tốc truyền là chức năng của cơ chế khác.",
      "set": 8
     },
     {
@@ -5767,7 +5767,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều hoàn toàn không chính xác."
      ],
      "answer": 0,
-     "explanation": "TCP/IP là bộ giao thức truyền thông nền tảng của Internet, quy định cách đóng gói, định địa chỉ và truyền dữ liệu giữa các mạng.",
+     "explanation": "TCP/IP (Transmission Control Protocol/Internet Protocol) là bộ giao thức truyền thông nền tảng của Internet, quy định cách đóng gói, định địa chỉ và truyền dữ liệu giữa các mạng.",
      "set": 8
     },
     {
@@ -5932,7 +5932,7 @@ const QUIZ_DATA = {
       "Mức độ nhận thức của toàn bộ nhân viên công ty đối với tầm quan trọng của hệ thống kiến trúc doanh nghiệp"
      ],
      "answer": 1,
-     "explanation": "KPI tài chính của kiến trúc doanh nghiệp đo giá trị tiền bạc thu được, như chi phí tiết kiệm nhờ số hóa quy trình và áp dụng chuẩn kiến trúc. Mẹo: thấy chữ Financial là chọn ý gắn với chi phí, tiết kiệm.",
+     "explanation": "KPI (Key Performance Indicator) tài chính của kiến trúc doanh nghiệp đo giá trị tiền bạc thu được, như chi phí tiết kiệm nhờ số hóa quy trình và áp dụng chuẩn kiến trúc. Mẹo: thấy chữ Financial là chọn ý gắn với chi phí, tiết kiệm.",
      "set": 8
     },
     {
@@ -5947,7 +5947,7 @@ const QUIZ_DATA = {
       "Là một tổ chức phi chính phủ chuyên cấp chứng chỉ hành nghề cho các kỹ sư phần mềm trên toàn thế giới hiện nay"
      ],
      "answer": 1,
-     "explanation": "TOGAF là khung phương pháp giúp phân tích, thiết kế kiến trúc CNTT của doanh nghiệp một cách có cấu trúc. Nó là khuôn khổ làm việc, không phải phần mềm viết code hay quy chuẩn pháp lý bắt buộc.",
+     "explanation": "TOGAF (The Open Group Architecture Framework) là khung phương pháp giúp phân tích, thiết kế kiến trúc CNTT (Công nghệ thông tin) của doanh nghiệp một cách có cấu trúc. Nó là khuôn khổ làm việc, không phải phần mềm viết code hay quy chuẩn pháp lý bắt buộc.",
      "set": 8
     },
     {
@@ -5977,7 +5977,7 @@ const QUIZ_DATA = {
       "Giảm thiểu chi phí đầu tư vào hạ tầng công nghệ thông tin và phần cứng máy chủ."
      ],
      "answer": 1,
-     "explanation": "AI trong kinh doanh chủ yếu tăng khả năng xử lý, phân tích dữ liệu để ra quyết định thông minh hơn. AI hỗ trợ con người chứ không loại bỏ hoàn toàn con người khỏi mọi hoạt động.",
+     "explanation": "AI (Artificial Intelligence) trong kinh doanh chủ yếu tăng khả năng xử lý, phân tích dữ liệu để ra quyết định thông minh hơn. AI hỗ trợ con người chứ không loại bỏ hoàn toàn con người khỏi mọi hoạt động.",
      "set": 8
     },
     {
@@ -5992,7 +5992,7 @@ const QUIZ_DATA = {
       "Ngăn chặn triệt để mọi phản hồi tiêu cực trên tất cả các nền tảng mạng"
      ],
      "answer": 2,
-     "explanation": "Giám sát xã hội giúp PR xác định chuyên gia, người dẫn dắt quan điểm để xây dựng quan hệ và lan tỏa thông điệp. Nó không thể ngăn triệt để mọi phản hồi tiêu cực.",
+     "explanation": "Giám sát xã hội giúp PR (Public Relations) xác định chuyên gia, người dẫn dắt quan điểm để xây dựng quan hệ và lan tỏa thông điệp. Nó không thể ngăn triệt để mọi phản hồi tiêu cực.",
      "set": 8
     },
     {
@@ -6007,7 +6007,7 @@ const QUIZ_DATA = {
       "Tối ưu hóa hiệu quả hệ thống bằng cách phân bổ động các khối lượng công việc thông qua lớp quản lý bằng phần mềm."
      ],
      "answer": 3,
-     "explanation": "SDDC ảo hóa hạ tầng và quản lý bằng phần mềm, nên phân bổ động khối lượng công việc để tối ưu hiệu quả. Phần cứng vật lý vẫn tồn tại, chỉ là được điều phối qua lớp phần mềm.",
+     "explanation": "SDDC (Software-Defined Data Center) ảo hóa hạ tầng và quản lý bằng phần mềm, nên phân bổ động khối lượng công việc để tối ưu hiệu quả. Phần cứng vật lý vẫn tồn tại, chỉ là được điều phối qua lớp phần mềm.",
      "set": 8
     },
     {
@@ -6022,7 +6022,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều là các giao thức cốt lõi nằm trong lớp Vận chuyển của mô hình tham chiếu chuẩn TCP/IP."
      ],
      "answer": 1,
-     "explanation": "Lớp Transport của TCP/IP có hai giao thức chính là TCP và UDP. IPv4/IPv6 thuộc lớp mạng, còn HTTP/FTP thuộc lớp ứng dụng.",
+     "explanation": "Lớp Transport của TCP/IP (Transmission Control Protocol/Internet Protocol) có hai giao thức chính là TCP và UDP (User Datagram Protocol). IPv4 (Internet Protocol version 4)/IPv6 (Internet Protocol version 6) thuộc lớp mạng, còn HTTP (HyperText Transfer Protocol)/FTP (File Transfer Protocol) thuộc lớp ứng dụng.",
      "set": 8
     },
     {
@@ -6104,7 +6104,7 @@ const QUIZ_DATA = {
       "Cắt giảm tối đa mọi ngân sách dành cho việc nâng cấp các hệ thống phần mềm bảo mật thông tin nội bộ để tiết kiệm các khoản chi phí ngắn hạn."
      ],
      "answer": 2,
-     "explanation": "Hệ thống CNTT bền vững khi có kiến trúc doanh nghiệp đồng bộ định hướng đầu tư công nghệ theo chiến lược kinh doanh. Mua thiết bị mới liên tục không kế hoạch chỉ gây lãng phí và chắp vá.",
+     "explanation": "Hệ thống CNTT (Công nghệ thông tin) bền vững khi có kiến trúc doanh nghiệp đồng bộ định hướng đầu tư công nghệ theo chiến lược kinh doanh. Mua thiết bị mới liên tục không kế hoạch chỉ gây lãng phí và chắp vá.",
      "set": 9
     },
     {
@@ -6119,7 +6119,7 @@ const QUIZ_DATA = {
       "Theo dõi hoạt động tương tác tỷ lệ nhấp chuột của người dùng đối với các bài viết quảng cáo"
      ],
      "answer": 1,
-     "explanation": "Hàng đợi kiểm soát trình thu thập (crawl frontier) xếp lịch các URL để bot tìm kiếm tải trang về kho lưu trữ theo thứ tự ưu tiên. Nó điều phối việc thu thập, không mã hóa hay kiểm tra bản quyền.",
+     "explanation": "Hàng đợi kiểm soát trình thu thập (crawl frontier) xếp lịch các URL (Uniform Resource Locator) để bot tìm kiếm tải trang về kho lưu trữ theo thứ tự ưu tiên. Nó điều phối việc thu thập, không mã hóa hay kiểm tra bản quyền.",
      "set": 9
     },
     {
@@ -6179,7 +6179,7 @@ const QUIZ_DATA = {
       "Tự động hóa hoàn toàn quá trình tuyển dụng nhân sự và quản lý tiền lương mà không cần tới bất kỳ sự can thiệp nào của con người."
      ],
      "answer": 2,
-     "explanation": "API mở biến nhà phát triển bên ngoài thành lực lượng sáng tạo ứng dụng mới trên nền tảng của doanh nghiệp, mở rộng kênh phân phối và doanh thu. Giá trị cốt lõi là hệ sinh thái, không phải khóa kín hệ thống.",
+     "explanation": "API (Application Programming Interface) mở biến nhà phát triển bên ngoài thành lực lượng sáng tạo ứng dụng mới trên nền tảng của doanh nghiệp, mở rộng kênh phân phối và doanh thu. Giá trị cốt lõi là hệ sinh thái, không phải khóa kín hệ thống.",
      "set": 9
     },
     {
@@ -6194,7 +6194,7 @@ const QUIZ_DATA = {
       "Một hệ thống mạng nội bộ hoàn toàn đóng, không kết nối với bất kỳ cơ sở dữ liệu nào bên ngoài."
      ],
      "answer": 0,
-     "explanation": "RPA hỗ trợ AI khi vận hành cần môi trường thực thi để robot phần mềm chạy liên tục trên các hệ thống. Robot là phần mềm nên không cần kỹ sư phần cứng thường trực.",
+     "explanation": "RPA (Robotic Process Automation) hỗ trợ AI (Artificial Intelligence) khi vận hành cần môi trường thực thi để robot phần mềm chạy liên tục trên các hệ thống. Robot là phần mềm nên không cần kỹ sư phần cứng thường trực.",
      "set": 9
     },
     {
@@ -6254,7 +6254,7 @@ const QUIZ_DATA = {
       "Là một ngôn ngữ lập trình chuyên dụng để xây dựng các ứng dụng di động cho điện thoại."
      ],
      "answer": 2,
-     "explanation": "RSS cho phép đăng ký nguồn tin và tự động nhận nội dung cập nhật mới từ trang web mà không cần vào kiểm tra thủ công. Đây là công nghệ đặc trưng của Web 2.0.",
+     "explanation": "RSS (Really Simple Syndication) cho phép đăng ký nguồn tin và tự động nhận nội dung cập nhật mới từ trang web mà không cần vào kiểm tra thủ công. Đây là công nghệ đặc trưng của Web 2.0.",
      "set": 9
     },
     {
@@ -6314,7 +6314,7 @@ const QUIZ_DATA = {
       "Dựa vào từ trường tự nhiên của Trái Đất và la bàn điện tử tích hợp bên trong thiết bị để xác định phương hướng di chuyển."
      ],
      "answer": 1,
-     "explanation": "GPS đo thời gian tín hiệu truyền từ nhiều vệ tinh để tính khoảng cách tới từng vệ tinh, từ đó suy ra tọa độ thiết bị. Cần tối thiểu bốn vệ tinh để định vị chính xác kèm hiệu chỉnh đồng hồ.",
+     "explanation": "GPS (Global Positioning System) đo thời gian tín hiệu truyền từ nhiều vệ tinh để tính khoảng cách tới từng vệ tinh, từ đó suy ra tọa độ thiết bị. Cần tối thiểu bốn vệ tinh để định vị chính xác kèm hiệu chỉnh đồng hồ.",
      "set": 9
     },
     {
@@ -6344,7 +6344,7 @@ const QUIZ_DATA = {
       "Buộc doanh nghiệp phải thay đổi toàn bộ mô hình kinh doanh truyền thống sang mô hình kinh doanh trực tuyến."
      ],
      "answer": 2,
-     "explanation": "Mở API cho đối tác rủi ro nhất là bộc lộ dữ liệu nhạy cảm và tạo cơ hội cho đối thủ khai thác nếu kiểm soát truy cập kém. Vì vậy API mở luôn đi kèm xác thực, phân quyền và giới hạn lượt gọi.",
+     "explanation": "Mở API (Application Programming Interface) cho đối tác rủi ro nhất là bộc lộ dữ liệu nhạy cảm và tạo cơ hội cho đối thủ khai thác nếu kiểm soát truy cập kém. Vì vậy API mở luôn đi kèm xác thực, phân quyền và giới hạn lượt gọi.",
      "set": 9
     },
     {
@@ -6359,7 +6359,7 @@ const QUIZ_DATA = {
       "Lưu trữ toàn bộ dữ liệu thô của doanh nghiệp mà không cần bất kỳ sự sắp xếp hay xử lý nào trước đó."
      ],
      "answer": 1,
-     "explanation": "OLAP cube tổ chức dữ liệu đa chiều để nhà quản lý xoay, cắt lát dữ liệu và phát hiện xu hướng từ nhiều góc nhìn nhanh chóng. Nó phục vụ phân tích, không tạo giao dịch mua bán.",
+     "explanation": "OLAP (Online Analytical Processing) cube tổ chức dữ liệu đa chiều để nhà quản lý xoay, cắt lát dữ liệu và phát hiện xu hướng từ nhiều góc nhìn nhanh chóng. Nó phục vụ phân tích, không tạo giao dịch mua bán.",
      "set": 9
     },
     {
@@ -6374,7 +6374,7 @@ const QUIZ_DATA = {
       "Việc cắt giảm tối đa số lượng nhân viên kỹ thuật trong bộ phận công nghệ."
      ],
      "answer": 1,
-     "explanation": "Điều kiện tiên quyết của AI là dữ liệu chất lượng cao để huấn luyện mô hình; dữ liệu kém thì kết quả kém. Cắt giảm nhân sự hay bỏ cơ sở dữ liệu không phải điều kiện để AI hoạt động.",
+     "explanation": "Điều kiện tiên quyết của AI (Artificial Intelligence) là dữ liệu chất lượng cao để huấn luyện mô hình; dữ liệu kém thì kết quả kém. Cắt giảm nhân sự hay bỏ cơ sở dữ liệu không phải điều kiện để AI hoạt động.",
      "set": 9
     },
     {
@@ -6434,7 +6434,7 @@ const QUIZ_DATA = {
       "Vì AI giúp công cụ tìm kiếm hiểu rõ ý định của người dùng và cung cấp kết quả tìm kiếm chính xác, cá nhân hóa hơn."
      ],
      "answer": 3,
-     "explanation": "AI giúp công cụ tìm kiếm hiểu ý định người dùng và cá nhân hóa kết quả, nên kết quả chính xác và liên quan hơn. AI không loại bỏ nhu cầu máy chủ lưu trữ dữ liệu.",
+     "explanation": "AI (Artificial Intelligence) giúp công cụ tìm kiếm hiểu ý định người dùng và cá nhân hóa kết quả, nên kết quả chính xác và liên quan hơn. AI không loại bỏ nhu cầu máy chủ lưu trữ dữ liệu.",
      "set": 9
     },
     {
@@ -6494,7 +6494,7 @@ const QUIZ_DATA = {
       "Tăng tốc độ tải trang web lên gấp nhiều lần so với giao thức HTTP truyền thống nhờ vào cơ chế nén dữ liệu thông minh ở máy chủ."
      ],
      "answer": 1,
-     "explanation": "HTTPS mã hóa dữ liệu truyền tải, xác thực danh tính máy chủ qua chứng chỉ và đảm bảo tính toàn vẹn thông tin. Nó không diệt mã độc hay sao lưu trang web.",
+     "explanation": "HTTPS (HyperText Transfer Protocol Secure) mã hóa dữ liệu truyền tải, xác thực danh tính máy chủ qua chứng chỉ và đảm bảo tính toàn vẹn thông tin. Nó không diệt mã độc hay sao lưu trang web.",
      "set": 9
     },
     {
@@ -6509,7 +6509,7 @@ const QUIZ_DATA = {
       "Việc lưu trữ các tài liệu hành chính và quản lý lịch làm việc hàng ngày của các nhân viên trong toàn bộ tổ chức."
      ],
      "answer": 0,
-     "explanation": "DSS hỗ trợ quyết định bán cấu trúc và phi cấu trúc, nơi cần kết hợp dữ liệu với phán đoán của con người. Quyết định có cấu trúc lặp lại hằng ngày thì hệ giao dịch và quy tắc tự động xử lý.",
+     "explanation": "DSS (Decision Support System) hỗ trợ quyết định bán cấu trúc và phi cấu trúc, nơi cần kết hợp dữ liệu với phán đoán của con người. Quyết định có cấu trúc lặp lại hằng ngày thì hệ giao dịch và quy tắc tự động xử lý.",
      "set": 9
     },
     {
@@ -6524,7 +6524,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều hoàn toàn sai và không có cơ sở thực tế nào trong lĩnh vực này."
      ],
      "answer": 0,
-     "explanation": "NLP giúp máy tính hiểu, diễn giải và tạo ra ngôn ngữ con người, nền tảng của chatbot, dịch máy, phân tích cảm xúc. Nó không liên quan tới tốc độ vi xử lý.",
+     "explanation": "NLP (Natural Language Processing) giúp máy tính hiểu, diễn giải và tạo ra ngôn ngữ con người, nền tảng của chatbot, dịch máy, phân tích cảm xúc. Nó không liên quan tới tốc độ vi xử lý.",
      "set": 9
     },
     {
@@ -6614,7 +6614,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều hoàn toàn sai và không có cơ sở thực tế nào trong lĩnh vực thương mại điện tử."
      ],
      "answer": 1,
-     "explanation": "SEO tăng khả năng hiển thị của trang web trong kết quả tìm kiếm để thu hút lượng truy cập tự nhiên từ khách hàng. Truy cập tự nhiên bền vững và rẻ hơn quảng cáo trả phí lâu dài.",
+     "explanation": "SEO (Search Engine Optimization) tăng khả năng hiển thị của trang web trong kết quả tìm kiếm để thu hút lượng truy cập tự nhiên từ khách hàng. Truy cập tự nhiên bền vững và rẻ hơn quảng cáo trả phí lâu dài.",
      "set": 9
     },
     {
@@ -6629,7 +6629,7 @@ const QUIZ_DATA = {
       "Nó bỏ qua mọi thao tác bảo mật gây ra các lỗ hổng rất nghiêm trọng trong hệ thống ngăn chặn xâm nhập mạng máy tính nội bộ."
      ],
      "answer": 1,
-     "explanation": "IntServ yêu cầu mỗi bộ định tuyến đặt trước tài nguyên và ghi nhớ trạng thái từng luồng, gây quá tải bộ nhớ và không mở rộng được trên Internet lớn. Đây là lý do DiffServ ra đời thay thế.",
+     "explanation": "IntServ (Integrated Services) yêu cầu mỗi bộ định tuyến đặt trước tài nguyên và ghi nhớ trạng thái từng luồng, gây quá tải bộ nhớ và không mở rộng được trên Internet lớn. Đây là lý do DiffServ (Differentiated Services) ra đời thay thế.",
      "set": 9
     },
     {
@@ -6846,7 +6846,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều hoàn toàn không chính xác."
      ],
      "answer": 2,
-     "explanation": "Phân tích tăng cường dùng trí tuệ nhân tạo và học máy để tự động hóa khâu chuẩn bị dữ liệu và gợi ý phân tích. Truy vấn SQL vẽ biểu đồ tĩnh hay in báo cáo giấy là cách làm truyền thống.",
+     "explanation": "Phân tích tăng cường dùng trí tuệ nhân tạo và học máy để tự động hóa khâu chuẩn bị dữ liệu và gợi ý phân tích. Truy vấn SQL (Structured Query Language) vẽ biểu đồ tĩnh hay in báo cáo giấy là cách làm truyền thống.",
      "set": 10
     },
     {
@@ -6861,7 +6861,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều hoàn toàn không chính xác."
      ],
      "answer": 1,
-     "explanation": "Khoa học dữ liệu xử lý dữ liệu phi cấu trúc và hướng tới dự đoán tương lai, trong khi BI truyền thống nhìn lại dữ liệu tĩnh có cấu trúc. Chỉ cần nhớ cặp đối lập phi cấu trúc/dự đoán so với tĩnh/mô tả.",
+     "explanation": "Khoa học dữ liệu xử lý dữ liệu phi cấu trúc và hướng tới dự đoán tương lai, trong khi BI (Business Intelligence) truyền thống nhìn lại dữ liệu tĩnh có cấu trúc. Chỉ cần nhớ cặp đối lập phi cấu trúc/dự đoán so với tĩnh/mô tả.",
      "set": 10
     },
     {
@@ -6936,7 +6936,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều hoàn toàn sai và không có cơ sở."
      ],
      "answer": 2,
-     "explanation": "Đặc tính tốc độ của BI hiện đại cho phép đặt và trả lời câu hỏi theo thời gian thực trên tập dữ liệu lớn. In ấn nhanh hay truy xuất tài liệu nhỏ không phản ánh năng lực phân tích thời gian thực.",
+     "explanation": "Đặc tính tốc độ của BI (Business Intelligence) hiện đại cho phép đặt và trả lời câu hỏi theo thời gian thực trên tập dữ liệu lớn. In ấn nhanh hay truy xuất tài liệu nhỏ không phản ánh năng lực phân tích thời gian thực.",
      "set": 10
     },
     {
@@ -7011,7 +7011,7 @@ const QUIZ_DATA = {
       "Các tệp dữ liệu cảm biến IoT có dung lượng khổng lồ trên hệ thống mạng."
      ],
      "answer": 1,
-     "explanation": "BI truyền thống quản lý dữ liệu tĩnh, có cấu trúc cao, trích xuất từ một nguồn duy nhất để hỗ trợ quyết định. Hình ảnh, video, mạng xã hội hay cảm biến IoT là dữ liệu phi cấu trúc/thời gian thực ngoài phạm vi này.",
+     "explanation": "BI (Business Intelligence) truyền thống quản lý dữ liệu tĩnh, có cấu trúc cao, trích xuất từ một nguồn duy nhất để hỗ trợ quyết định. Hình ảnh, video, mạng xã hội hay cảm biến IoT (Internet of Things) là dữ liệu phi cấu trúc/thời gian thực ngoài phạm vi này.",
      "set": 10
     },
     {
@@ -7026,7 +7026,7 @@ const QUIZ_DATA = {
       "Cơ sở dữ liệu đám mây dùng để lưu trữ các tài liệu tĩnh theo dạng cấu trúc."
      ],
      "answer": 2,
-     "explanation": "Dashboard là giao diện đồ họa cung cấp cái nhìn tổng quan về các chỉ số KPI liên quan trên một màn hình. Nó là lớp hiển thị theo dõi, không phải thuật toán học máy hay kho lưu trữ đám mây.",
+     "explanation": "Dashboard là giao diện đồ họa cung cấp cái nhìn tổng quan về các chỉ số KPI (Key Performance Indicator) liên quan trên một màn hình. Nó là lớp hiển thị theo dõi, không phải thuật toán học máy hay kho lưu trữ đám mây.",
      "set": 10
     },
     {
@@ -7131,7 +7131,7 @@ const QUIZ_DATA = {
       "Kỹ thuật khai thác dữ liệu không gian hỗ trợ việc định vị và lập bản đồ số."
      ],
      "answer": 2,
-     "explanation": "Phân tích tăng cường kết hợp học máy và trí tuệ nhân tạo để tự động hóa chuẩn bị dữ liệu trong BI hiện đại. Excel vẽ biểu đồ hay khai thác không gian không đảm nhận vai trò tự động hóa này.",
+     "explanation": "Phân tích tăng cường kết hợp học máy và trí tuệ nhân tạo để tự động hóa chuẩn bị dữ liệu trong BI (Business Intelligence) hiện đại. Excel vẽ biểu đồ hay khai thác không gian không đảm nhận vai trò tự động hóa này.",
      "set": 10
     },
     {
@@ -7221,7 +7221,7 @@ const QUIZ_DATA = {
       "Cung cấp phân tích tự phục vụ tương tác trực quan, truy cập dữ liệu và ra quyết định ngay trên thiết bị di động."
      ],
      "answer": 3,
-     "explanation": "BI hiện đại vượt trội nhờ phân tích tự phục vụ tương tác trực quan, truy cập dữ liệu và ra quyết định ngay trên thiết bị di động. Ảnh chụp tĩnh quá khứ và phụ thuộc hoàn toàn vào IT là hạn chế của BI truyền thống.",
+     "explanation": "BI (Business Intelligence) hiện đại vượt trội nhờ phân tích tự phục vụ tương tác trực quan, truy cập dữ liệu và ra quyết định ngay trên thiết bị di động. Ảnh chụp tĩnh quá khứ và phụ thuộc hoàn toàn vào IT (Information Technology) là hạn chế của BI truyền thống.",
      "set": 10
     },
     {
@@ -7251,7 +7251,7 @@ const QUIZ_DATA = {
       "Tự động hóa toàn bộ quá trình đưa ra quyết định phức tạp mà không cần người dùng thao tác phân tích dữ liệu thêm."
      ],
      "answer": 0,
-     "explanation": "Data Mashups kết hợp nhanh dữ liệu nội bộ với bên ngoài mà không cần IT thực hiện trích xuất ETL nặng nề. Nhờ vậy người dùng tự ghép nguồn để phân tích hành vi linh hoạt hơn.",
+     "explanation": "Data Mashups kết hợp nhanh dữ liệu nội bộ với bên ngoài mà không cần IT (Information Technology) thực hiện trích xuất ETL (Extract, Transform, Load) nặng nề. Nhờ vậy người dùng tự ghép nguồn để phân tích hành vi linh hoạt hơn.",
      "set": 10
     },
     {
@@ -7266,7 +7266,7 @@ const QUIZ_DATA = {
       "Dạng phần mềm BI cho phép người dùng tự thực hiện các truy vấn dữ liệu và tự tạo lập báo cáo tùy chỉnh của riêng họ."
      ],
      "answer": 3,
-     "explanation": "Phân tích tự phục vụ là dạng BI cho phép người dùng tự truy vấn dữ liệu và tự tạo báo cáo tùy chỉnh của riêng họ. Nó giảm phụ thuộc vào đội CNTT thay vì bắt CNTT xuất mọi báo cáo.",
+     "explanation": "Phân tích tự phục vụ là dạng BI (Business Intelligence) cho phép người dùng tự truy vấn dữ liệu và tự tạo báo cáo tùy chỉnh của riêng họ. Nó giảm phụ thuộc vào đội CNTT (Công nghệ thông tin) thay vì bắt CNTT xuất mọi báo cáo.",
      "set": 10
     },
     {
@@ -7386,7 +7386,7 @@ const QUIZ_DATA = {
       "Đưa công nghệ ảo hóa vào thay thế hoàn toàn các cuộc họp thảo luận nhân sự trực tiếp bằng hệ thống trí tuệ nhân tạo chuyên phân tích tự động."
      ],
      "answer": 0,
-     "explanation": "Dashboard tự động thu thập dữ liệu nhiều nguồn, trích xuất thông tin quan trọng và hiển thị toàn bộ KPI trên một màn hình thời gian thực để các bộ phận cùng theo dõi, hợp tác. Dùng chung một máy vật lý hay gửi SMS hàng loạt không tạo nên hợp tác số này.",
+     "explanation": "Dashboard tự động thu thập dữ liệu nhiều nguồn, trích xuất thông tin quan trọng và hiển thị toàn bộ KPI (Key Performance Indicator) trên một màn hình thời gian thực để các bộ phận cùng theo dõi, hợp tác. Dùng chung một máy vật lý hay gửi SMS (Short Message Service) hàng loạt không tạo nên hợp tác số này.",
      "set": 10
     },
     {
@@ -7401,7 +7401,7 @@ const QUIZ_DATA = {
       "Bỏ qua các khâu xử lý trung gian và lập tức đưa trực tiếp tất cả nguồn dữ liệu thô vào trong các mô hình thuật toán học máy để phân tích tự động."
      ],
      "answer": 1,
-     "explanation": "Ở giai đoạn thu thập dữ liệu, ưu tiên đầu tiên là hiểu rõ yêu cầu kinh doanh và nắm chính xác KPI doanh nghiệp muốn tối ưu, để biết cần thu thập dữ liệu gì. Làm sạch thuộc khâu chuẩn bị, đưa thẳng dữ liệu thô vào mô hình là bỏ qua kiểm soát chất lượng.",
+     "explanation": "Ở giai đoạn thu thập dữ liệu, ưu tiên đầu tiên là hiểu rõ yêu cầu kinh doanh và nắm chính xác KPI (Key Performance Indicator) doanh nghiệp muốn tối ưu, để biết cần thu thập dữ liệu gì. Làm sạch thuộc khâu chuẩn bị, đưa thẳng dữ liệu thô vào mô hình là bỏ qua kiểm soát chất lượng.",
      "set": 10
     },
     {
@@ -7416,7 +7416,7 @@ const QUIZ_DATA = {
       "Khóa và tắt hoàn toàn mọi chức năng cho phép truy cập hệ thống báo cáo thông qua nền tảng thiết bị di động cá nhân không rõ nguồn gốc của người dùng."
      ],
      "answer": 2,
-     "explanation": "Để tự phục vụ an toàn, đáng tin cậy, BI hiện đại cần quản trị dữ liệu toàn diện tạo môi trường được kiểm soát chặt chẽ với báo cáo chính xác. Giới hạn đăng nhập, tự xóa dữ liệu cũ hay khóa thiết bị di động không thay được quản trị dữ liệu.",
+     "explanation": "Để tự phục vụ an toàn, đáng tin cậy, BI (Business Intelligence) hiện đại cần quản trị dữ liệu toàn diện tạo môi trường được kiểm soát chặt chẽ với báo cáo chính xác. Giới hạn đăng nhập, tự xóa dữ liệu cũ hay khóa thiết bị di động không thay được quản trị dữ liệu.",
      "set": 10
     },
     {
@@ -7461,7 +7461,7 @@ const QUIZ_DATA = {
       "Ứng dụng tạo mô hình và kết xuất hình ảnh"
      ],
      "answer": 1,
-     "explanation": "Đánh dấu trang xã hội cho phép lưu, dán nhãn và gắn thẻ nội dung trực tuyến bằng từ khóa để dễ tìm lại, chia sẻ. RSS khác ở chỗ đăng ký và tổng hợp nguồn cấp nội dung.",
+     "explanation": "Đánh dấu trang xã hội cho phép lưu, dán nhãn và gắn thẻ nội dung trực tuyến bằng từ khóa để dễ tìm lại, chia sẻ. RSS (Really Simple Syndication) khác ở chỗ đăng ký và tổng hợp nguồn cấp nội dung.",
      "set": 10
     },
     {
@@ -7476,7 +7476,7 @@ const QUIZ_DATA = {
       "Tất cả các mô hình trên đều hoàn toàn chính xác"
      ],
      "answer": 2,
-     "explanation": "Amazon và eBay là những nhà tiên phong bán lẻ trực tuyến hướng tới người tiêu dùng cuối, tức mô hình doanh nghiệp bán cho người tiêu dùng. Mẹo nhớ: chữ cuối C trong B2C là consumer, người tiêu dùng.",
+     "explanation": "Amazon và eBay là những nhà tiên phong bán lẻ trực tuyến hướng tới người tiêu dùng cuối, tức mô hình doanh nghiệp bán cho người tiêu dùng. Mẹo nhớ: chữ cuối C trong B2C (Business-to-Consumer) là consumer, người tiêu dùng.",
      "set": 10
     },
     {
@@ -7536,7 +7536,7 @@ const QUIZ_DATA = {
       "Đầu tư toàn bộ vào các công cụ tìm kiếm doanh nghiệp"
      ],
      "answer": 1,
-     "explanation": "Kết quả tự nhiên, không trả tiền được cải thiện bằng tối ưu hóa công cụ tìm kiếm, tức SEO. PPC và SEM gắn với quảng cáo trả phí nên không phải trọng tâm của kết quả tự nhiên.",
+     "explanation": "Kết quả tự nhiên, không trả tiền được cải thiện bằng tối ưu hóa công cụ tìm kiếm, tức SEO (Search Engine Optimization). PPC (Pay-Per-Click) và SEM (Search Engine Marketing) gắn với quảng cáo trả phí nên không phải trọng tâm của kết quả tự nhiên.",
      "set": 10
     },
     {
@@ -7603,7 +7603,7 @@ const QUIZ_DATA = {
       "Danh sách chính sách, quyền hạn và trách nhiệm người dùng"
      ],
      "answer": 3,
-     "explanation": "Điều khoản dịch vụ, TOS, là danh sách chính sách, quyền hạn, giới hạn và trách nhiệm của người dùng khi dùng nền tảng. Nó không phải hướng dẫn tính năng hay cam kết chất lượng sản phẩm.",
+     "explanation": "Điều khoản dịch vụ, TOS (Terms of Service), là danh sách chính sách, quyền hạn, giới hạn và trách nhiệm của người dùng khi dùng nền tảng. Nó không phải hướng dẫn tính năng hay cam kết chất lượng sản phẩm.",
      "set": 11
     },
     {
@@ -7663,7 +7663,7 @@ const QUIZ_DATA = {
       "Trình thu thập tự động quét trang web để tìm các liên kết URL mới"
      ],
      "answer": 3,
-     "explanation": "Trình thu thập, crawler, tự động quét các trang web và đi theo liên kết để tìm URL mới đưa về hệ thống. Lập chỉ mục và xếp hạng là các bước xử lý sau đó.",
+     "explanation": "Trình thu thập, crawler, tự động quét các trang web và đi theo liên kết để tìm URL (Uniform Resource Locator) mới đưa về hệ thống. Lập chỉ mục và xếp hạng là các bước xử lý sau đó.",
      "set": 11
     },
     {
@@ -7708,7 +7708,7 @@ const QUIZ_DATA = {
       "Hỗ trợ cập nhật các khối dữ liệu trang web mà không cần phải tải lại trang"
      ],
      "answer": 3,
-     "explanation": "AJAX và API giúp trang web cập nhật từng khối dữ liệu mà không cần tải lại toàn bộ trang, tạo trải nghiệm mượt như ứng dụng. Đây là nền tảng kỹ thuật quan trọng của Web 2.0.",
+     "explanation": "AJAX (Asynchronous JavaScript and XML) và API (Application Programming Interface) giúp trang web cập nhật từng khối dữ liệu mà không cần tải lại toàn bộ trang, tạo trải nghiệm mượt như ứng dụng. Đây là nền tảng kỹ thuật quan trọng của Web 2.0.",
      "set": 11
     },
     {
@@ -7723,7 +7723,7 @@ const QUIZ_DATA = {
       "Khung mô tả tài nguyên biểu diễn thông tin siêu dữ liệu RDF"
      ],
      "answer": 3,
-     "explanation": "Web ngữ nghĩa dùng RDF, khung mô tả tài nguyên, để biểu diễn siêu dữ liệu về tài nguyên trên Internet. HTML dùng hiển thị trang, SQL dùng truy vấn cơ sở dữ liệu truyền thống.",
+     "explanation": "Web ngữ nghĩa dùng RDF (Resource Description Framework), khung mô tả tài nguyên, để biểu diễn siêu dữ liệu về tài nguyên trên Internet. HTML (HyperText Markup Language) dùng hiển thị trang, SQL (Structured Query Language) dùng truy vấn cơ sở dữ liệu truyền thống.",
      "set": 11
     },
     {
@@ -7768,7 +7768,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều là những định nghĩa chính xác về công nghệ AJAX."
      ],
      "answer": 0,
-     "explanation": "AJAX là công nghệ đột phá tạo tiền đề cho ứng dụng Web 2.0 tương tác, cập nhật dữ liệu bất đồng bộ. Nó không phải cơ sở dữ liệu hay công cụ thiết kế đồ họa 3D.",
+     "explanation": "AJAX (Asynchronous JavaScript and XML) là công nghệ đột phá tạo tiền đề cho ứng dụng Web 2.0 tương tác, cập nhật dữ liệu bất đồng bộ. Nó không phải cơ sở dữ liệu hay công cụ thiết kế đồ họa 3D (Three-Dimensional).",
      "set": 11
     },
     {
@@ -7798,7 +7798,7 @@ const QUIZ_DATA = {
       "Không có phương án nào đúng trong số các lựa chọn đã được liệt kê ở phía trên."
      ],
      "answer": 2,
-     "explanation": "RSS cho phép người dùng đăng ký nguồn cấp và tổng hợp nội dung cập nhật từ nhiều trang web về một nơi. Nhờ vậy không phải vào từng trang để kiểm tra bài mới.",
+     "explanation": "RSS (Really Simple Syndication) cho phép người dùng đăng ký nguồn cấp và tổng hợp nội dung cập nhật từ nhiều trang web về một nơi. Nhờ vậy không phải vào từng trang để kiểm tra bài mới.",
      "set": 11
     },
     {
@@ -7843,7 +7843,7 @@ const QUIZ_DATA = {
       "Là công cụ phân tích từ khóa được sử dụng rộng rãi trong tiếp thị tìm kiếm trên nền tảng Web."
      ],
      "answer": 1,
-     "explanation": "TOS là danh sách chính sách, giới hạn trách nhiệm và quyền lợi của người dùng khi sử dụng dịch vụ trực tuyến. Đây là văn bản quy định điều kiện dùng nền tảng, không phải công cụ kỹ thuật.",
+     "explanation": "TOS (Terms of Service) là danh sách chính sách, giới hạn trách nhiệm và quyền lợi của người dùng khi sử dụng dịch vụ trực tuyến. Đây là văn bản quy định điều kiện dùng nền tảng, không phải công cụ kỹ thuật.",
      "set": 11
     },
     {
@@ -7903,7 +7903,7 @@ const QUIZ_DATA = {
       "Là việc tạo ra các chiến dịch tiếp thị nội dung thông qua công cụ viết blog của doanh nghiệp."
      ],
      "answer": 1,
-     "explanation": "SEO là thiết kế, tối ưu trang web để cải thiện thứ hạng tự nhiên trên trang kết quả tìm kiếm. Mua quảng cáo PPC để đứng đầu là quảng cáo trả phí, không phải SEO.",
+     "explanation": "SEO (Search Engine Optimization) là thiết kế, tối ưu trang web để cải thiện thứ hạng tự nhiên trên trang kết quả tìm kiếm. Mua quảng cáo PPC (Pay-Per-Click) để đứng đầu là quảng cáo trả phí, không phải SEO.",
      "set": 11
     },
     {
@@ -8083,7 +8083,7 @@ const QUIZ_DATA = {
       "Việc lập ngân sách cho chiến dịch rất khó khăn do công cụ tìm kiếm sử dụng hệ thống đấu giá từ khóa động."
      ],
      "answer": 3,
-     "explanation": "Quảng cáo PPC dùng hệ thống đấu giá từ khóa động nên chi phí mỗi lần nhấp biến động, khiến lập ngân sách chiến dịch SEM rất khó khăn. Giá không cố định mà phụ thuộc cạnh tranh đấu giá.",
+     "explanation": "Quảng cáo PPC (Pay-Per-Click) dùng hệ thống đấu giá từ khóa động nên chi phí mỗi lần nhấp biến động, khiến lập ngân sách chiến dịch SEM (Search Engine Marketing) rất khó khăn. Giá không cố định mà phụ thuộc cạnh tranh đấu giá.",
      "set": 11
     },
     {
@@ -8173,7 +8173,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều là những giải thích hoàn toàn chính xác về tầm quan trọng cốt lõi của chiến lược Mobile SEO."
      ],
      "answer": 2,
-     "explanation": "Thiết bị di động chiếm lưu lượng truy cập lớn nhất nên trang web và kết quả tìm kiếm phải hiển thị chính xác, thân thiện trên di động. Đó là lý do Mobile SEO đóng vai trò tối quan trọng.",
+     "explanation": "Thiết bị di động chiếm lưu lượng truy cập lớn nhất nên trang web và kết quả tìm kiếm phải hiển thị chính xác, thân thiện trên di động. Đó là lý do Mobile SEO (Search Engine Optimization) đóng vai trò tối quan trọng.",
      "set": 11
     },
     {
@@ -8203,7 +8203,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều mô tả đúng về loại hình giao dịch của P2P"
      ],
      "answer": 1,
-     "explanation": "P2P là giao dịch trực tiếp giữa hai cá nhân người dùng với nhau. Mẹo nhớ: peer nghĩa là ngang hàng, tức cá nhân với cá nhân, không phải doanh nghiệp với người tiêu dùng.",
+     "explanation": "P2P (Peer-to-Peer) là giao dịch trực tiếp giữa hai cá nhân người dùng với nhau. Mẹo nhớ: peer nghĩa là ngang hàng, tức cá nhân với cá nhân, không phải doanh nghiệp với người tiêu dùng.",
      "set": 11
     },
     {
@@ -8308,7 +8308,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án trên đều không phải là tính năng của ngân hàng di động"
      ],
      "answer": 2,
-     "explanation": "Ngân hàng di động cho phép dùng thiết bị cầm tay để thực hiện giao dịch và hoạt động ngân hàng. Nó không giới hạn ở ATM hay nhân viên mang máy POS tới nơi.",
+     "explanation": "Ngân hàng di động cho phép dùng thiết bị cầm tay để thực hiện giao dịch và hoạt động ngân hàng. Nó không giới hạn ở ATM (Automated Teller Machine) hay nhân viên mang máy POS (Point of Sale) tới nơi.",
      "set": 11
     },
     {
@@ -8360,7 +8360,7 @@ const QUIZ_DATA = {
       "Thông tin sản phẩm từ nhiều bên thứ ba được cung cấp qua một nhà điều hành"
      ],
      "answer": 3,
-     "explanation": "Thương mại điện tử trên thị trường B2B cung cấp thông tin sản phẩm từ nhiều bên thứ ba qua một nhà điều hành. Khác với một công ty tự bán trên trang web riêng của mình.",
+     "explanation": "Thương mại điện tử trên thị trường B2B (Business-to-Business) cung cấp thông tin sản phẩm từ nhiều bên thứ ba qua một nhà điều hành. Khác với một công ty tự bán trên trang web riêng của mình.",
      "set": 12
     },
     {
@@ -8375,7 +8375,7 @@ const QUIZ_DATA = {
       "Yêu cầu các nhà cung cấp gửi tài liệu báo giá cho hàng hóa, dịch vụ cần mua sắm"
      ],
      "answer": 3,
-     "explanation": "RFQ là yêu cầu báo giá, tức yêu cầu nhà cung cấp gửi tài liệu báo giá cho hàng hóa, dịch vụ cần mua. Mẹo nhớ: quotation nghĩa là báo giá.",
+     "explanation": "RFQ (Request for Quotation) là yêu cầu báo giá, tức yêu cầu nhà cung cấp gửi tài liệu báo giá cho hàng hóa, dịch vụ cần mua. Mẹo nhớ: quotation nghĩa là báo giá.",
      "set": 12
     },
     {
@@ -8435,7 +8435,7 @@ const QUIZ_DATA = {
       "Doanh số B2B không thể đo lường được do tính bảo mật của các hệ thống giao dịch"
      ],
      "answer": 0,
-     "explanation": "Thương mại điện tử B2B chiếm tỷ trọng rất lớn, khoảng 85% tổng khối lượng đô la thương mại điện tử. Doanh số giữa các doanh nghiệp lớn hơn nhiều so với bán lẻ cho cá nhân.",
+     "explanation": "Thương mại điện tử B2B (Business-to-Business) chiếm tỷ trọng rất lớn, khoảng 85% tổng khối lượng đô la thương mại điện tử. Doanh số giữa các doanh nghiệp lớn hơn nhiều so với bán lẻ cho cá nhân.",
      "set": 12
     },
     {
@@ -8465,7 +8465,7 @@ const QUIZ_DATA = {
       "Tổ chức tự bán sản phẩm, dịch vụ của họ cho tổ chức khác trên trang web riêng của họ"
      ],
      "answer": 3,
-     "explanation": "Thương mại điện tử trực tiếp trong B2B là tổ chức tự bán sản phẩm, dịch vụ cho tổ chức khác trên trang web riêng. Không qua nền tảng trung gian của bên thứ ba.",
+     "explanation": "Thương mại điện tử trực tiếp trong B2B (Business-to-Business) là tổ chức tự bán sản phẩm, dịch vụ cho tổ chức khác trên trang web riêng. Không qua nền tảng trung gian của bên thứ ba.",
      "set": 12
     },
     {
@@ -8585,7 +8585,7 @@ const QUIZ_DATA = {
       "Một cá nhân bán hàng hóa đã qua sử dụng cho một doanh nghiệp lớn"
      ],
      "answer": 1,
-     "explanation": "B2C là doanh nghiệp bán lẻ trực tuyến bán hàng hóa cho người dùng cuối. Mẹo nhớ: C là consumer, tức người tiêu dùng cuối cùng.",
+     "explanation": "B2C (Business-to-Consumer) là doanh nghiệp bán lẻ trực tuyến bán hàng hóa cho người dùng cuối. Mẹo nhớ: C là consumer, tức người tiêu dùng cuối cùng.",
      "set": 12
     },
     {
@@ -8600,7 +8600,7 @@ const QUIZ_DATA = {
       "Ngăn chặn khách hàng lạm dụng các mã giảm giá được cung cấp"
      ],
      "answer": 0,
-     "explanation": "AI trong thương mại điện tử phân tích dữ liệu lớn và hướng dẫn ra quyết định chiến lược. AI hỗ trợ con người chứ không loại bỏ hoàn toàn con người khỏi bán hàng.",
+     "explanation": "AI (Artificial Intelligence) trong thương mại điện tử phân tích dữ liệu lớn và hướng dẫn ra quyết định chiến lược. AI hỗ trợ con người chứ không loại bỏ hoàn toàn con người khỏi bán hàng.",
      "set": 12
     },
     {
@@ -8615,7 +8615,7 @@ const QUIZ_DATA = {
       "Giữa một cá nhân tiêu dùng thông thường và một cơ quan nhà nước"
      ],
      "answer": 0,
-     "explanation": "B2B gồm giao dịch giữa các tổ chức, đại lý, nhà phân phối và đối tác thương mại. Cả hai phía đều là doanh nghiệp hoặc tổ chức.",
+     "explanation": "B2B (Business-to-Business) gồm giao dịch giữa các tổ chức, đại lý, nhà phân phối và đối tác thương mại. Cả hai phía đều là doanh nghiệp hoặc tổ chức.",
      "set": 12
     },
     {
@@ -8675,7 +8675,7 @@ const QUIZ_DATA = {
       "Xóa toàn bộ dữ liệu lịch sử lướt web trên điện thoại của khách"
      ],
      "answer": 1,
-     "explanation": "Mã QR trong tiếp thị di động thay thế việc nhập địa chỉ URL dài, chỉ cần quét là tới trang đích. Mẹo nhớ: quét thay gõ.",
+     "explanation": "Mã QR (Quick Response) trong tiếp thị di động thay thế việc nhập địa chỉ URL (Uniform Resource Locator) dài, chỉ cần quét là tới trang đích. Mẹo nhớ: quét thay gõ.",
      "set": 12
     },
     {
@@ -8690,7 +8690,7 @@ const QUIZ_DATA = {
       "Dùng email gian lận lừa người nhận tiết lộ thông tin quan trọng"
      ],
      "answer": 3,
-     "explanation": "Phishing dùng email gian lận lừa người nhận tiết lộ thông tin quan trọng. Nếu qua tin nhắn SMS thì gọi là smishing, qua thoại là vishing.",
+     "explanation": "Phishing dùng email gian lận lừa người nhận tiết lộ thông tin quan trọng. Nếu qua tin nhắn SMS (Short Message Service) thì gọi là smishing, qua thoại là vishing.",
      "set": 12
     },
     {
@@ -8705,7 +8705,7 @@ const QUIZ_DATA = {
       "Sao chép toàn bộ dữ liệu từ thẻ nhớ của điện thoại nạn nhân"
      ],
      "answer": 1,
-     "explanation": "Smishing khác phishing ở chỗ liên lạc gian lận được gửi dưới dạng tin nhắn SMS. Mẹo nhớ: chữ S đầu gợi tới SMS.",
+     "explanation": "Smishing khác phishing ở chỗ liên lạc gian lận được gửi dưới dạng tin nhắn SMS (Short Message Service). Mẹo nhớ: chữ S đầu gợi tới SMS.",
      "set": 12
     },
     {
@@ -8720,7 +8720,7 @@ const QUIZ_DATA = {
       "Tất cả các môi trường trên đều không được hệ thống EDI dùng"
      ],
      "answer": 0,
-     "explanation": "Hệ thống trao đổi dữ liệu điện tử EDI dùng mạng Internet làm phương pháp chính để truyền tải tài liệu. Đây là môi trường truyền dữ liệu giữa các hệ thống doanh nghiệp.",
+     "explanation": "Hệ thống trao đổi dữ liệu điện tử EDI (Electronic Data Interchange) dùng mạng Internet làm phương pháp chính để truyền tải tài liệu. Đây là môi trường truyền dữ liệu giữa các hệ thống doanh nghiệp.",
      "set": 12
     },
     {
@@ -8750,7 +8750,7 @@ const QUIZ_DATA = {
       "Chỉ bán hàng hóa thông qua các cửa hàng bán lẻ truyền thống"
      ],
      "answer": 0,
-     "explanation": "D2C vận chuyển sản phẩm trực tiếp đến tay người tiêu dùng cuối cùng, bỏ qua bán buôn và phân phối trung gian. Mẹo nhớ: direct nghĩa là trực tiếp tới người tiêu dùng.",
+     "explanation": "D2C (Direct-to-Consumer) vận chuyển sản phẩm trực tiếp đến tay người tiêu dùng cuối cùng, bỏ qua bán buôn và phân phối trung gian. Mẹo nhớ: direct nghĩa là trực tiếp tới người tiêu dùng.",
      "set": 12
     },
     {
@@ -8870,7 +8870,7 @@ const QUIZ_DATA = {
       "Là một phương pháp điện tử để xác định, đánh giá và lựa chọn nhà cung cấp"
      ],
      "answer": 3,
-     "explanation": "Xử lý RFQ là phương pháp điện tử để xác định, đánh giá và lựa chọn nhà cung cấp trong tìm nguồn cung. Báo giá thu về là căn cứ để so sánh và chọn đối tác.",
+     "explanation": "Xử lý RFQ (Request for Quotation) là phương pháp điện tử để xác định, đánh giá và lựa chọn nhà cung cấp trong tìm nguồn cung. Báo giá thu về là căn cứ để so sánh và chọn đối tác.",
      "set": 12
     },
     {
@@ -8885,7 +8885,7 @@ const QUIZ_DATA = {
       "Tất cả các hoạt động trên đều là những ứng dụng chính yếu của AI trong bán lẻ"
      ],
      "answer": 1,
-     "explanation": "AI tối ưu chuỗi cung ứng bằng cách giảm chi phí quản lý tồn kho, logistics và nâng cao hiệu quả vận hành. Dự báo tốt hơn giúp giảm hàng thừa và chuyến hàng lãng phí.",
+     "explanation": "AI (Artificial Intelligence) tối ưu chuỗi cung ứng bằng cách giảm chi phí quản lý tồn kho, logistics và nâng cao hiệu quả vận hành. Dự báo tốt hơn giúp giảm hàng thừa và chuyến hàng lãng phí.",
      "set": 12
     },
     {
@@ -9035,7 +9035,7 @@ const QUIZ_DATA = {
       "Chỉ dùng để mở cửa hàng"
      ],
      "answer": 0,
-     "explanation": "Mã QR trong Amazon Go xác thực tài khoản khách hàng và liên kết với phương thức thanh toán. Vì gắn với tài khoản và tiền nên nó liên quan trực tiếp tới an toàn thông tin.",
+     "explanation": "Mã QR (Quick Response) trong Amazon Go xác thực tài khoản khách hàng và liên kết với phương thức thanh toán. Vì gắn với tài khoản và tiền nên nó liên quan trực tiếp tới an toàn thông tin.",
      "set": 12
     },
     {
@@ -9147,7 +9147,7 @@ const QUIZ_DATA = {
       "Tăng nguy cơ hack dữ liệu do tốc độ cao"
      ],
      "answer": 3,
-     "explanation": "Mạng 5G tăng kết nối và tốc độ, đồng thời mở rộng bề mặt tấn công nên nguy cơ hack dữ liệu tăng theo. Nhiều thiết bị kết nối hơn đồng nghĩa nhiều điểm xâm nhập hơn.",
+     "explanation": "Mạng 5G (Fifth Generation) tăng kết nối và tốc độ, đồng thời mở rộng bề mặt tấn công nên nguy cơ hack dữ liệu tăng theo. Nhiều thiết bị kết nối hơn đồng nghĩa nhiều điểm xâm nhập hơn.",
      "set": 13
     },
     {
@@ -9267,7 +9267,7 @@ const QUIZ_DATA = {
       "Không cần app"
      ],
      "answer": 0,
-     "explanation": "Mã QR có rủi ro khi hacker dùng mã quét giả mạo để truy cập tài khoản khách hàng. Mã giả mạo đánh lừa người quét tới nơi không an toàn.",
+     "explanation": "Mã QR (Quick Response) có rủi ro khi hacker dùng mã quét giả mạo để truy cập tài khoản khách hàng. Mã giả mạo đánh lừa người quét tới nơi không an toàn.",
      "set": 13
     },
     {
@@ -9312,7 +9312,7 @@ const QUIZ_DATA = {
       "Không dùng AI"
      ],
      "answer": 1,
-     "explanation": "5G có thể hỗ trợ robot trong cửa hàng, giảm lãng phí lao động thủ công và vận hành kém hiệu quả. Kết nối nhanh, độ trễ thấp giúp robot phối hợp tốt hơn.",
+     "explanation": "5G (Fifth Generation) có thể hỗ trợ robot trong cửa hàng, giảm lãng phí lao động thủ công và vận hành kém hiệu quả. Kết nối nhanh, độ trễ thấp giúp robot phối hợp tốt hơn.",
      "set": 13
     },
     {
@@ -9492,7 +9492,7 @@ const QUIZ_DATA = {
       "Vì làm web di động rẻ hơn."
      ],
      "answer": 1,
-     "explanation": "Google sử dụng lập chỉ mục ưu tiên di động, lấy phiên bản di động của trang web để xếp hạng tìm kiếm. Vì vậy tối ưu cho di động là bắt buộc với SEO hiện nay.",
+     "explanation": "Google sử dụng lập chỉ mục ưu tiên di động, lấy phiên bản di động của trang web để xếp hạng tìm kiếm. Vì vậy tối ưu cho di động là bắt buộc với SEO (Search Engine Optimization) hiện nay.",
      "set": 13
     },
     {
@@ -9567,7 +9567,7 @@ const QUIZ_DATA = {
       "Tốc độ truyền tải chậm."
      ],
      "answer": 1,
-     "explanation": "Rào cản NFC là vấn đề con gà và quả trứng: người bán chờ người dùng có thiết bị, người dùng chờ cửa hàng chấp nhận thanh toán. Hai phía chờ nhau nên adoption chậm.",
+     "explanation": "Rào cản NFC (Near Field Communication) là vấn đề con gà và quả trứng: người bán chờ người dùng có thiết bị, người dùng chờ cửa hàng chấp nhận thanh toán. Hai phía chờ nhau nên adoption chậm.",
      "set": 13
     },
     {
@@ -9627,7 +9627,7 @@ const QUIZ_DATA = {
       "Chỉ dùng được ở Mỹ."
      ],
      "answer": 2,
-     "explanation": "Apple Pay thúc đẩy chấp nhận rộng rãi công nghệ NFC nhờ lượng người dùng iPhone lớn và trải nghiệm dễ sử dụng. Hệ sinh thái sẵn có giúp thanh toán chạm lan nhanh.",
+     "explanation": "Apple Pay thúc đẩy chấp nhận rộng rãi công nghệ NFC (Near Field Communication) nhờ lượng người dùng iPhone lớn và trải nghiệm dễ sử dụng. Hệ sinh thái sẵn có giúp thanh toán chạm lan nhanh.",
      "set": 13
     },
     {
@@ -9642,7 +9642,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được nêu trên đều hoàn toàn sai."
      ],
      "answer": 0,
-     "explanation": "Tự động hóa thay thế nhiều công việc lặp lại nên mất việc làm là một trong ba quan ngại đạo đức cấp bách nhất của AI đối với xã hội. Mẹo: quan ngại xã hội gắn với việc làm, thiên vị và quyền riêng tư.",
+     "explanation": "Tự động hóa thay thế nhiều công việc lặp lại nên mất việc làm là một trong ba quan ngại đạo đức cấp bách nhất của AI (Artificial Intelligence) đối với xã hội. Mẹo: quan ngại xã hội gắn với việc làm, thiên vị và quyền riêng tư.",
      "set": 13
     },
     {
@@ -9672,7 +9672,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được nêu trên đều hoàn toàn sai lệch."
      ],
      "answer": 1,
-     "explanation": "Chính phủ dùng AI giám sát hàng loạt cuộc gọi và email chạm trực tiếp quyền công dân và quyền riêng tư. Mẹo: giám sát diện rộng là dấu hiệu của vấn đề quyền công dân.",
+     "explanation": "Chính phủ dùng AI (Artificial Intelligence) giám sát hàng loạt cuộc gọi và email chạm trực tiếp quyền công dân và quyền riêng tư. Mẹo: giám sát diện rộng là dấu hiệu của vấn đề quyền công dân.",
      "set": 13
     },
     {
@@ -9792,7 +9792,7 @@ const QUIZ_DATA = {
       "Giảm thiểu các thao tác phân tích dữ liệu chuyên sâu thủ công."
      ],
      "answer": 2,
-     "explanation": "AI y tế giảm việc thường quy và phân tích thủ công để bác sĩ tập trung chăm sóc bệnh nhân, nên cả ba lợi ích nêu ra đều đúng. Mẹo: khi mọi lợi ích đều hợp lý, chọn phương án gộp.",
+     "explanation": "AI (Artificial Intelligence) y tế giảm việc thường quy và phân tích thủ công để bác sĩ tập trung chăm sóc bệnh nhân, nên cả ba lợi ích nêu ra đều đúng. Mẹo: khi mọi lợi ích đều hợp lý, chọn phương án gộp.",
      "set": 13
     },
     {
@@ -9807,7 +9807,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được nêu trên đều hoàn toàn sai lệch."
      ],
      "answer": 2,
-     "explanation": "AI kiểm tra đơn thuốc và đánh dấu tương tác thuốc có hại giúp ngăn sai sót kê đơn trước khi gây hại cho bệnh nhân. Đây là ứng dụng an toàn thuốc điển hình.",
+     "explanation": "AI (Artificial Intelligence) kiểm tra đơn thuốc và đánh dấu tương tác thuốc có hại giúp ngăn sai sót kê đơn trước khi gây hại cho bệnh nhân. Đây là ứng dụng an toàn thuốc điển hình.",
      "set": 13
     },
     {
@@ -9822,7 +9822,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được nêu trên đều không chính xác."
      ],
      "answer": 0,
-     "explanation": "Y học từ xa dùng AI mở rộng khả năng điều trị và chăm sóc bệnh nhân ở xa cơ sở y tế. Lợi thế cốt lõi là mở rộng tiếp cận, không phải hạn chế tiếp xúc hay tăng chi phí.",
+     "explanation": "Y học từ xa dùng AI (Artificial Intelligence) mở rộng khả năng điều trị và chăm sóc bệnh nhân ở xa cơ sở y tế. Lợi thế cốt lõi là mở rộng tiếp cận, không phải hạn chế tiếp xúc hay tăng chi phí.",
      "set": 13
     },
     {
@@ -9837,7 +9837,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được nêu trên đều hoàn toàn sai lệch."
      ],
      "answer": 0,
-     "explanation": "Phạm vi dữ liệu không đầy đủ hoặc chất lượng dữ liệu kém làm dự đoán của AI sai lệch trực tiếp. Mẹo: dữ liệu là đầu vào quyết định chất lượng dự đoán.",
+     "explanation": "Phạm vi dữ liệu không đầy đủ hoặc chất lượng dữ liệu kém làm dự đoán của AI (Artificial Intelligence) sai lệch trực tiếp. Mẹo: dữ liệu là đầu vào quyết định chất lượng dự đoán.",
      "set": 13
     }
    ]
@@ -10039,7 +10039,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được nêu trên đều không chính xác."
      ],
      "answer": 1,
-     "explanation": "AI phân tích ảnh X-quang hỗ trợ phát hiện bệnh lý nhanh và chính xác hơn cho bác sĩ chẩn đoán. Mẹo: AI hỗ trợ chẩn đoán hình ảnh, không thay thế hoàn toàn bác sĩ.",
+     "explanation": "AI (Artificial Intelligence) phân tích ảnh X-quang hỗ trợ phát hiện bệnh lý nhanh và chính xác hơn cho bác sĩ chẩn đoán. Mẹo: AI hỗ trợ chẩn đoán hình ảnh, không thay thế hoàn toàn bác sĩ.",
      "set": 14
     },
     {
@@ -10054,7 +10054,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được nêu đều hoàn toàn sai lệch."
      ],
      "answer": 0,
-     "explanation": "Ở giai đoạn nhận thức, tổ chức dễ bị thổi phồng quá mức về khả năng thực sự của AI do mới nghe và thảo luận. Rủi ro là kỳ vọng quá đà khi chưa có chiến lược hệ thống.",
+     "explanation": "Ở giai đoạn nhận thức, tổ chức dễ bị thổi phồng quá mức về khả năng thực sự của AI (Artificial Intelligence) do mới nghe và thảo luận. Rủi ro là kỳ vọng quá đà khi chưa có chiến lược hệ thống.",
      "set": 14
     },
     {
@@ -10069,7 +10069,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được nêu trên đều không chính xác."
      ],
      "answer": 0,
-     "explanation": "Giao tiếp bằng ngôn ngữ tự nhiên cần minh bạch để hệ thống không giả mạo con người nhằm lừa đảo người dùng. Mẹo: đạo đức hội thoại AI là không mạo danh người thật.",
+     "explanation": "Giao tiếp bằng ngôn ngữ tự nhiên cần minh bạch để hệ thống không giả mạo con người nhằm lừa đảo người dùng. Mẹo: đạo đức hội thoại AI (Artificial Intelligence) là không mạo danh người thật.",
      "set": 14
     },
     {
@@ -10084,7 +10084,7 @@ const QUIZ_DATA = {
       "Tự động hóa hoàn toàn mọi công việc chân tay trong nhà máy."
      ],
      "answer": 1,
-     "explanation": "Không phương án mô tả nào đúng định nghĩa AI, vì AI là hệ thống thực hiện nhiệm vụ đòi hỏi trí tuệ con người chứ không thay thế toàn bộ tư duy, tình cảm hay mọi lao động chân tay. Vì vậy nhận định phủ định cả ba mô tả còn lại mới đúng.",
+     "explanation": "Không phương án mô tả nào đúng định nghĩa AI (Artificial Intelligence), vì AI là hệ thống thực hiện nhiệm vụ đòi hỏi trí tuệ con người chứ không thay thế toàn bộ tư duy, tình cảm hay mọi lao động chân tay. Vì vậy nhận định phủ định cả ba mô tả còn lại mới đúng.",
      "set": 14
     },
     {
@@ -10099,7 +10099,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được nêu trên đều sai lệch."
      ],
      "answer": 2,
-     "explanation": "Theo Oxford, AI thực hiện các nhiệm vụ đòi hỏi trí thông minh của con người, ví dụ nhận thức thị giác. Mẹo: định nghĩa nhấn mạnh trí tuệ, không phải sức mạnh thể chất.",
+     "explanation": "Theo Oxford, AI (Artificial Intelligence) thực hiện các nhiệm vụ đòi hỏi trí thông minh của con người, ví dụ nhận thức thị giác. Mẹo: định nghĩa nhấn mạnh trí tuệ, không phải sức mạnh thể chất.",
      "set": 14
     },
     {
@@ -10144,7 +10144,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được nêu trên đều hoàn toàn sai lệch."
      ],
      "answer": 2,
-     "explanation": "Robot tích hợp AI học và giải quyết vấn đề giúp nâng hiệu suất tự động hóa và giảm lỗi do con người. Lợi ích là hiệu quả và độ chính xác, không phải thống trị thế giới.",
+     "explanation": "Robot tích hợp AI (Artificial Intelligence) học và giải quyết vấn đề giúp nâng hiệu suất tự động hóa và giảm lỗi do con người. Lợi ích là hiệu quả và độ chính xác, không phải thống trị thế giới.",
      "set": 14
     },
     {
@@ -10159,7 +10159,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được nêu trên đều không chính xác."
      ],
      "answer": 2,
-     "explanation": "Tìm kiếm video nâng cao bằng AI giúp thực thi pháp luật phát hiện và ngăn chặn hành vi phạm tội hiệu quả hơn. Mẹo: video thông minh phục vụ phát hiện tội phạm.",
+     "explanation": "Tìm kiếm video nâng cao bằng AI (Artificial Intelligence) giúp thực thi pháp luật phát hiện và ngăn chặn hành vi phạm tội hiệu quả hơn. Mẹo: video thông minh phục vụ phát hiện tội phạm.",
      "set": 14
     },
     {
@@ -10189,7 +10189,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được nêu trên đều không đúng."
      ],
      "answer": 2,
-     "explanation": "Hồ sơ bệnh án điện tử được AI hỗ trợ giúp tìm kiếm tối ưu và giảm hồ sơ giấy tờ. Giá trị cốt lõi là tra cứu nhanh và số hóa hồ sơ.",
+     "explanation": "Hồ sơ bệnh án điện tử được AI (Artificial Intelligence) hỗ trợ giúp tìm kiếm tối ưu và giảm hồ sơ giấy tờ. Giá trị cốt lõi là tra cứu nhanh và số hóa hồ sơ.",
      "set": 14
     },
     {
@@ -10219,7 +10219,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được nêu trên đều không chính xác."
      ],
      "answer": 0,
-     "explanation": "Siêu trí tuệ nhân tạo là hệ thống tương lai có khả năng vượt trội hơn trí tuệ con người. Phân biệt với AI hẹp đang dùng hiện nay và AI tổng quát ngang con người.",
+     "explanation": "Siêu trí tuệ nhân tạo là hệ thống tương lai có khả năng vượt trội hơn trí tuệ con người. Phân biệt với AI (Artificial Intelligence) hẹp đang dùng hiện nay và AI tổng quát ngang con người.",
      "set": 14
     },
     {
@@ -10279,7 +10279,7 @@ const QUIZ_DATA = {
       "Thu thập dữ liệu lớn từ người dùng"
      ],
      "answer": 3,
-     "explanation": "AI cần dữ liệu lớn từ người dùng để thực hiện nhiệm vụ trí tuệ, và việc thu thập đó gây lo ngại quyền riêng tư. Mẹo: dữ liệu lớn đi kèm rủi ro riêng tư.",
+     "explanation": "AI (Artificial Intelligence) cần dữ liệu lớn từ người dùng để thực hiện nhiệm vụ trí tuệ, và việc thu thập đó gây lo ngại quyền riêng tư. Mẹo: dữ liệu lớn đi kèm rủi ro riêng tư.",
      "set": 14
     },
     {
@@ -10309,7 +10309,7 @@ const QUIZ_DATA = {
       "Chỉ siêu trí tuệ"
      ],
      "answer": 0,
-     "explanation": "AI hẹp tối ưu từng quy trình cụ thể nên giúp giảm lãng phí năng lượng và hỗ trợ bền vững doanh nghiệp. Mẹo: AI hiện tại hẹp nhưng tối ưu tốt việc chuyên biệt.",
+     "explanation": "AI (Artificial Intelligence) hẹp tối ưu từng quy trình cụ thể nên giúp giảm lãng phí năng lượng và hỗ trợ bền vững doanh nghiệp. Mẹo: AI hiện tại hẹp nhưng tối ưu tốt việc chuyên biệt.",
      "set": 14
     },
     {
@@ -10354,7 +10354,7 @@ const QUIZ_DATA = {
       "Chỉ lợi nhuận"
      ],
      "answer": 0,
-     "explanation": "Robot kết hợp AI thay thế một số việc làm nên doanh nghiệp phải đào tạo lại lao động cho vai trò mới. Đây là vấn đề đạo đức xã hội về chuyển dịch việc làm.",
+     "explanation": "Robot kết hợp AI (Artificial Intelligence) thay thế một số việc làm nên doanh nghiệp phải đào tạo lại lao động cho vai trò mới. Đây là vấn đề đạo đức xã hội về chuyển dịch việc làm.",
      "set": 14
     },
     {
@@ -10384,7 +10384,7 @@ const QUIZ_DATA = {
       "Tăng phụ thuộc AI, gây stress tâm lý"
      ],
      "answer": 3,
-     "explanation": "AI tổng quát trong tương lai có thể làm tăng phụ thuộc vào AI và gây stress tâm lý, ảnh hưởng sức khỏe số. Rủi ro là phụ thuộc quá mức.",
+     "explanation": "AI (Artificial Intelligence) tổng quát trong tương lai có thể làm tăng phụ thuộc vào AI và gây stress tâm lý, ảnh hưởng sức khỏe số. Rủi ro là phụ thuộc quá mức.",
      "set": 14
     },
     {
@@ -10399,7 +10399,7 @@ const QUIZ_DATA = {
       "Chỉ lịch sử"
      ],
      "answer": 1,
-     "explanation": "Cách mạng công nghiệp lần thứ tư dùng AI và robot tối ưu hóa sản xuất, qua đó giảm khí thải và thúc đẩy bền vững. Mẹo: tối ưu sản xuất gắn với giảm phát thải.",
+     "explanation": "Cách mạng công nghiệp lần thứ tư dùng AI (Artificial Intelligence) và robot tối ưu hóa sản xuất, qua đó giảm khí thải và thúc đẩy bền vững. Mẹo: tối ưu sản xuất gắn với giảm phát thải.",
      "set": 14
     },
     {
@@ -10414,7 +10414,7 @@ const QUIZ_DATA = {
       "Chỉ AML"
      ],
      "answer": 1,
-     "explanation": "AI phát hiện gian lận tín dụng giúp bảo vệ hệ thống ngân hàng khỏi hacker và hành vi tấn công. Liên hệ an toàn thông tin nằm ở phòng chống xâm nhập và gian lận.",
+     "explanation": "AI (Artificial Intelligence) phát hiện gian lận tín dụng giúp bảo vệ hệ thống ngân hàng khỏi hacker và hành vi tấn công. Liên hệ an toàn thông tin nằm ở phòng chống xâm nhập và gian lận.",
      "set": 14
     },
     {
@@ -10429,7 +10429,7 @@ const QUIZ_DATA = {
       "Chỉ ANI"
      ],
      "answer": 2,
-     "explanation": "Siêu trí tuệ vượt trội con người nên lo ngại đạo đức là kiểm soát AI để tránh lạm dụng và mất kiểm soát. Mẹo: càng mạnh càng cần cơ chế kiểm soát.",
+     "explanation": "Siêu trí tuệ vượt trội con người nên lo ngại đạo đức là kiểm soát AI (Artificial Intelligence) để tránh lạm dụng và mất kiểm soát. Mẹo: càng mạnh càng cần cơ chế kiểm soát.",
      "set": 14
     },
     {
@@ -10504,7 +10504,7 @@ const QUIZ_DATA = {
       "Chỉ trò chuyện"
      ],
      "answer": 1,
-     "explanation": "Trợ lý AI làm tăng thời gian sử dụng thiết bị, dễ dẫn tới mệt mỏi kỹ thuật số và ảnh hưởng sức khỏe số. Mẹo: dùng thiết bị nhiều gây mệt mỏi số.",
+     "explanation": "Trợ lý AI (Artificial Intelligence) làm tăng thời gian sử dụng thiết bị, dễ dẫn tới mệt mỏi kỹ thuật số và ảnh hưởng sức khỏe số. Mẹo: dùng thiết bị nhiều gây mệt mỏi số.",
      "set": 14
     },
     {
@@ -10519,7 +10519,7 @@ const QUIZ_DATA = {
       "Chỉ lợi nhuận"
      ],
      "answer": 2,
-     "explanation": "Giảm dịch chuyển việc làm bằng cách đào tạo lại nhân viên cho vai trò mới trong chuyển đổi số là yêu cầu đạo đức của AI và xã hội. Giải pháp là tái đào tạo, không phải bỏ mặc lao động.",
+     "explanation": "Giảm dịch chuyển việc làm bằng cách đào tạo lại nhân viên cho vai trò mới trong chuyển đổi số là yêu cầu đạo đức của AI (Artificial Intelligence) và xã hội. Giải pháp là tái đào tạo, không phải bỏ mặc lao động.",
      "set": 14
     },
     {
@@ -10594,7 +10594,7 @@ const QUIZ_DATA = {
       "Chỉ tốc độ"
      ],
      "answer": 1,
-     "explanation": "AI trong ngân hàng phải giải thích được để tránh hiệu ứng hộp đen và đảm bảo trách nhiệm với quyết định. Mẹo: giải thích được đối lập hộp đen.",
+     "explanation": "AI (Artificial Intelligence) trong ngân hàng phải giải thích được để tránh hiệu ứng hộp đen và đảm bảo trách nhiệm với quyết định. Mẹo: giải thích được đối lập hộp đen.",
      "set": 14
     }
    ]
@@ -10616,7 +10616,7 @@ const QUIZ_DATA = {
       "Chỉ thủ công"
      ],
      "answer": 1,
-     "explanation": "AI tối ưu chuỗi cung ứng giúp giảm lãng phí và cải thiện bền vững trong doanh nghiệp sản xuất. Lợi ích nằm ở dự báo và phân bổ nguồn lực hợp lý.",
+     "explanation": "AI (Artificial Intelligence) tối ưu chuỗi cung ứng giúp giảm lãng phí và cải thiện bền vững trong doanh nghiệp sản xuất. Lợi ích nằm ở dự báo và phân bổ nguồn lực hợp lý.",
      "set": 15
     },
     {
@@ -10631,7 +10631,7 @@ const QUIZ_DATA = {
       "Nhận thức thị giác, nhận dạng giọng nói và ra quyết định."
      ],
      "answer": 3,
-     "explanation": "Định nghĩa AI gồm khả năng nhận thức thị giác, nhận dạng giọng nói và ra quyết định của hệ thống máy tính. Mẹo: nhớ bộ ba nhìn, nghe, quyết định.",
+     "explanation": "Định nghĩa AI (Artificial Intelligence) gồm khả năng nhận thức thị giác, nhận dạng giọng nói và ra quyết định của hệ thống máy tính. Mẹo: nhớ bộ ba nhìn, nghe, quyết định.",
      "set": 15
     },
     {
@@ -10661,7 +10661,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được nêu ở trên đều hoàn toàn đúng."
      ],
      "answer": 0,
-     "explanation": "Ứng dụng AI hiện tại thuộc trí tuệ nhân tạo hẹp, còn gọi là AI yếu, chuyên một nhiệm vụ cụ thể. AI tổng quát và siêu trí tuệ vẫn là giai đoạn tương lai.",
+     "explanation": "Ứng dụng AI (Artificial Intelligence) hiện tại thuộc trí tuệ nhân tạo hẹp, còn gọi là AI yếu, chuyên một nhiệm vụ cụ thể. AI tổng quát và siêu trí tuệ vẫn là giai đoạn tương lai.",
      "set": 15
     },
     {
@@ -10676,7 +10676,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được nêu ở trên đều hoàn toàn sai."
      ],
      "answer": 2,
-     "explanation": "Xử lý ngôn ngữ tự nhiên là nhánh AI giúp máy giao tiếp và tương tác với con người bằng ngôn ngữ. Mẹo: giao tiếp ngôn ngữ thì nhớ xử lý ngôn ngữ tự nhiên.",
+     "explanation": "Xử lý ngôn ngữ tự nhiên là nhánh AI (Artificial Intelligence) giúp máy giao tiếp và tương tác với con người bằng ngôn ngữ. Mẹo: giao tiếp ngôn ngữ thì nhớ xử lý ngôn ngữ tự nhiên.",
      "set": 15
     },
     {
@@ -10781,7 +10781,7 @@ const QUIZ_DATA = {
       "Ít nhất một dự án AI đã được chuyển sang quy trình sản xuất thực."
      ],
      "answer": 2,
-     "explanation": "Giai đoạn nhận thức là khi AI được thảo luận nhưng tổ chức chưa có chiến lược hệ thống. Chưa tới mức dự án sản xuất hay phổ biến toàn quy trình.",
+     "explanation": "Giai đoạn nhận thức là khi AI (Artificial Intelligence) được thảo luận nhưng tổ chức chưa có chiến lược hệ thống. Chưa tới mức dự án sản xuất hay phổ biến toàn quy trình.",
      "set": 15
     },
     {
@@ -10856,7 +10856,7 @@ const QUIZ_DATA = {
       "Phân loại sự vật chỉ dựa trên các tập dữ liệu số liệu không hề có nhãn."
      ],
      "answer": 1,
-     "explanation": "Lý thuyết về tâm trí yêu cầu AI phát triển biểu diễn về môi trường và các tác nhân khác trong thế giới. Mức này cao hơn máy phản ứng và bộ nhớ hạn chế.",
+     "explanation": "Lý thuyết về tâm trí yêu cầu AI (Artificial Intelligence) phát triển biểu diễn về môi trường và các tác nhân khác trong thế giới. Mức này cao hơn máy phản ứng và bộ nhớ hạn chế.",
      "set": 15
     },
     {
@@ -10871,7 +10871,7 @@ const QUIZ_DATA = {
       "Khi ít nhất một dự án AI đã được chuyển đổi thành công sang sản xuất."
      ],
      "answer": 3,
-     "explanation": "Giai đoạn vận hành đạt được khi ít nhất một dự án AI đã chuyển thành công sang sản xuất. Mẹo: vận hành nghĩa là đã đưa vào sản xuất thật.",
+     "explanation": "Giai đoạn vận hành đạt được khi ít nhất một dự án AI (Artificial Intelligence) đã chuyển thành công sang sản xuất. Mẹo: vận hành nghĩa là đã đưa vào sản xuất thật.",
      "set": 15
     },
     {
@@ -10991,7 +10991,7 @@ const QUIZ_DATA = {
       "Tổ chức đang đối mặt với nguy cơ phá sản nghiêm trọng do đầu tư quá mức vào phần cứng."
      ],
      "answer": 1,
-     "explanation": "Chỉ dùng AI tự động hóa công việc cho thấy công nghệ mạnh này chưa được khai thác hết tiềm năng chuyển đổi. Mẹo: tự động hóa đơn thuần là mức khai thác thấp.",
+     "explanation": "Chỉ dùng AI (Artificial Intelligence) tự động hóa công việc cho thấy công nghệ mạnh này chưa được khai thác hết tiềm năng chuyển đổi. Mẹo: tự động hóa đơn thuần là mức khai thác thấp.",
      "set": 15
     },
     {
@@ -11141,7 +11141,7 @@ const QUIZ_DATA = {
       "Các công ty công nghệ thông tin, viễn thông, hiệp hội ngành và tổ chức phi chính phủ."
      ],
      "answer": 3,
-     "explanation": "GeSI quy tụ doanh nghiệp CNTT, viễn thông, hiệp hội ngành và tổ chức phi chính phủ để thúc đẩy bền vững điện tử.",
+     "explanation": "GeSI quy tụ doanh nghiệp CNTT (Công nghệ thông tin), viễn thông, hiệp hội ngành và tổ chức phi chính phủ để thúc đẩy bền vững điện tử.",
      "set": 15
     },
     {
@@ -11186,7 +11186,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được liệt kê ở trên đều là những nhận định hoàn toàn sai sự thật."
      ],
      "answer": 1,
-     "explanation": "Hành vi cẩu thả với hệ thống CNTT có thể làm lộ dữ liệu nhạy cảm, thậm chí khiến hoạt động của ngành bị ngừng trệ.",
+     "explanation": "Hành vi cẩu thả với hệ thống CNTT (Công nghệ thông tin) có thể làm lộ dữ liệu nhạy cảm, thậm chí khiến hoạt động của ngành bị ngừng trệ.",
      "set": 15
     },
     {
@@ -11291,7 +11291,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được liệt kê ở trên đều là những nhận định hoàn toàn sai sự thật."
      ],
      "answer": 0,
-     "explanation": "Thiết bị và hạ tầng CNTT tiêu thụ năng lượng khi vận hành, qua đó làm tăng phát thải khí nhà kính.",
+     "explanation": "Thiết bị và hạ tầng CNTT (Công nghệ thông tin) tiêu thụ năng lượng khi vận hành, qua đó làm tăng phát thải khí nhà kính.",
      "set": 15
     },
     {
@@ -11403,7 +11403,7 @@ const QUIZ_DATA = {
       "Từ bỏ các nền tảng đám mây và lưu trữ mọi dữ liệu nội bộ trên giấy tờ để tránh bị tấn công."
      ],
      "answer": 1,
-     "explanation": "COVID-19 cho thấy khả năng phục hồi tăng nhờ thanh toán số, y tế từ xa và tự động hóa AI trong vận hành.",
+     "explanation": "COVID-19 (Coronavirus Disease 2019) cho thấy khả năng phục hồi tăng nhờ thanh toán số, y tế từ xa và tự động hóa AI (Artificial Intelligence) trong vận hành.",
      "set": 16
     },
     {
@@ -11418,7 +11418,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được liệt kê ở trên đều là những ứng dụng công nghệ hoàn toàn đúng đắn."
      ],
      "answer": 2,
-     "explanation": "CNTT hỗ trợ theo dõi bão, cảnh báo tức thời, chữa cháy và tái thiết sau thảm họa thiên nhiên.",
+     "explanation": "CNTT (Công nghệ thông tin) hỗ trợ theo dõi bão, cảnh báo tức thời, chữa cháy và tái thiết sau thảm họa thiên nhiên.",
      "set": 16
     },
     {
@@ -11448,7 +11448,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được liệt kê ở trên đều là những chiến lược phát triển bền vững hoàn toàn sai lầm."
      ],
      "answer": 1,
-     "explanation": "M2M truyền dữ liệu khí hậu theo thời gian thực và giúp theo dõi chính xác lượng khí thải.",
+     "explanation": "M2M (Machine-to-Machine) truyền dữ liệu khí hậu theo thời gian thực và giúp theo dõi chính xác lượng khí thải.",
      "set": 16
     },
     {
@@ -11523,7 +11523,7 @@ const QUIZ_DATA = {
       "Là cơ quan chính phủ thực thi luật liên bang cấm phân biệt đối xử trong việc làm tại doanh nghiệp."
      ],
      "answer": 3,
-     "explanation": "EEOC là cơ quan chính phủ thực thi luật liên bang cấm phân biệt đối xử trong việc làm.",
+     "explanation": "EEOC (Equal Employment Opportunity Commission) là cơ quan chính phủ thực thi luật liên bang cấm phân biệt đối xử trong việc làm.",
      "set": 16
     },
     {
@@ -11583,7 +11583,7 @@ const QUIZ_DATA = {
       "Tình trạng thiếu cơ sở hạ tầng kỹ thuật, giáo dục STEM không đầy đủ và khan hiếm chính sách CNTT."
      ],
      "answer": 3,
-     "explanation": "Thiếu hạ tầng kỹ thuật, giáo dục STEM và chính sách CNTT là rào cản lớn cho triển khai CNTT ở nước đang phát triển.",
+     "explanation": "Thiếu hạ tầng kỹ thuật, giáo dục STEM (Science, Technology, Engineering, and Mathematics) và chính sách CNTT (Công nghệ thông tin) là rào cản lớn cho triển khai CNTT ở nước đang phát triển.",
      "set": 16
     },
     {
@@ -11673,7 +11673,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được liệt kê ở trên đều là những nhận định giải thích nguyên nhân hoàn toàn đúng đắn."
      ],
      "answer": 2,
-     "explanation": "Ngành CNTT gây phát thải lớn vì năng lượng vận hành thiết bị và hạ tầng hỗ trợ tạo nhiều khí nhà kính.",
+     "explanation": "Ngành CNTT (Công nghệ thông tin) gây phát thải lớn vì năng lượng vận hành thiết bị và hạ tầng hỗ trợ tạo nhiều khí nhà kính.",
      "set": 16
     },
     {
@@ -11703,7 +11703,7 @@ const QUIZ_DATA = {
       "Tất cả các phương án được liệt kê ở trên đều là những đánh giá về tác động của đại dịch hoàn toàn sai lầm."
      ],
      "answer": 2,
-     "explanation": "COVID-19 làm CNTT thiết yếu hơn qua thanh toán số, chăm sóc sức khỏe từ xa và tự động hóa.",
+     "explanation": "COVID-19 (Coronavirus Disease 2019) làm CNTT (Công nghệ thông tin) thiết yếu hơn qua thanh toán số, chăm sóc sức khỏe từ xa và tự động hóa.",
      "set": 16
     },
     {
@@ -11718,7 +11718,7 @@ const QUIZ_DATA = {
       "Không sử dụng ERP"
      ],
      "answer": 2,
-     "explanation": "Outsourcing IT chạm an toàn thông tin khi dữ liệu nhạy cảm được chuyển giao cho nhà cung cấp bên thứ ba.",
+     "explanation": "Outsourcing IT (Information Technology) chạm an toàn thông tin khi dữ liệu nhạy cảm được chuyển giao cho nhà cung cấp bên thứ ba.",
      "set": 16
     },
     {
@@ -11853,7 +11853,7 @@ const QUIZ_DATA = {
       "Thu thập dữ liệu công dân mà không đồng ý"
      ],
      "answer": 3,
-     "explanation": "ERP có thể xâm phạm riêng tư nếu thu thập dữ liệu công dân mà không có sự đồng ý.",
+     "explanation": "ERP (Enterprise Resource Planning) có thể xâm phạm riêng tư nếu thu thập dữ liệu công dân mà không có sự đồng ý.",
      "set": 16
     },
     {
@@ -11943,7 +11943,7 @@ const QUIZ_DATA = {
       "Chỉ phạt"
      ],
      "answer": 1,
-     "explanation": "SLA hợp lý giúp tối ưu nguồn lực và giảm lãng phí vận hành, góp phần bền vững số.",
+     "explanation": "SLA (Service Level Agreement) hợp lý giúp tối ưu nguồn lực và giảm lãng phí vận hành, góp phần bền vững số.",
      "set": 16
     },
     {
@@ -11988,7 +11988,7 @@ const QUIZ_DATA = {
       "Hệ thống không được mã hóa, dẫn đến lộ dữ liệu"
      ],
      "answer": 3,
-     "explanation": "ERP không mã hóa có nguy cơ lộ dữ liệu, nên mã hóa là biện pháp an toàn then chốt.",
+     "explanation": "ERP (Enterprise Resource Planning) không mã hóa có nguy cơ lộ dữ liệu, nên mã hóa là biện pháp an toàn then chốt.",
      "set": 16
     },
     {
@@ -12003,7 +12003,7 @@ const QUIZ_DATA = {
       "Chỉ SLA"
      ],
      "answer": 2,
-     "explanation": "Điều khoản tuân thủ quy định bảo vệ dữ liệu như GDPR hoặc tương đương giúp bảo vệ quyền riêng tư.",
+     "explanation": "Điều khoản tuân thủ quy định bảo vệ dữ liệu như GDPR (General Data Protection Regulation) hoặc tương đương giúp bảo vệ quyền riêng tư.",
      "set": 16
     },
     {
