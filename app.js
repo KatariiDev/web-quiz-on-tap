@@ -149,11 +149,12 @@ function playAnswerSound(isCorrect) {
     audioCtx ??= new (window.AudioContext || window.webkitAudioContext)();
     if (audioCtx.state === "suspended") audioCtx.resume();
     if (isCorrect) {
-      playTone(659.25, 0, 0.14); // E5
-      playTone(987.77, 0.11, 0.22); // B5
+      playTone(659.25, 0, 0.16, "sine", 0.5); // E5
+      playTone(987.77, 0.12, 0.3, "sine", 0.5); // B5
+      playTone(1318.51, 0.24, 0.34, "sine", 0.42); // E6
     } else {
-      playTone(220, 0, 0.2, "triangle", 0.2); // A3
-      playTone(164.81, 0.14, 0.3, "triangle", 0.2); // E3
+      playTone(220, 0, 0.22, "triangle", 0.45); // A3
+      playTone(164.81, 0.15, 0.34, "triangle", 0.45); // E3
     }
   } catch {
     /* Trình duyệt không hỗ trợ âm thanh: bỏ qua, không chặn làm bài. */
