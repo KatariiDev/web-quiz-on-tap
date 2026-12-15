@@ -20,7 +20,12 @@
 
 * { box-sizing: border-box; }
 
-html { -webkit-text-size-adjust: 100%; }
+html {
+  -webkit-text-size-adjust: 100%;
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; }
 
 body {
   margin: 0;
@@ -433,11 +438,9 @@ button:focus-visible, a:focus-visible {
   gap: 7px;
   overflow-x: auto;
   padding: 3px 2px 8px;
-  scrollbar-width: none;
+  scrollbar-width: thin;
   -webkit-overflow-scrolling: touch;
 }
-
-.nav-scroll::-webkit-scrollbar { display: none; }
 
 .nav-cell {
   flex: none;
