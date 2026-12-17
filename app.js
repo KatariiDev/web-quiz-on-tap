@@ -815,6 +815,7 @@ function renderResult(result) {
 /* ---------------- Phím tắt ---------------- */
 
 document.addEventListener("keydown", (event) => {
+  if (tourState) return;
   if (!currentSession || modalRoot.innerHTML !== "") return;
   if (event.metaKey || event.ctrlKey || event.altKey) return;
   const key = event.key.toLowerCase();
@@ -919,6 +920,7 @@ function showTourStep() {
   const root = document.getElementById("tour-root");
   const isLast = index === steps.length - 1;
   root.innerHTML = `
+    <div class="tour-block"></div>
     <div class="tour-spot" id="tour-spot"></div>
     <div class="tour-box" id="tour-box" role="dialog" aria-label="Hướng dẫn sử dụng">
       <p class="tour-count">Bước ${index + 1}/${steps.length}</p>

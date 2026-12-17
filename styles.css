@@ -694,3 +694,11 @@ button:focus-visible, a:focus-visible {
   gap: 10px;
   margin-top: 16px;
 }
+
+.tour-block {
+  position: fixed;
+  inset: 0;
+  z-index: 59;
+  background: transparent;
+  touch-action: none;
+}
