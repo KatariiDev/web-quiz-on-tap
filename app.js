@@ -561,6 +561,7 @@ function renderQuiz() {
   appEl.querySelectorAll("[data-option]").forEach((btn) => {
     btn.addEventListener("click", () => chooseOption(Number(btn.dataset.option)));
   });
+  attachSwipe();
   const currentCell = appEl.querySelector(".nav-cell.current");
   if (currentCell) {
     currentCell.scrollIntoView({ block: "nearest", inline: "center" });
@@ -571,6 +572,88 @@ function renderQuiz() {
   if (finishBtn) finishBtn.addEventListener("click", renderHome);
 
   if (session.mode === "exam") startTimer();
+}
+
+
+/* Vuốt thẻ câu hỏi kiểu flash card trên điện thoại:
+   vuốt trái sang câu tiếp, vuốt phải về câu trước. */
+function attachSwipe() {
+  const card = appEl.querySelector(".question-card");
+  if (!card) return;
+  let startX = 0;
+  let startY = 0;
+  let dx = 0;
+  let dragging = false;
+  let horizontal = false;
+
+  card.addEventListener(
+    "touchstart",
+    (event) => {
+      const touch = event.changedTouches[0];
+      startX = touch.clientX;
+      startY = touch.clientY;
+      dx = 0;
+      dragging = true;
+      horizontal = false;
+      card.style.transition = "none";
+    },
+    { passive: true },
+  );
+
+  card.addEventListener(
+    "touchmove",
+    (event) => {
+      if (!dragging) return;
+      const touch = event.changedTouches[0];
+      dx = touch.clientX - startX;
+      const dy = touch.clientY - startY;
+      if (!horizontal && Math.abs(dx) > 12 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+        horizontal = true;
+      }
+      if (horizontal) {
+        event.preventDefault();
+        card.style.transform = `translateX(${dx}px) rotate(${dx / 60}deg)`;
+        card.style.opacity = String(Math.max(0.55, 1 - Math.abs(dx) / 420));
+      }
+    },
+    { passive: false },
+  );
+
+  const finish = () => {
+    if (!dragging) return;
+    dragging = false;
+    const session = currentSession;
+    const threshold = 70;
+    if (horizontal && session && Math.abs(dx) > threshold) {
+      const direction = dx < 0 ? 1 : -1;
+      const target = session.current + direction;
+      if (target >= 0 && target < session.questionIds.length) {
+        card.style.transition = "transform 0.18s ease, opacity 0.18s ease";
+        card.style.transform = `translateX(${-direction * 110}%) rotate(${-direction * 4}deg)`;
+        card.style.opacity = "0";
+        setTimeout(() => goTo(target), 170);
+        return;
+      }
+    }
+    card.style.transition = "transform 0.2s ease, opacity 0.2s ease";
+    card.style.transform = "";
+    card.style.opacity = "";
+  };
+
+  card.addEventListener("touchend", finish);
+  card.addEventListener("touchcancel", finish);
+
+  // Vuốt xong thì không tính là bấm chọn đáp án.
+  card.addEventListener(
+    "click",
+    (event) => {
+      if (horizontal && Math.abs(dx) > 12) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+    },
+    true,
+  );
 }
 
 function goTo(index) {
