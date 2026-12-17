@@ -837,8 +837,151 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
+
+/* ---------------- Hướng dẫn sử dụng ---------------- */
+
+const TOUR_SEEN_KEY = "quiz-on-tap-tour-seen";
+let tourState = null;
+
+function tourSteps() {
+  const mobile = window.matchMedia("(max-width: 640px)").matches;
+  const steps = [
+    {
+      selector: "#brand-home",
+      title: "Logo về trang chủ",
+      body: "Bấm vào logo Quiz ôn tập ở góc trên bất cứ lúc nào để quay về trang chủ.",
+    },
+    {
+      selector: "[data-practice]",
+      title: "Ôn từng bộ đề",
+      body: "Bấm \u201cÔn bài này\u201d để luyện một bộ 50 câu. Chọn đáp án là biết đúng hay sai ngay, kèm giải thích và âm thanh.",
+    },
+    {
+      selector: "#start-exam",
+      title: "Thi thử",
+      body: "Thi thử random 50 câu từ toàn bộ ngân hàng, đếm ngược 60 phút. Nộp bài mới chấm điểm và xem lại câu sai.",
+      action: () => startPractice(QUIZ_DATA.sets[0].id, false),
+    },
+    {
+      selector: ".nav-strip",
+      title: "Dải số câu",
+      body: "50 ô số câu nằm ngang phía trên, lướt ngang để xem hết. Bấm vào ô số để nhảy tới câu đó. Làm đúng ô hiện xanh, làm sai ô hiện đỏ.",
+    },
+    {
+      selector: ".options",
+      title: "Chọn đáp án",
+      body: "Bấm vào phương án để trả lời. Câu làm sai tự được gom vào mục Ôn câu sai ở trang chủ, mỗi câu chỉ hiện một lần.",
+    },
+  ];
+  if (mobile) {
+    steps.push({
+      selector: ".question-card",
+      title: "Trượt thẻ để chuyển câu",
+      body: "Trên điện thoại, vuốt trái trên thẻ để sang câu tiếp, vuốt phải để về câu trước, như lật flash card. Nút Câu trước / Câu tiếp ở dưới vẫn dùng được.",
+    });
+  } else {
+    steps.push({
+      selector: ".quiz-foot",
+      title: "Chuyển câu",
+      body: "Bấm Câu trước / Câu tiếp để chuyển câu, hoặc dùng phím 1–4, A–D để chọn đáp án và Enter để sang câu tiếp.",
+    });
+  }
+  return steps;
+}
+
+function startTour() {
+  renderHome();
+  tourState = { steps: tourSteps(), index: 0 };
+  showTourStep();
+}
+
+function endTour() {
+  tourState = null;
+  document.getElementById("tour-root").innerHTML = "";
+  try {
+    localStorage.setItem(TOUR_SEEN_KEY, "1");
+  } catch {
+    /* bỏ qua nếu trình duyệt chặn lưu trữ */
+  }
+  renderHome();
+}
+
+function showTourStep() {
+  const { steps, index } = tourState;
+  const step = steps[index];
+  const target = document.querySelector(step.selector);
+  if (!target) {
+    nextTourStep();
+    return;
+  }
+  target.scrollIntoView({ block: "center", behavior: "smooth" });
+
+  const root = document.getElementById("tour-root");
+  const isLast = index === steps.length - 1;
+  root.innerHTML = `
+    <div class="tour-spot" id="tour-spot"></div>
+    <div class="tour-box" id="tour-box" role="dialog" aria-label="Hướng dẫn sử dụng">
+      <p class="tour-count">Bước ${index + 1}/${steps.length}</p>
+      <h3>${escapeHtml(step.title)}</h3>
+      <p>${escapeHtml(step.body)}</p>
+      <div class="tour-actions">
+        <button type="button" class="btn btn-ghost" id="tour-skip">Đã hiểu</button>
+        <button type="button" class="btn btn-primary" id="tour-next">${isLast ? "Bắt đầu ôn" : "Tiếp"}</button>
+      </div>
+    </div>`;
+
+  const place = () => {
+    const rect = target.getBoundingClientRect();
+    const pad = 6;
+    const spot = document.getElementById("tour-spot");
+    if (!spot) return;
+    spot.style.left = `${rect.left - pad}px`;
+    spot.style.top = `${rect.top - pad}px`;
+    spot.style.width = `${rect.width + pad * 2}px`;
+    spot.style.height = `${rect.height + pad * 2}px`;
+
+    const box = document.getElementById("tour-box");
+    const boxWidth = Math.min(340, window.innerWidth - 24);
+    box.style.width = `${boxWidth}px`;
+    const boxHeight = box.offsetHeight;
+    let top = rect.bottom + 14;
+    if (top + boxHeight > window.innerHeight - 12) {
+      top = Math.max(12, rect.top - boxHeight - 14);
+    }
+    const left = Math.min(
+      Math.max(12, rect.left + rect.width / 2 - boxWidth / 2),
+      window.innerWidth - boxWidth - 12,
+    );
+    box.style.top = `${top}px`;
+    box.style.left = `${left}px`;
+  };
+  requestAnimationFrame(place);
+  setTimeout(place, 350);
+
+  document.getElementById("tour-skip").addEventListener("click", endTour);
+  document.getElementById("tour-next").addEventListener("click", nextTourStep);
+}
+
+function nextTourStep() {
+  if (!tourState) return;
+  const step = tourState.steps[tourState.index];
+  tourState.index += 1;
+  if (tourState.index >= tourState.steps.length) {
+    endTour();
+    return;
+  }
+  if (step.action) step.action();
+  showTourStep();
+}
+
 document.getElementById("brand-home").addEventListener("click", renderHome);
+document.getElementById("tour-open").addEventListener("click", startTour);
 
 dedupeWrong();
 saveStore();
 renderHome();
+try {
+  if (!localStorage.getItem(TOUR_SEEN_KEY)) startTour();
+} catch {
+  /* bỏ qua nếu trình duyệt chặn lưu trữ */
+}
