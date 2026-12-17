@@ -646,6 +646,12 @@ button:focus-visible, a:focus-visible {
 }
 
 /* ---------- Hướng dẫn sử dụng ---------- */
+html.tour-lock,
+body.tour-lock {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
 .topbar-right {
   display: flex;
   align-items: center;
@@ -664,7 +670,6 @@ button:focus-visible, a:focus-visible {
   border-radius: 12px;
   box-shadow: 0 0 0 9999px rgba(10, 25, 55, 0.55);
   pointer-events: none;
-  transition: all 0.3s ease;
 }
 
 .tour-box {
@@ -674,7 +679,6 @@ button:focus-visible, a:focus-visible {
   border-radius: 14px;
   box-shadow: 0 18px 44px rgba(10, 25, 55, 0.35);
   padding: 18px 20px;
-  transition: top 0.3s ease, left 0.3s ease;
 }
 
 .tour-box h3 { margin: 0 0 6px; font-size: 17px; font-weight: 700; }
@@ -701,4 +705,5 @@ button:focus-visible, a:focus-visible {
   z-index: 59;
   background: transparent;
   touch-action: none;
+  overscroll-behavior: none;
 }

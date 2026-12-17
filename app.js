@@ -815,7 +815,15 @@ function renderResult(result) {
 /* ---------------- Phím tắt ---------------- */
 
 document.addEventListener("keydown", (event) => {
-  if (tourState) return;
+  if (tourState) {
+    const key = event.key.toLowerCase();
+    const scrollKeys = ["arrowup", "arrowdown", "arrowleft", "arrowright", "pageup", "pagedown", "home", "end", " "];
+    const inTourBox = event.target.closest?.(".tour-box");
+    if (key === "tab" || (scrollKeys.includes(key) && !(key === " " && inTourBox))) {
+      event.preventDefault();
+    }
+    return;
+  }
   if (!currentSession || modalRoot.innerHTML !== "") return;
   if (event.metaKey || event.ctrlKey || event.altKey) return;
   const key = event.key.toLowerCase();
@@ -843,6 +851,13 @@ document.addEventListener("keydown", (event) => {
 
 const TOUR_SEEN_KEY = "quiz-on-tap-tour-seen";
 let tourState = null;
+let tourRaf = 0;
+
+function preventTourScroll(event) {
+  if (tourState) event.preventDefault();
+}
+document.addEventListener("wheel", preventTourScroll, { passive: false });
+document.addEventListener("touchmove", preventTourScroll, { passive: false });
 
 function tourSteps() {
   const mobile = window.matchMedia("(max-width: 640px)").matches;
@@ -893,11 +908,16 @@ function tourSteps() {
 function startTour() {
   renderHome();
   tourState = { steps: tourSteps(), index: 0 };
+  document.documentElement.classList.add("tour-lock");
+  document.body.classList.add("tour-lock");
   showTourStep();
 }
 
 function endTour() {
   tourState = null;
+  cancelAnimationFrame(tourRaf);
+  document.documentElement.classList.remove("tour-lock");
+  document.body.classList.remove("tour-lock");
   document.getElementById("tour-root").innerHTML = "";
   try {
     localStorage.setItem(TOUR_SEEN_KEY, "1");
@@ -933,36 +953,51 @@ function showTourStep() {
       </div>
     </div>`;
 
+  const setStyle = (el, prop, value) => {
+    const px = `${Math.round(value)}px`;
+    if (el.style[prop] !== px) el.style[prop] = px;
+  };
   const place = () => {
+    const spot = document.getElementById("tour-spot");
+    const box = document.getElementById("tour-box");
+    if (!spot || !box) return;
     const rect = target.getBoundingClientRect();
     const pad = 6;
-    const spot = document.getElementById("tour-spot");
-    if (!spot) return;
-    spot.style.left = `${rect.left - pad}px`;
-    spot.style.top = `${rect.top - pad}px`;
-    spot.style.width = `${rect.width + pad * 2}px`;
-    spot.style.height = `${rect.height + pad * 2}px`;
+    setStyle(spot, "left", rect.left - pad);
+    setStyle(spot, "top", rect.top - pad);
+    setStyle(spot, "width", rect.width + pad * 2);
+    setStyle(spot, "height", rect.height + pad * 2);
 
-    const box = document.getElementById("tour-box");
     const boxWidth = Math.min(340, window.innerWidth - 24);
-    box.style.width = `${boxWidth}px`;
+    setStyle(box, "width", boxWidth);
     const boxHeight = box.offsetHeight;
     let top = rect.bottom + 14;
     if (top + boxHeight > window.innerHeight - 12) {
-      top = Math.max(12, rect.top - boxHeight - 14);
+      top = rect.top - boxHeight - 14;
     }
+    top = Math.min(
+      Math.max(12, top),
+      Math.max(12, window.innerHeight - boxHeight - 12),
+    );
     const left = Math.min(
       Math.max(12, rect.left + rect.width / 2 - boxWidth / 2),
-      window.innerWidth - boxWidth - 12,
+      Math.max(12, window.innerWidth - boxWidth - 12),
     );
-    box.style.top = `${top}px`;
-    box.style.left = `${left}px`;
+    setStyle(box, "top", top);
+    setStyle(box, "left", left);
   };
-  requestAnimationFrame(place);
-  setTimeout(place, 350);
+  cancelAnimationFrame(tourRaf);
+  const syncTourPlace = () => {
+    if (!tourState) return;
+    place();
+    tourRaf = requestAnimationFrame(syncTourPlace);
+  };
+  place();
+  tourRaf = requestAnimationFrame(syncTourPlace);
 
   document.getElementById("tour-skip")?.addEventListener("click", endTour);
   document.getElementById("tour-next")?.addEventListener("click", nextTourStep);
+  document.querySelector("#tour-next, #tour-skip")?.focus({ preventScroll: true });
 }
 
 function nextTourStep() {
