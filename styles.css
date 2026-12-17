@@ -742,3 +742,9 @@ body.tour-lock {
 }
 
 .exam-stats strong { font-weight: 800; }
+
+#theme-toggle {
+  font-size: 17px;
+  line-height: 1;
+  padding: 7px 11px;
+}

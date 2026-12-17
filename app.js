@@ -1014,7 +1014,7 @@ function currentTheme() {
 }
 
 function renderThemeToggle() {
-  themeToggle.textContent = currentTheme() === "dark" ? "☀ Sáng" : "☾ Tối";
+  themeToggle.textContent = currentTheme() === "dark" ? "☀" : "☾";
 }
 
 themeToggle.addEventListener("click", () => {
