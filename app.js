@@ -15,12 +15,11 @@ const SET_BY_ID = new Map(QUIZ_DATA.sets.map((set) => [set.id, set]));
 
 const appEl = document.getElementById("app");
 const modalRoot = document.getElementById("modal-root");
-const topbarBest = document.getElementById("topbar-best");
 
 /* ---------------- Trạng thái lưu trữ ---------------- */
 
 function defaultStore() {
-  return { practice: {}, wrong: [], exam: null, history: [], best: null };
+  return { practice: {}, wrong: [], exam: null, history: [], best: null, examCount: null };
 }
 
 function loadStore() {
@@ -118,15 +117,6 @@ function clearWrong(qid) {
   if (store.wrong.length !== before) saveStore();
 }
 
-function renderTopbarBest() {
-  if (store.best == null) {
-    topbarBest.hidden = true;
-    return;
-  }
-  topbarBest.hidden = false;
-  topbarBest.textContent = `Thi thử cao nhất: ${formatScore(store.best)}/10`;
-}
-
 /* ---------------- Âm thanh đúng / sai ---------------- */
 
 let audioCtx = null;
@@ -210,7 +200,6 @@ function renderHome() {
   appEl.classList.remove("quiz-mode");
   stopTimer();
   currentSession = null;
-  renderTopbarBest();
 
   const setCards = QUIZ_DATA.sets
     .map((set) => {
@@ -285,6 +274,9 @@ function renderHome() {
         <div>
           <h3>Thi thử</h3>
           <p>Random ${EXAM_QUESTIONS} câu từ toàn bộ ngân hàng, trộn đáp án, đếm ngược ${EXAM_MINUTES} phút. Nộp bài mới chấm điểm và xem lại câu sai.</p>
+          <p class="exam-stats">${store.best == null
+            ? "Chưa thi thử lần nào."
+            : `Đã làm ${store.examCount ?? store.history.length} lần · Điểm cao nhất <strong>${formatScore(store.best)}/10</strong>`}</p>
           <button type="button" class="btn btn-primary" id="start-exam">${examInProgress ? "Làm tiếp bài thi thử" : "Bắt đầu thi thử"}</button>
         </div>
       </article>
@@ -460,7 +452,6 @@ function sessionStats(session) {
 function renderQuiz() {
   appEl.classList.add("quiz-mode");
   stopTimer();
-  renderTopbarBest();
   const session = currentSession;
   const qid = session.questionIds[session.current];
   const question = QUESTION_BY_ID.get(qid);
@@ -747,6 +738,7 @@ function submitExam(timeUp) {
     seconds,
   });
   store.history = store.history.slice(0, 20);
+  store.examCount = (store.examCount ?? store.history.length) + 1;
   if (store.best == null || score > store.best) store.best = score;
   store.exam = null;
   saveStore();
@@ -759,7 +751,6 @@ function submitExam(timeUp) {
 function renderResult(result) {
   appEl.classList.remove("quiz-mode");
   currentSession = null;
-  renderTopbarBest();
   const { session, stats, score, seconds, timeUp, showAll } = result;
 
   const reviewItems = session.questionIds
@@ -1011,6 +1002,32 @@ function nextTourStep() {
   if (step.action) step.action();
   showTourStep();
 }
+
+
+/* ---------------- Giao diện sáng / tối ---------------- */
+
+const THEME_KEY = "quiz-on-tap-theme";
+const themeToggle = document.getElementById("theme-toggle");
+
+function currentTheme() {
+  return document.documentElement.dataset.theme === "dark" ? "dark" : "light";
+}
+
+function renderThemeToggle() {
+  themeToggle.textContent = currentTheme() === "dark" ? "☀ Sáng" : "☾ Tối";
+}
+
+themeToggle.addEventListener("click", () => {
+  const next = currentTheme() === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+  try {
+    localStorage.setItem(THEME_KEY, next);
+  } catch {
+    /* bỏ qua nếu trình duyệt chặn lưu trữ */
+  }
+  renderThemeToggle();
+});
+renderThemeToggle();
 
 document.getElementById("brand-home").addEventListener("click", renderHome);
 document.getElementById("tour-open").addEventListener("click", startTour);
