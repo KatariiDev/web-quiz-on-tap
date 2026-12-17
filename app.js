@@ -927,8 +927,9 @@ function showTourStep() {
       <h3>${escapeHtml(step.title)}</h3>
       <p>${escapeHtml(step.body)}</p>
       <div class="tour-actions">
-        <button type="button" class="btn btn-ghost" id="tour-skip">Đã hiểu</button>
-        <button type="button" class="btn btn-primary" id="tour-next">${isLast ? "Bắt đầu ôn" : "Tiếp"}</button>
+        ${isLast
+          ? `<button type="button" class="btn btn-primary" id="tour-skip">Đã hiểu</button>`
+          : `<button type="button" class="btn btn-primary" id="tour-next">Tiếp</button>`}
       </div>
     </div>`;
 
@@ -960,8 +961,8 @@ function showTourStep() {
   requestAnimationFrame(place);
   setTimeout(place, 350);
 
-  document.getElementById("tour-skip").addEventListener("click", endTour);
-  document.getElementById("tour-next").addEventListener("click", nextTourStep);
+  document.getElementById("tour-skip")?.addEventListener("click", endTour);
+  document.getElementById("tour-next")?.addEventListener("click", nextTourStep);
 }
 
 function nextTourStep() {
